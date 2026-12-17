@@ -1,59 +1,63 @@
-# Catálogo RSS centralizado
+# Centralized RSS Catalog
 
-Catálogo consolidado de fuentes RSS/Atom, organizado por país. OPML permite importar feeds en lectores compatibles; `data/feeds.json` conserva el registro completo y los JSON por país exponen una selección compacta de campos.
+A consolidated catalog of RSS/Atom sources organized by country. OPML files can be imported into compatible feed readers; `data/feeds.json` stores the complete registry, while the country JSON files expose a compact set of fields.
 
-## Archivos
+## Files
 
-- `data/feeds.json`: registro canónico, una ficha por URL normalizada, con todas las asignaciones de país.
-- `data/inspection-cache.json`: resultados por URL que permiten reanudar consultas interrumpidas.
-- `data/countries/<ISO3>.json`: fichas de feeds correspondientes al país.
-- `data/countries/<ISO3>.opml`: exportación importable de esos mismos feeds.
-- `build_catalog.py`: regenera catálogos consultando los feeds actuales.
+- `data/feeds.json`: canonical registry with one record per normalized URL and all country assignments.
+- `data/inspection-cache.json`: per-URL results used to resume interrupted inspection runs.
+- `data/countries/<ISO3>.json`: feed records for each country.
+- `data/countries/<ISO3>.opml`: importable OPML export of those feeds.
+- `build_catalog.py`: regenerates the catalogs by querying the current feeds.
 
-Países disponibles (202): AFG, AGO, ALB, AND, ARE, ARG, ARM, ATG, AUS, AUT, AZE, BDI, BEL, BEN, BFA, BGD, BGR, BHR, BHS, BIH, BLR, BLZ, BMU, BOL, BRA, BRB, BRN, BTN, BWA, CAF, CAN, CHE, CHL, CHN, CIV, CMR, COD, COG, COL, COM, CPV, CRI, CUB, CYM, CYP, CZE, DEU, DJI, DMA, DNK, DOM, DZA, ECU, EGY, ERI, ESP, EST, ETH, FIN, FJI, FRA, FRO, GAB, GBR, GEO, GHA, GIB, GIN, GLOBAL, GMB, GNB, GNQ, GRC, GRD, GTM, GUF, GUY, HKG, HND, HRV, HTI, HUN, IDN, IMN, IND, IRL, IRN, IRQ, ISL, ISR, ITA, JAM, JOR, JPN, KAZ, KEN, KGZ, KHM, KNA, KOR, KWT, LAO, LBN, LBR, LBY, LCA, LIE, LKA, LSO, LTU, LUX, LVA, MAR, MCO, MDA, MDG, MDV, MEX, MHL, MKD, MLI, MLT, MMR, MNE, MNG, MOZ, MRT, MTQ, MUS, MWI, MYS, NAM, NER, NGA, NIC, NLD, NOR, NPL, NZL, OMN, PAK, PAN, PER, PHL, PLW, PNG, POL, PRI, PRT, PRY, PSE, PYF, QAT, ROU, RUS, RWA, SAU, SDN, SEN, SGP, SLB, SLE, SLV, SMR, SOM, SRB, SSD, STP, SUR, SVK, SVN, SWE, SWZ, SYC, SYR, TCD, TGO, THA, TJK, TKM, TLS, TON, TTO, TUN, TUR, TZA, UGA, UKR, URY, USA, UZB, VCT, VEN, VIR, VNM, VUT, WSM, XKK, YEM, ZAF, ZMB, ZWE.
+Available countries (202): AFG, AGO, ALB, AND, ARE, ARG, ARM, ATG, AUS, AUT, AZE, BDI, BEL, BEN, BFA, BGD, BGR, BHR, BHS, BIH, BLR, BLZ, BMU, BOL, BRA, BRB, BRN, BTN, BWA, CAF, CAN, CHE, CHL, CHN, CIV, CMR, COD, COG, COL, COM, CPV, CRI, CUB, CYM, CYP, CZE, DEU, DJI, DMA, DNK, DOM, DZA, ECU, EGY, ERI, ESP, EST, ETH, FIN, FJI, FRA, FRO, GAB, GBR, GEO, GHA, GIB, GIN, GLOBAL, GMB, GNB, GNQ, GRC, GRD, GTM, GUF, GUY, HKG, HND, HRV, HTI, HUN, IDN, IMN, IND, IRL, IRN, IRQ, ISL, ISR, ITA, JAM, JOR, JPN, KAZ, KEN, KGZ, KHM, KNA, KOR, KWT, LAO, LBN, LBR, LBY, LCA, LIE, LKA, LSO, LTU, LUX, LVA, MAR, MCO, MDA, MDG, MDV, MEX, MHL, MKD, MLI, MLT, MMR, MNE, MNG, MOZ, MRT, MTQ, MUS, MWI, MYS, NAM, NER, NGA, NIC, NLD, NOR, NPL, NZL, OMN, PAK, PAN, PER, PHL, PLW, PNG, POL, PRI, PRT, PRY, PSE, PYF, QAT, ROU, RUS, RWA, SAU, SDN, SEN, SGP, SLB, SLE, SLV, SMR, SOM, SRB, SSD, STP, SUR, SVK, SVN, SWE, SWZ, SYC, SYR, TCD, TGO, THA, TJK, TKM, TLS, TON, TTO, TUN, TUR, TZA, UGA, UKR, URY, USA, UZB, VCT, VEN, VIR, VNM, VUT, WSM, XKK, YEM, ZAF, ZMB, ZWE.
 
-## Estructura de cada ficha JSON
+## Country JSON record structure
 
-- `data/feeds.json` conserva fichas completas, metadatos de procedencia e inspección.
-- Cada `data/countries/<ISO3>.json` conserva su envoltura `country`, `feed_count`, `feeds`; cada feed incluye `id`, `feed_url`, `title`, `article_fields`, `article_nodes` y `languages`.
-- Los nombres usan el dominio cuando basta para distinguir el feed; si se repite, añaden segmentos de ruta desde el último hacia atrás. Las fichas por país siguen el orden de su OPML.
+- `data/feeds.json` stores complete records, source metadata, and inspection results.
+- Each `data/countries/<ISO3>.json` keeps the `country`, `feed_count`, and `feeds` wrapper. Each feed contains `id`, `feed_url`, `title`, `article_fields`, `article_nodes`, and `languages`.
+- Feed names use the domain when that is enough to distinguish a feed. If a domain repeats, names include additional path segments, starting from the end of the path. Country records follow their OPML order.
 
-## Campos OPML
+## OPML fields
 
-Cada `outline` de feed usa `text` y `title` para el nombre, `description` para el resumen, `xmlUrl` para la URL RSS/Atom, `htmlUrl` para el sitio web, `category` para categorías disponibles y `type="rss"` para compatibilidad con lectores.
+Each feed `outline` uses `text` and `title` for its name, `description` for its summary, `xmlUrl` for the RSS/Atom URL, `htmlUrl` for its website, `category` for available categories, and `type="rss"` for reader compatibility.
 
-## Nodos de artículos RSS y Atom
+## RSS and Atom article nodes
 
-El sondeo registra nodos presentes en los artículos XML servidos en la consulta. Feeds pueden omitir campos o usar extensiones.
+Inspection records the nodes present in the XML articles returned during each check. Feeds may omit fields or use extensions.
 
-| Campo | RSS 2.0 | Atom 1.0 |
+| Field | RSS 2.0 | Atom 1.0 |
 |---|---|---|
-| Título | `item/title` | `entry/title` |
-| Resumen | `item/description` | `entry/summary` |
-| Nota completa | `item/content:encoded` (extensión); algunos feeds usan `description` | `entry/content` |
-| URL | `item/link` | `entry/link/@href` (enlace alternativo) |
-| Fecha de publicación | `item/pubDate` | `entry/published` |
-| Categorías | `item/category` | `entry/category/@term` |
+| Title | `item/title` | `entry/title` |
+| Summary | `item/description` | `entry/summary` |
+| Full content | `item/content:encoded` (extension); some feeds use `description` | `entry/content` |
+| URL | `item/link` | `entry/link/@href` (alternate link) |
+| Publication date | `item/pubDate` | `entry/published` |
+| Categories | `item/category` | `entry/category/@term` |
 
-`inspection.article_fields` guarda rutas observadas para esos campos; `inspection.article_nodes` lista nodos observados en artículos. `inspection.namespaces` enumera namespaces del documento; `inspection.modules` excluye namespaces base RSS/Atom/RDF para destacar extensiones declaradas. Una extensión declarada no siempre se usa en cada artículo.
+`inspection.article_fields` stores the observed paths for these fields; `inspection.article_nodes` lists nodes found in articles. `inspection.namespaces` lists document namespaces; `inspection.modules` excludes the base RSS/Atom/RDF namespaces to highlight declared extensions. A declared extension may not appear in every article.
 
-Referencias: [RSS 2.0](https://www.rssboard.org/rss-specification), [Atom RFC 4287](https://www.rfc-editor.org/rfc/rfc4287.html), [RSS Content Module](https://www.w3.org/wiki/RssContent).
+References: [RSS 2.0](https://www.rssboard.org/rss-specification), [Atom RFC 4287](https://www.rfc-editor.org/rfc/rfc4287.html), [RSS Content Module](https://www.w3.org/wiki/RssContent).
 
-## Fuentes y consolidación
+## Sources and consolidation
 
-- `awesome-rss-feeds/countries/with_category`: 259 registros leídos.
-- `awesome-rss-feeds/recommended/with_category (solo coincidencias con país)`: 216 registros leídos.
-- `news-feed-list-of-countries/database + active language metadata`: 1218 registros leídos.
-- `rss-news-list/data/news_list.json`: 1679 registros leídos.
+- `awesome-rss-feeds/countries/with_category`: 259 records read.
+- `awesome-rss-feeds/recommended/with_category` (country-matched records only): 216 records read.
+- `news-feed-list-of-countries/database` plus active language metadata: 1,218 records read.
+- `rss-news-list/data/news_list.json`: 1,679 records read.
 
-Deduplicación compara URL con host en minúsculas, fragmento eliminado y puerto HTTP/HTTPS predeterminado omitido. Conserva esquema, ruta y query. Los registros sin país se excluyen; códigos `GLOBAL` explícitos se conservan en archivo `GLOBAL`. Asignaciones múltiples comparten una ficha en `feeds.json` y aparecen en cada archivo de país correspondiente. Los metadatos de cada fuente se conservan en `source_records`.
+Deduplication compares URLs after lowercasing the host, removing fragments, and omitting default HTTP/HTTPS ports. It preserves the scheme, path, and query. Records without a country are excluded; records explicitly assigned to `GLOBAL` are kept in the `GLOBAL` file. Multi-country assignments share one record in `feeds.json` and appear in each corresponding country file. Source metadata is retained in `source_records`.
 
-## Estado del sondeo
+## Inspection status
 
-- Feeds canónicos: 2838; países/grupos: 202.
-- Consultados: 2838; correctos: 2551; parciales: 3; errores: 284.
-- Los errores de red, HTTP o XML quedan registrados por feed; no eliminan su entrada.
+- Canonical feeds: 2,838; countries/groups: 202.
+- Checked: 2,838; successful: 2,551; partial: 3; errors: 284.
+- Network, HTTP, and XML errors are recorded per feed and do not remove its entry.
 
-## Regeneración
+## Regenerate the catalog
 
-Desde este directorio, ejecutar `python3 build_catalog.py`. El script reusa resultados de `data/inspection-cache.json`; use `--refresh-inspection` para volver a consultar todo, `--retry-failures` para reintentar errores/parciales o `--retry-doctype` para volver a inspeccionar feeds con DTD externo. DTD internos se rechazan. Para omitir consultas de red: `python3 build_catalog.py --skip-inspection`. Se puede indicar otra ubicación de los repos fuente con `--sources-dir RUTA`.
+From this directory, run `python3 build_catalog.py`. The script reuses results from `data/inspection-cache.json`. Use `--refresh-inspection` to check every feed again, `--retry-failures` to retry failed or partial results, or `--retry-doctype` to inspect feeds that failed because of an external DTD. Internal DTDs are rejected. To skip network requests, run `python3 build_catalog.py --skip-inspection`. Use `--sources-dir PATH` to specify a different directory for the source repositories.
+
+## Country web editor
+
+Run `python3 editor_server.py` from this directory and open <http://127.0.0.1:8000>. The editor keeps the order synchronized between `data/countries/<ISO3>.opml` and `.json`. The `EN`/`ES` button switches the interface language. New feeds require `article_fields`, `article_nodes`, and `languages` before they can be applied; **Save changes** writes both files. The preview uses an iframe and depends on the site allowing embedded content.

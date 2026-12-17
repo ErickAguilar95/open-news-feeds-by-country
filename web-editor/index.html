@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f8">
+  <title data-i18n="document_title">Editor de feeds por país</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Editor de catálogos" data-i18n-aria="brand_label">
+      <span class="brand-mark">r</span><span>Feeds<span class="brand-light"> / catálogo</span></span>
+    </a>
+    <div class="top-actions"><span class="local-pill"><i></i><span data-i18n="local_editing">Edición local</span></span><button id="language-button" class="button button-soft language-button" type="button" aria-label="Cambiar idioma">EN</button><button id="save-button" class="button button-dark" type="button" data-i18n="save_changes">Guardar cambios</button></div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div><p class="eyebrow" data-i18n="source_admin">ADMINISTRACIÓN DE FUENTES</p><h1 data-i18n="catalog_title">Catálogo por país</h1><p class="subhead" data-i18n="catalog_subtitle">Edita un feed y mantén OPML y JSON sincronizados.</p></div>
+      <div class="country-picker"><span data-i18n="country">País</span><div class="country-controls">
+        <button id="country-trigger" class="country-trigger" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="country-menu"><span id="country-value"></span><span class="country-chevron" aria-hidden="true">⌄</span></button>
+        <div id="country-menu" class="country-menu" role="dialog" aria-label="Seleccionar país" data-i18n-aria="select_country" hidden><input id="country-search" class="country-search" type="search" placeholder="Buscar país o código…" data-i18n-placeholder="search_country" aria-label="Buscar país por nombre o código" data-i18n-aria="search_country_aria" autocomplete="off"><div id="country-options" class="country-options" role="listbox" aria-label="Países"></div></div>
+        <select id="country-select" aria-label="Seleccionar país" data-i18n-aria="select_country" hidden></select>
+      </div></div>
+    </section>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <section class="workspace">
+      <aside class="panel feeds-panel">
+        <div class="panel-head"><div><h2 data-i18n="feeds">Feeds</h2><span id="feed-count" class="muted">0 registros</span></div><button id="new-button" class="button button-soft" type="button" data-i18n="add">＋ Agregar</button></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search-input" type="search" placeholder="Buscar feed…" data-i18n-placeholder="search_feed" autocomplete="off"></label>
+        <ol id="feed-list" class="feed-list" aria-label="Feeds del país" data-i18n-aria="feeds_country"></ol>
+        <p class="list-hint" data-i18n="reorder_hint">Usa ↑ ↓ para cambiar el orden. El orden se guarda en ambos archivos.</p>
+      </aside>
+
+      <section class="panel editor-panel">
+        <div class="panel-head editor-heading"><div><p class="eyebrow" data-i18n="feed_record">FICHA DEL FEED</p><h2 id="form-heading" data-i18n="select_feed">Selecciona un feed</h2></div><span id="editing-badge" class="badge">OPML + JSON</span></div>
+        <form id="feed-form">
+          <div class="form-grid">
+            <label class="field field-wide"><span><span data-i18n="visible_name">Nombre visible</span> <b>*</b></span><input name="title" required maxlength="250" placeholder="Ej. Noticias del país" data-i18n-placeholder="visible_name_example"></label>
+            <label class="field field-wide"><span><span data-i18n="feed_url">URL del feed</span> <b>*</b></span><input name="feed_url" type="url" required placeholder="https://sitio.com/feed.xml"></label>
+            <label class="field field-wide"><span><span data-i18n="opml_text">Texto OPML</span> <b>*</b></span><input name="text" required maxlength="250" placeholder="Nombre del outline" data-i18n-placeholder="outline_name"></label>
+            <label class="field field-wide"><span data-i18n="description">Descripción</span><textarea name="description" rows="2" placeholder="Resumen del feed" data-i18n-placeholder="feed_summary"></textarea></label>
+            <label class="field"><span data-i18n="website">Sitio web</span><input name="website_url" type="url" placeholder="https://sitio.com"></label>
+            <label class="field"><span data-i18n="category">Categoría</span><input name="category" placeholder="Noticias, tecnología…" data-i18n-placeholder="category_example"></label>
+          </div>
+
+          <div class="json-section">
+            <div class="section-title"><div><p class="eyebrow" data-i18n="required_config">CONFIGURACIÓN OBLIGATORIA</p><h3 data-i18n="json_details">Datos complementarios JSON</h3></div><span class="json-tag">.json</span></div>
+            <p class="helper" data-i18n="json_helper">Al agregar desde OPML, completa esta configuración para crear también su ficha JSON.</p>
+            <div class="json-grid">
+              <label class="field"><span>article_fields <b>*</b></span><textarea name="article_fields" class="code code-fields" rows="10" spellcheck="false">{}</textarea><small data-i18n="json_object_help">Objeto JSON, ej. { "title": ["item/title"] }</small></label>
+              <div class="json-stack">
+                <label class="field"><span>article_nodes <b>*</b></span><textarea name="article_nodes" class="code code-nodes" rows="5" spellcheck="false">[]</textarea><small data-i18n="nodes_help">Lista de nodos XML observados.</small></label>
+                <label class="field"><span>languages <b>*</b></span><textarea name="languages" class="code code-languages" rows="4" spellcheck="false">[]</textarea><small data-i18n="languages_help">Lista, ej. [{"code":"es","name":"Spanish"}]</small></label>
+              </div>
+            </div>
+          </div>
+          <div class="form-actions"><button id="remove-button" class="button button-danger-quiet" type="button" data-i18n="remove_feed">Eliminar feed</button><button id="apply-button" class="button button-dark" type="submit" data-i18n="apply_catalog">Aplicar al catálogo</button></div>
+        </form>
+      </section>
+    </section>
+
+    <section class="preview panel">
+      <div class="preview-head"><div><p class="eyebrow" data-i18n="preview">VISTA PREVIA</p><h2 data-i18n="feed_content">Contenido del feed</h2></div><a id="open-feed" class="text-link" target="_blank" rel="noreferrer" data-i18n="open_feed">Abrir feed ↗</a></div>
+      <div id="preview-empty" class="preview-empty"><span class="preview-icon">↗</span><div><strong data-i18n="choose_feed_preview">Elige un feed para previsualizarlo</strong><p data-i18n="iframe_note">Su contenido se abrirá aquí cuando el sitio permita mostrarlo en un iframe.</p></div></div>
+      <iframe id="feed-frame" title="Vista previa del feed seleccionado" data-i18n-title="iframe_title" sandbox="allow-same-origin allow-scripts allow-popups" referrerpolicy="no-referrer" loading="lazy"></iframe>
+    </section>
+    <footer><span><span data-i18n="saved_files">Los cambios se escriben en</span> <code>data/countries/</code></span><span>OPML ↔ JSON</span></footer>
+  </main>
+  <script src="/app.js?v=bilingual-layout-1" defer></script>
+</body>
+</html>
