@@ -1,0 +1,22 @@
+{
+  "country": {
+    "code": "GUF",
+    "name": "French Guiana"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://www.guyaweb.com/flux-agenda/",
+      "feed_url": "http://www.guyaweb.com/flux-agenda/",
+      "title": "guyaweb.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    }
+  ]
+}

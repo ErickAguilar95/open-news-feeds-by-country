@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Tajikistan (TJK)</title>
+  </head>
+  <body>
+    <outline text="Tajikistan" title="Tajikistan">
+      <outline type="rss" text="asiaplustj.info - rss - en" title="asiaplustj.info - rss - en" xmlUrl="https://asiaplustj.info/en/rss" />
+      <outline type="rss" text="asiaplustj.info - rss - ru" title="asiaplustj.info - rss - ru" xmlUrl="https://asiaplustj.info/ru/rss" />
+      <outline type="rss" text="avesta.tj - feed" title="avesta.tj - feed" xmlUrl="https://avesta.tj/feed/" />
+      <outline type="rss" text="khovar.tj - feed" title="khovar.tj - feed" xmlUrl="https://khovar.tj/feed/" />
+    </outline>
+  </body>
+</opml>

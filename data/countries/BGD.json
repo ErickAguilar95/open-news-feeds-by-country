@@ -1,0 +1,390 @@
+{
+  "country": {
+    "code": "BGD",
+    "name": "Bangladesh"
+  },
+  "feed_count": 16,
+  "feeds": [
+    {
+      "id": "https://www.banglanews24.com/rss/rss.xml",
+      "feed_url": "https://www.banglanews24.com/rss/rss.xml",
+      "title": "banglanews24.com - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.banglatribune.com/feed/",
+      "feed_url": "https://www.banglatribune.com/feed/",
+      "title": "banglatribune.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.bd24live.com/feed",
+      "feed_url": "https://www.bd24live.com/feed",
+      "title": "bd24live.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://bdnews24.com/?widgetName=rssfeed&widgetId=1150&getXmlFeed=true",
+      "feed_url": "https://bdnews24.com/?widgetName=rssfeed&widgetId=1150&getXmlFeed=true",
+      "title": "bdnews24.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.dhakapost.com/rss/rss.xml",
+      "feed_url": "https://www.dhakapost.com/rss/rss.xml",
+      "title": "dhakapost.com - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://en.prothomalo.com/stories.rss",
+      "feed_url": "https://en.prothomalo.com/stories.rss",
+      "title": "en.prothomalo.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.jagonews24.com/rss/rss.xml",
+      "feed_url": "https://www.jagonews24.com/rss/rss.xml",
+      "title": "jagonews24.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:rights",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sv",
+          "name": "Swedish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.jugantor.com/feed/rss.xml",
+      "feed_url": "https://www.jugantor.com/feed/rss.xml",
+      "title": "jugantor.com - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.kalerkantho.com/rss.xml",
+      "feed_url": "http://www.kalerkantho.com/rss.xml",
+      "title": "kalerkantho.com - rss - http",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.kalerkantho.com/rss.xml",
+      "feed_url": "https://www.kalerkantho.com/rss.xml",
+      "title": "kalerkantho.com - rss - https",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.prothomalo.com/feed/",
+      "feed_url": "https://www.prothomalo.com/feed/",
+      "title": "prothomalo.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:author",
+        "item/atom:author/atom:name",
+        "item/atom:author/atom:uri",
+        "item/atom:updated",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/media:keywords",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "bn",
+          "name": "Bangla"
+        }
+      ]
+    },
+    {
+      "id": "https://www.prothomalo.com/stories.rss",
+      "feed_url": "https://www.prothomalo.com/stories.rss",
+      "title": "prothomalo.com - stories",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:author",
+        "item/atom:author/atom:name",
+        "item/atom:author/atom:uri",
+        "item/atom:updated",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/media:keywords",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thedailystar.net/news/bangladesh/rss.xml",
+      "feed_url": "https://www.thedailystar.net/news/bangladesh/rss.xml",
+      "title": "thedailystar.net - rss - bangladesh",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title",
+        "item/title/a"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thedailystar.net/business/rss.xml",
+      "feed_url": "https://www.thedailystar.net/business/rss.xml",
+      "title": "thedailystar.net - rss - business",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title",
+        "item/title/a"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thedailystar.net/frontpage/rss.xml",
+      "feed_url": "https://www.thedailystar.net/frontpage/rss.xml",
+      "title": "thedailystar.net - rss - frontpage",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/description/br",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title",
+        "item/title/a"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thedailystar.net/opinion/rss.xml",
+      "feed_url": "https://www.thedailystar.net/opinion/rss.xml",
+      "title": "thedailystar.net - rss - opinion",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title",
+        "item/title/a"
+      ],
+      "languages": []
+    }
+  ]
+}

@@ -1,0 +1,1046 @@
+{
+  "country": {
+    "code": "BRA",
+    "name": "Brazil"
+  },
+  "feed_count": 29,
+  "feeds": [
+    {
+      "id": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+      "feed_url": "https://agenciabrasil.ebc.com.br/rss/economia/feed.xml",
+      "title": "agenciabrasil.ebc.com.br - feed - economia",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/imagem-destaque",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "feed_url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+      "title": "agenciabrasil.ebc.com.br - feed - politica",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/imagem-destaque",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "feed_url": "https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml",
+      "title": "agenciabrasil.ebc.com.br - feed - ultimasnoticias",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/imagem-destaque",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://www.atarde.com.br/rss",
+      "feed_url": "https://www.atarde.com.br/rss",
+      "title": "atarde.com.br - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "http://www.brasilwire.com/feed/",
+      "feed_url": "http://www.brasilwire.com/feed/",
+      "title": "brasilwire.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.cnnbrasil.com.br/feed/",
+      "feed_url": "https://www.cnnbrasil.com.br/feed/",
+      "title": "cnnbrasil.com.br - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.cnnbrasil.com.br/rss/",
+      "feed_url": "https://www.cnnbrasil.com.br/rss/",
+      "title": "cnnbrasil.com.br - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://www.correio24horas.com.br/rss",
+      "feed_url": "https://www.correio24horas.com.br/rss",
+      "title": "correio24horas.com.br - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/",
+      "feed_url": "https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/",
+      "title": "estadao.com.br",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://exame.com/feed/",
+      "feed_url": "https://exame.com/feed/",
+      "title": "exame.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/enclosure/url",
+        "item/link",
+        "item/mediaurl",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://extra.globo.com/rss/extra",
+      "feed_url": "https://extra.globo.com/rss/extra",
+      "title": "extra.globo.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+      "feed_url": "https://feeds.bbci.co.uk/portuguese/rss.xml",
+      "title": "feeds.bbci.co.uk - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+      "feed_url": "https://feeds.folha.uol.com.br/emcimadahora/rss091.xml",
+      "title": "feeds.folha.uol.com.br - rss091 - emcimadahora",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "feed_url": "https://feeds.folha.uol.com.br/mercado/rss091.xml",
+      "title": "feeds.folha.uol.com.br - rss091 - mercado",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+      "feed_url": "https://feeds.folha.uol.com.br/mundo/rss091.xml",
+      "title": "feeds.folha.uol.com.br - rss091 - mundo",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+      "feed_url": "https://feeds.folha.uol.com.br/poder/rss091.xml",
+      "title": "feeds.folha.uol.com.br - rss091 - poder",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://g1.globo.com/rss/g1/economia/",
+      "feed_url": "https://g1.globo.com/rss/g1/economia/",
+      "title": "g1.globo.com - economia",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://g1.globo.com/rss/g1/",
+      "feed_url": "https://g1.globo.com/rss/g1/",
+      "title": "g1.globo.com - g1",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://g1.globo.com/rss/g1/mundo/",
+      "feed_url": "https://g1.globo.com/rss/g1/mundo/",
+      "title": "g1.globo.com - mundo",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://g1.globo.com/rss/g1/politica/",
+      "feed_url": "https://g1.globo.com/rss/g1/politica/",
+      "title": "g1.globo.com - politica",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://ge.globo.com/rss/ge",
+      "feed_url": "https://ge.globo.com/rss/ge",
+      "title": "ge.globo.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://jc.uol.com.br/ultimas/rss.xml",
+      "feed_url": "https://jc.uol.com.br/ultimas/rss.xml",
+      "title": "jc.uol.com.br - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://jornaldebrasilia.com.br/feed/",
+      "feed_url": "https://jornaldebrasilia.com.br/feed/",
+      "title": "jornaldebrasilia.com.br - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://oglobo.globo.com/rss/oglobo",
+      "feed_url": "https://oglobo.globo.com/rss/oglobo",
+      "title": "oglobo.globo.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:subtitle",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://www.poder360.com.br/feed/",
+      "feed_url": "https://www.poder360.com.br/feed/",
+      "title": "poder360.com.br - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://riotimesonline.com/feed/",
+      "feed_url": "https://riotimesonline.com/feed/",
+      "title": "riotimesonline.com - feed - https - https://riotimesonline.com/feed/",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.riotimesonline.com/feed/",
+      "feed_url": "https://www.riotimesonline.com/feed/",
+      "title": "riotimesonline.com - feed - https - https://www.riotimesonline.com/feed/",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://rss.home.uol.com.br/index.xml",
+      "feed_url": "http://rss.home.uol.com.br/index.xml",
+      "title": "rss.home.uol.com.br",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    },
+    {
+      "id": "https://veja.abril.com.br/rss/",
+      "feed_url": "https://veja.abril.com.br/rss/",
+      "title": "veja.abril.com.br - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/source",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "pt",
+          "name": "Portuguese"
+        }
+      ]
+    }
+  ]
+}

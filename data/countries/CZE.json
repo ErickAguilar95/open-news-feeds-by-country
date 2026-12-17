@@ -1,0 +1,862 @@
+{
+  "country": {
+    "code": "CZE",
+    "name": "Czechia"
+  },
+  "feed_count": 24,
+  "feeds": [
+    {
+      "id": "http://www.ahaonline.cz/rss.php",
+      "feed_url": "http://www.ahaonline.cz/rss.php",
+      "title": "ahaonline.cz - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/top",
+        "item/updateDate"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "http://www.blesk.cz/rss/",
+      "feed_url": "http://www.blesk.cz/rss/",
+      "title": "blesk.cz - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/top",
+        "item/updateDate"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+      "feed_url": "https://ct24.ceskatelevize.cz/rss/hlavni-zpravy",
+      "title": "ct24.ceskatelevize.cz",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.denik.cz/rss/sport.html",
+      "feed_url": "http://www.denik.cz/rss/sport.html",
+      "title": "denik.cz - sport",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://www.denik.cz/rss/vse.xml",
+      "feed_url": "https://www.denik.cz/rss/vse.xml",
+      "title": "denik.cz - vse",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.echo24.cz/rss/s",
+      "feed_url": "https://www.echo24.cz/rss/s",
+      "title": "echo24.cz",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:image",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://english.radio.cz/rcz-rss/en",
+      "feed_url": "https://english.radio.cz/rcz-rss/en",
+      "title": "english.radio.cz",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/itunes:summary"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/itunes:duration",
+        "item/itunes:image",
+        "item/itunes:summary",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.expats.cz/feed/",
+      "feed_url": "https://www.expats.cz/feed/",
+      "title": "expats.cz - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://feeds.feedburner.com/penize?format=xml",
+      "feed_url": "http://feeds.feedburner.com/penize?format=xml",
+      "title": "feeds.feedburner.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://www.forum24.cz/feed",
+      "feed_url": "https://www.forum24.cz/feed",
+      "title": "forum24.cz - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://hn.cz/?m=rss",
+      "feed_url": "https://hn.cz/?m=rss",
+      "title": "hn.cz",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://ihned.cz/?p=000000_rss",
+      "feed_url": "http://ihned.cz/?p=000000_rss",
+      "title": "ihned.cz",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://www.irozhlas.cz/rss/irozhlas",
+      "feed_url": "https://www.irozhlas.cz/rss/irozhlas",
+      "title": "irozhlas.cz",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.kurzy.cz/zpravy/util/forext.dat?type=rss",
+      "feed_url": "http://www.kurzy.cz/zpravy/util/forext.dat?type=rss",
+      "title": "kurzy.cz",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/comments",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "http://www.novinky.cz/rss/",
+      "feed_url": "http://www.novinky.cz/rss/",
+      "title": "novinky.cz - rss - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:_cls",
+        "item/szn:authors",
+        "item/szn:authors/value",
+        "item/szn:ccid",
+        "item/szn:image",
+        "item/szn:image/szn:height",
+        "item/szn:image/szn:previewtype",
+        "item/szn:image/szn:title",
+        "item/szn:image/szn:url",
+        "item/szn:sections",
+        "item/szn:sections/value",
+        "item/szn:uid",
+        "item/szn:video",
+        "item/szn:video/szn:_cls",
+        "item/szn:video/szn:customId",
+        "item/szn:video/szn:duration",
+        "item/szn:video/szn:expiration",
+        "item/szn:video/szn:mmid",
+        "item/szn:video/szn:showAdvert",
+        "item/szn:video/szn:sources",
+        "item/szn:video/szn:sources/szn:source",
+        "item/szn:video/szn:url",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://www.novinky.cz/rss",
+      "feed_url": "https://www.novinky.cz/rss",
+      "title": "novinky.cz - rss - https",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:_cls",
+        "item/szn:authors",
+        "item/szn:authors/value",
+        "item/szn:ccid",
+        "item/szn:image",
+        "item/szn:image/szn:height",
+        "item/szn:image/szn:previewtype",
+        "item/szn:image/szn:title",
+        "item/szn:image/szn:url",
+        "item/szn:sections",
+        "item/szn:sections/value",
+        "item/szn:uid",
+        "item/szn:video",
+        "item/szn:video/szn:_cls",
+        "item/szn:video/szn:customId",
+        "item/szn:video/szn:duration",
+        "item/szn:video/szn:expiration",
+        "item/szn:video/szn:mmid",
+        "item/szn:video/szn:showAdvert",
+        "item/szn:video/szn:sources",
+        "item/szn:video/szn:sources/szn:source",
+        "item/szn:video/szn:url",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
+      "feed_url": "https://servis.idnes.cz/rss.aspx?c=zpravodaj",
+      "title": "servis.idnes.cz - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://servis.lidovky.cz/rss.aspx?c=ln_lidovky",
+      "feed_url": "http://servis.lidovky.cz/rss.aspx?c=ln_lidovky",
+      "title": "servis.lidovky.cz - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://www.seznamzpravy.cz/rss",
+      "feed_url": "https://www.seznamzpravy.cz/rss",
+      "title": "seznamzpravy.cz - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:_cls",
+        "item/szn:additionalType",
+        "item/szn:authors",
+        "item/szn:authors/value",
+        "item/szn:ccid",
+        "item/szn:image",
+        "item/szn:image/szn:height",
+        "item/szn:image/szn:previewtype",
+        "item/szn:image/szn:title",
+        "item/szn:image/szn:url",
+        "item/szn:sections",
+        "item/szn:sections/value",
+        "item/szn:uid",
+        "item/szn:video",
+        "item/szn:video/szn:_cls",
+        "item/szn:video/szn:customId",
+        "item/szn:video/szn:duration",
+        "item/szn:video/szn:expiration",
+        "item/szn:video/szn:mmid",
+        "item/szn:video/szn:showAdvert",
+        "item/szn:video/szn:sources",
+        "item/szn:video/szn:sources/szn:source",
+        "item/szn:video/szn:url",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.showbiz.cz/feed/",
+      "feed_url": "http://www.showbiz.cz/feed/",
+      "title": "showbiz.cz - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "http://www.sport.cz/rss2/",
+      "feed_url": "http://www.sport.cz/rss2/",
+      "title": "sport.cz",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:_cls",
+        "item/szn:authors",
+        "item/szn:authors/value",
+        "item/szn:ccid",
+        "item/szn:image",
+        "item/szn:image/szn:height",
+        "item/szn:image/szn:previewtype",
+        "item/szn:image/szn:title",
+        "item/szn:image/szn:url",
+        "item/szn:sections",
+        "item/szn:sections/value",
+        "item/szn:uid",
+        "item/szn:video",
+        "item/szn:video/szn:_cls",
+        "item/szn:video/szn:customId",
+        "item/szn:video/szn:duration",
+        "item/szn:video/szn:expiration",
+        "item/szn:video/szn:mmid",
+        "item/szn:video/szn:showAdvert",
+        "item/szn:video/szn:sources",
+        "item/szn:video/szn:sources/szn:source",
+        "item/szn:video/szn:url",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "http://www.super.cz/rss2/",
+      "feed_url": "http://www.super.cz/rss2/",
+      "title": "super.cz",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/szn:_cls",
+        "item/szn:authors",
+        "item/szn:authors/value",
+        "item/szn:ccid",
+        "item/szn:image",
+        "item/szn:image/szn:height",
+        "item/szn:image/szn:previewtype",
+        "item/szn:image/szn:title",
+        "item/szn:image/szn:url",
+        "item/szn:sections",
+        "item/szn:sections/value",
+        "item/szn:uid",
+        "item/szn:video",
+        "item/szn:video/szn:_cls",
+        "item/szn:video/szn:customId",
+        "item/szn:video/szn:duration",
+        "item/szn:video/szn:expiration",
+        "item/szn:video/szn:mmid",
+        "item/szn:video/szn:showAdvert",
+        "item/szn:video/szn:sources",
+        "item/szn:video/szn:sources/szn:source",
+        "item/szn:video/szn:url",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "http://zpravy.aktualne.cz/rss/",
+      "feed_url": "http://zpravy.aktualne.cz/rss/",
+      "title": "zpravy.aktualne.cz - rss - http",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "cs",
+          "name": "Czech"
+        }
+      ]
+    },
+    {
+      "id": "https://zpravy.aktualne.cz/rss/",
+      "feed_url": "https://zpravy.aktualne.cz/rss/",
+      "title": "zpravy.aktualne.cz - rss - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

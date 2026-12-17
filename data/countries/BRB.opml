@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Barbados (BRB)</title>
+  </head>
+  <body>
+    <outline text="Barbados" title="Barbados">
+      <outline type="rss" text="barbadostoday.bb - feed - http" title="barbadostoday.bb - feed - http" xmlUrl="http://www.barbadostoday.bb/feed/" htmlUrl="http://barbadostoday.bb/" />
+      <outline type="rss" text="barbadostoday.bb - feed - https" title="barbadostoday.bb - feed - https" xmlUrl="https://barbadostoday.bb/feed/" />
+      <outline type="rss" text="barbadosunderground.net - feed" title="barbadosunderground.net - feed" xmlUrl="https://barbadosunderground.net/feed/" />
+      <outline type="rss" text="cbc.bb - feed" title="cbc.bb - feed" xmlUrl="https://www.cbc.bb/feed" />
+      <outline type="rss" text="nationnews.com - feed" title="nationnews.com - feed" xmlUrl="https://www.nationnews.com/feed/" />
+      <outline type="rss" text="nationnews.com - rss" title="nationnews.com - rss" xmlUrl="http://www.nationnews.com/feed/rss" htmlUrl="http://www.nationnews.com/" />
+      <outline type="rss" text="theguardian.com - rss" title="theguardian.com - rss" xmlUrl="http://www.theguardian.com/world/barbados/rss" htmlUrl="http://vob929.ocmnet.net/" />
+    </outline>
+  </body>
+</opml>

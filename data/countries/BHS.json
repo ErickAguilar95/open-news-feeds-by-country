@@ -1,0 +1,268 @@
+{
+  "country": {
+    "code": "BHS",
+    "name": "Bahamas"
+  },
+  "feed_count": 7,
+  "feeds": [
+    {
+      "id": "https://bahamaschronicle.com/feed/",
+      "feed_url": "https://bahamaschronicle.com/feed/",
+      "title": "bahamaschronicle.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://bahamaspress.com/feed/",
+      "feed_url": "http://bahamaspress.com/feed/",
+      "title": "bahamaspress.com - feed - http",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://bahamaspress.com/feed/",
+      "feed_url": "https://bahamaspress.com/feed/",
+      "title": "bahamaspress.com - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://bahamaspress.com/category/news/feed/",
+      "feed_url": "http://bahamaspress.com/category/news/feed/",
+      "title": "bahamaspress.com - feed - news",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://ournews.bs/feed/",
+      "feed_url": "https://ournews.bs/feed/",
+      "title": "ournews.bs - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.tribune242.com/rss/headlines/",
+      "feed_url": "http://www.tribune242.com/rss/headlines/",
+      "title": "tribune242.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://znsbahamas.com/feed/",
+      "feed_url": "https://znsbahamas.com/feed/",
+      "title": "znsbahamas.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    }
+  ]
+}

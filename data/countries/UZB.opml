@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Uzbekistan (UZB)</title>
+  </head>
+  <body>
+    <outline text="Uzbekistan" title="Uzbekistan">
+      <outline type="rss" text="daryo.uz - feed - en" title="daryo.uz - feed - en" xmlUrl="https://daryo.uz/en/feed/" />
+      <outline type="rss" text="daryo.uz - feed - https" title="daryo.uz - feed - https" xmlUrl="https://daryo.uz/feed/" />
+      <outline type="rss" text="gazeta.uz - rss - en" title="gazeta.uz - rss - en" xmlUrl="https://www.gazeta.uz/en/rss/" />
+      <outline type="rss" text="gazeta.uz - rss - http" title="gazeta.uz - rss - http" xmlUrl="http://www.gazeta.uz/rss/" htmlUrl="http://gazeta.uz/" />
+      <outline type="rss" text="gazeta.uz - rss - ru" title="gazeta.uz - rss - ru" xmlUrl="https://www.gazeta.uz/ru/rss/" />
+      <outline type="rss" text="kun.uz - rss - news - en" title="kun.uz - rss - news - en" xmlUrl="https://kun.uz/en/news/rss" />
+      <outline type="rss" text="kun.uz - rss - news - https" title="kun.uz - rss - news - https" xmlUrl="https://kun.uz/news/rss" />
+      <outline type="rss" text="podrobno.uz - rss" title="podrobno.uz - rss" xmlUrl="https://podrobno.uz/rss/" />
+      <outline type="rss" text="review.uz - rss" title="review.uz - rss" xmlUrl="https://review.uz/rss" />
+      <outline type="rss" text="spot.uz - rss" title="spot.uz - rss" xmlUrl="https://www.spot.uz/rss/" />
+      <outline type="rss" text="uza.uz - rss" title="uza.uz - rss" xmlUrl="https://uza.uz/en/rss" />
+      <outline type="rss" text="uzdaily.uz - rss" title="uzdaily.uz - rss" xmlUrl="https://uzdaily.uz/en/rss" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,668 @@
+{
+  "country": {
+    "code": "SRB",
+    "name": "Serbia"
+  },
+  "feed_count": 18,
+  "feeds": [
+    {
+      "id": "https://www.b92.net/feed/",
+      "feed_url": "https://www.b92.net/feed/",
+      "title": "b92.net - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://balkaninsight.com/feed/",
+      "feed_url": "https://balkaninsight.com/feed/",
+      "title": "balkaninsight.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.blic.rs/rss/danasnje-vesti",
+      "feed_url": "http://www.blic.rs/rss/danasnje-vesti",
+      "title": "blic.rs",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "bs",
+          "name": "Bosnian"
+        }
+      ]
+    },
+    {
+      "id": "https://www.cenzolovka.rs/feed/",
+      "feed_url": "https://www.cenzolovka.rs/feed/",
+      "title": "cenzolovka.rs - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://crittendenpress.blogspot.com/feeds/posts/default?alt=rss",
+      "feed_url": "http://crittendenpress.blogspot.com/feeds/posts/default?alt=rss",
+      "title": "crittendenpress.blogspot.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/author",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/thr:total",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.danas.rs/feed/",
+      "feed_url": "https://www.danas.rs/feed/",
+      "title": "danas.rs - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:player",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.danas.rs/rss/rss.asp?column_id=0",
+      "feed_url": "http://www.danas.rs/rss/rss.asp?column_id=0",
+      "title": "danas.rs - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:player",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "sr",
+          "name": "Serbian"
+        }
+      ]
+    },
+    {
+      "id": "https://insajder.net/feed.xml",
+      "feed_url": "https://insajder.net/feed.xml",
+      "title": "insajder.net - feed",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.juznevesti.com/feed/",
+      "feed_url": "https://www.juznevesti.com/feed/",
+      "title": "juznevesti.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:player",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.kurir-info.rs/rss/zabava/",
+      "feed_url": "http://www.kurir-info.rs/rss/zabava/",
+      "title": "kurir-info.rs",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "bs",
+          "name": "Bosnian"
+        }
+      ]
+    },
+    {
+      "id": "https://n1info.rs/feed/",
+      "feed_url": "https://n1info.rs/feed/",
+      "title": "n1info.rs - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "bs",
+          "name": "Bosnian"
+        }
+      ]
+    },
+    {
+      "id": "http://www.naslovi.net/rss/politika/",
+      "feed_url": "http://www.naslovi.net/rss/politika/",
+      "title": "naslovi.net",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sr",
+          "name": "Serbian"
+        }
+      ]
+    },
+    {
+      "id": "https://nova.rs/feed/",
+      "feed_url": "https://nova.rs/feed/",
+      "title": "nova.rs - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.novosti.rs/rss/rss-vesti",
+      "feed_url": "http://www.novosti.rs/rss/rss-vesti",
+      "title": "novosti.rs",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hr",
+          "name": "Croatian"
+        }
+      ]
+    },
+    {
+      "id": "http://www.pirotskevesti.rs/sport/13135/feed/",
+      "feed_url": "http://www.pirotskevesti.rs/sport/13135/feed/",
+      "title": "pirotskevesti.rs - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "hr",
+          "name": "Croatian"
+        }
+      ]
+    },
+    {
+      "id": "https://www.politika.rs/rss/",
+      "feed_url": "https://www.politika.rs/rss/",
+      "title": "politika.rs - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.rts.rs/vesti/rss.html",
+      "feed_url": "https://www.rts.rs/vesti/rss.html",
+      "title": "rts.rs - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/image",
+        "item/image/img",
+        "item/link",
+        "item/pubDate",
+        "item/thumb",
+        "item/thumb/img",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sr",
+          "name": "Serbian"
+        }
+      ]
+    },
+    {
+      "id": "https://vreme.com/feed/",
+      "feed_url": "https://vreme.com/feed/",
+      "title": "vreme.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

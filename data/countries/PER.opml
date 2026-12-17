@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Peru (PER)</title>
+  </head>
+  <body>
+    <outline text="Peru" title="Peru">
+      <outline type="rss" text="andina.pe - rss" title="andina.pe - rss" xmlUrl="https://andina.pe/agencia/rss.aspx" />
+      <outline type="rss" text="diariocorreo.pe - rss" title="diariocorreo.pe - rss" xmlUrl="https://diariocorreo.pe/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://diariocorreo.pe/" />
+      <outline type="rss" text="elcomercio.pe - rss" title="elcomercio.pe - rss" xmlUrl="https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://elcomercio.pe/" />
+      <outline type="rss" text="gestion.pe - rss" title="gestion.pe - rss" xmlUrl="https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://gestion.pe/" />
+      <outline type="rss" text="idl-reporteros.pe - feed" title="idl-reporteros.pe - feed" xmlUrl="https://www.idl-reporteros.pe/feed/" />
+      <outline type="rss" text="larepublica.pe" title="larepublica.pe" xmlUrl="https://larepublica.pe/rss/home.xml" htmlUrl="https://larepublica.pe/" />
+      <outline type="rss" text="libero.pe" title="libero.pe" xmlUrl="https://libero.pe/rss/home.xml" htmlUrl="https://libero.pe/" />
+      <outline type="rss" text="losandes.com.pe - feed" title="losandes.com.pe - feed" xmlUrl="https://losandes.com.pe/feed/" htmlUrl="https://losandes.com.pe/" />
+      <outline type="rss" text="perureports.com - feed" title="perureports.com - feed" xmlUrl="https://perureports.com/feed/" />
+      <outline type="rss" text="rpp.pe - feed" title="rpp.pe - feed" xmlUrl="https://rpp.pe/feed" />
+      <outline type="rss" text="trome.com - rss" title="trome.com - rss" xmlUrl="https://trome.com/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://trome.pe/" />
+      <outline type="rss" text="wayka.pe - feed" title="wayka.pe - feed" xmlUrl="https://wayka.pe/feed/" />
+    </outline>
+  </body>
+</opml>

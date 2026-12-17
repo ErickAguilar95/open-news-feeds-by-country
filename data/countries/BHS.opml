@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bahamas (BHS)</title>
+  </head>
+  <body>
+    <outline text="Bahamas" title="Bahamas">
+      <outline type="rss" text="bahamaschronicle.com - feed" title="bahamaschronicle.com - feed" xmlUrl="https://bahamaschronicle.com/feed/" />
+      <outline type="rss" text="bahamaspress.com - feed - http" title="bahamaspress.com - feed - http" xmlUrl="http://bahamaspress.com/feed/" htmlUrl="http://bahamaspress.com/" />
+      <outline type="rss" text="bahamaspress.com - feed - https" title="bahamaspress.com - feed - https" xmlUrl="https://bahamaspress.com/feed/" />
+      <outline type="rss" text="bahamaspress.com - feed - news" title="bahamaspress.com - feed - news" xmlUrl="http://bahamaspress.com/category/news/feed/" htmlUrl="http://bahamaslocal.com/" />
+      <outline type="rss" text="ournews.bs - feed" title="ournews.bs - feed" xmlUrl="https://ournews.bs/feed/" />
+      <outline type="rss" text="tribune242.com" title="tribune242.com" xmlUrl="http://www.tribune242.com/rss/headlines/" />
+      <outline type="rss" text="znsbahamas.com - feed" title="znsbahamas.com - feed" xmlUrl="https://znsbahamas.com/feed/" />
+    </outline>
+  </body>
+</opml>

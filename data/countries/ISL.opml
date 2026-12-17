@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Iceland (ISL)</title>
+  </head>
+  <body>
+    <outline text="Iceland" title="Iceland">
+      <outline type="rss" text="dv.is - feed" title="dv.is - feed" xmlUrl="https://www.dv.is/feed/" />
+      <outline type="rss" text="dv.is - straumur" title="dv.is - straumur" xmlUrl="http://www.dv.is/straumur/" htmlUrl="http://dv.is/" />
+      <outline type="rss" text="feykir.is - feed" title="feykir.is - feed" xmlUrl="http://www.feykir.is/feed" htmlUrl="http://feykir.is/" />
+      <outline type="rss" text="grapevine.is - feed" title="grapevine.is - feed" xmlUrl="https://grapevine.is/feed/" />
+      <outline type="rss" text="heimildin.is - rss" title="heimildin.is - rss" xmlUrl="https://heimildin.is/rss/" />
+      <outline type="rss" text="icelandreview.com - feed" title="icelandreview.com - feed" xmlUrl="https://www.icelandreview.com/feed/" />
+      <outline type="rss" text="mannlif.is - rss" title="mannlif.is - rss" xmlUrl="https://www.mannlif.is/rss" />
+      <outline type="rss" text="mbl.is - erlent" title="mbl.is - erlent" xmlUrl="https://www.mbl.is/feeds/erlent/" />
+      <outline type="rss" text="mbl.is - fp" title="mbl.is - fp" xmlUrl="https://www.mbl.is/feeds/fp/" />
+      <outline type="rss" text="mbl.is - innlent" title="mbl.is - innlent" xmlUrl="https://www.mbl.is/feeds/innlent/" />
+      <outline type="rss" text="mbl.is - mbl-frettir-forsida" title="mbl.is - mbl-frettir-forsida" xmlUrl="http://www.mbl.is/mbl-frettir-forsida" htmlUrl="http://mbl.is/" />
+      <outline type="rss" text="ruv.is - english" title="ruv.is - english" xmlUrl="https://www.ruv.is/rss/english" />
+      <outline type="rss" text="ruv.is - frettir - rss - http" title="ruv.is - frettir - rss - http" xmlUrl="http://www.ruv.is/rss/frettir" htmlUrl="http://ruv.is/" />
+      <outline type="rss" text="ruv.is - frettir - rss - https" title="ruv.is - frettir - rss - https" xmlUrl="https://www.ruv.is/rss/frettir" />
+      <outline type="rss" text="vb.is - rss" title="vb.is - rss" xmlUrl="https://vb.is/rss/" />
+      <outline type="rss" text="visir.is - allt" title="visir.is - allt" xmlUrl="https://www.visir.is/rss/allt" />
+      <outline type="rss" text="visir.is - section" title="visir.is - section" xmlUrl="http://www.visir.is/apps/pbcs.dll/section?Category=FRETTIR&amp;Template=rss&amp;mime=xml" htmlUrl="http://visir.is/" />
+    </outline>
+  </body>
+</opml>

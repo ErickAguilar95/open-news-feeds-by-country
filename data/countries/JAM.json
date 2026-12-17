@@ -1,0 +1,427 @@
+{
+  "country": {
+    "code": "JAM",
+    "name": "Jamaica"
+  },
+  "feed_count": 9,
+  "feeds": [
+    {
+      "id": "https://jamaica-gleaner.com/feed/business.xml",
+      "feed_url": "https://jamaica-gleaner.com/feed/business.xml",
+      "title": "jamaica-gleaner.com - business",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://jamaica-gleaner.com/feed/news.xml",
+      "feed_url": "https://jamaica-gleaner.com/feed/news.xml",
+      "title": "jamaica-gleaner.com - news",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://jamaica-gleaner.com/feed/rss.xml",
+      "feed_url": "http://jamaica-gleaner.com/feed/rss.xml",
+      "title": "jamaica-gleaner.com - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://jamaica-star.com/feed/news.xml",
+      "feed_url": "http://jamaica-star.com/feed/news.xml",
+      "title": "jamaica-star.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.jamaicaobserver.com/category/business/feed/",
+      "feed_url": "https://www.jamaicaobserver.com/category/business/feed/",
+      "title": "jamaicaobserver.com - feed - business",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/ID",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/custom_fields",
+        "item/custom_fields/URL_of_original_post",
+        "item/custom_fields/URLs_on_previous_web_sites",
+        "item/custom_fields/_bunny_use_local",
+        "item/custom_fields/_edit_last",
+        "item/custom_fields/_edit_lock",
+        "item/custom_fields/_encloseme",
+        "item/custom_fields/_gallery_meta_box",
+        "item/custom_fields/_pingme",
+        "item/custom_fields/_thumbnail_id",
+        "item/custom_fields/_wp_old_date",
+        "item/custom_fields/_yoast_wpseo_primary_attribute",
+        "item/custom_fields/_yoast_wpseo_primary_category",
+        "item/custom_fields/_yoast_wpseo_primary_is_homepage",
+        "item/custom_fields/_yoast_wpseo_primary_news-destination",
+        "item/custom_fields/_yoast_wpseo_primary_ta_other",
+        "item/custom_fields/created_on_the_fly",
+        "item/custom_fields/custom_featured_link",
+        "item/custom_fields/disable_open_image",
+        "item/custom_fields/epaper",
+        "item/custom_fields/epopulate_extid",
+        "item/custom_fields/external_permalink",
+        "item/custom_fields/force_redirect_rel",
+        "item/custom_fields/force_redirect_to_url",
+        "item/custom_fields/frontend_author",
+        "item/custom_fields/hide_publish_date",
+        "item/custom_fields/hide_publish_title",
+        "item/custom_fields/homepage_flow_calculation",
+        "item/custom_fields/image_url",
+        "item/custom_fields/is_in_homepage_flow",
+        "item/custom_fields/is_open_article",
+        "item/custom_fields/post_author",
+        "item/custom_fields/post_catenaccio",
+        "item/custom_fields/post_featured_video",
+        "item/custom_fields/post_occhiello",
+        "item/custom_fields/tcnv_gallery",
+        "item/custom_fields/tecnavia-protected-post",
+        "item/custom_fields/tecnavia-related-posts",
+        "item/custom_fields/tecnavia-status-in-progress-duration",
+        "item/custom_fields/tecnavia_fb_page_ids",
+        "item/custom_fields/textarea_fb",
+        "item/custom_fields/video_behaviour",
+        "item/dc:creator",
+        "item/description",
+        "item/featured",
+        "item/guid",
+        "item/has_revision",
+        "item/is_homepage",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/news-destination",
+        "item/news-source",
+        "item/post_modified",
+        "item/post_modified_gmt",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/ta_other",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.jamaicaobserver.com/feed/",
+      "feed_url": "https://www.jamaicaobserver.com/feed/",
+      "title": "jamaicaobserver.com - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/ID",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/custom_fields",
+        "item/custom_fields/URL_of_original_post",
+        "item/custom_fields/URLs_on_previous_web_sites",
+        "item/custom_fields/_bunny_use_local",
+        "item/custom_fields/_edit_last",
+        "item/custom_fields/_edit_lock",
+        "item/custom_fields/_encloseme",
+        "item/custom_fields/_gallery_meta_box",
+        "item/custom_fields/_pingme",
+        "item/custom_fields/_thumbnail_id",
+        "item/custom_fields/_wp_old_date",
+        "item/custom_fields/_wp_old_slug",
+        "item/custom_fields/_yoast_wpseo_estimated-reading-time-minutes",
+        "item/custom_fields/_yoast_wpseo_primary_attribute",
+        "item/custom_fields/_yoast_wpseo_primary_category",
+        "item/custom_fields/_yoast_wpseo_primary_is_homepage",
+        "item/custom_fields/_yoast_wpseo_primary_news-destination",
+        "item/custom_fields/_yoast_wpseo_primary_ta_other",
+        "item/custom_fields/_yoast_wpseo_primary_tcvc_eventcategory",
+        "item/custom_fields/_yoast_wpseo_primary_tcvc_eventsection",
+        "item/custom_fields/_yoast_wpseo_wordproof_timestamp",
+        "item/custom_fields/created_on_the_fly",
+        "item/custom_fields/custom_featured_link",
+        "item/custom_fields/disable_open_image",
+        "item/custom_fields/epaper",
+        "item/custom_fields/epopulate_extid",
+        "item/custom_fields/external_permalink",
+        "item/custom_fields/force_redirect_rel",
+        "item/custom_fields/force_redirect_to_url",
+        "item/custom_fields/frontend_author",
+        "item/custom_fields/hide_publish_date",
+        "item/custom_fields/hide_publish_title",
+        "item/custom_fields/homepage_flow_calculation",
+        "item/custom_fields/image_url",
+        "item/custom_fields/is_in_homepage_flow",
+        "item/custom_fields/is_open_article",
+        "item/custom_fields/post_author",
+        "item/custom_fields/post_catenaccio",
+        "item/custom_fields/post_featured_video",
+        "item/custom_fields/post_occhiello",
+        "item/custom_fields/tcnv_events_organizer_details",
+        "item/custom_fields/tcnv_events_venue_details",
+        "item/custom_fields/tcnv_gallery",
+        "item/custom_fields/tcvc_events_checkbox_end",
+        "item/custom_fields/tcvc_events_endtime",
+        "item/custom_fields/tcvc_events_startdate",
+        "item/custom_fields/tecnavia-protected-post",
+        "item/custom_fields/tecnavia-related-posts",
+        "item/custom_fields/tecnavia-status-in-progress-duration",
+        "item/custom_fields/tecnavia_fb_page_ids",
+        "item/custom_fields/textarea_fb",
+        "item/custom_fields/video_behaviour",
+        "item/dc:creator",
+        "item/description",
+        "item/featured",
+        "item/guid",
+        "item/has_revision",
+        "item/is_homepage",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/news-destination",
+        "item/news-source",
+        "item/post_modified",
+        "item/post_modified_gmt",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/ta_other",
+        "item/tcvc_eventcategory",
+        "item/tcvc_eventsection",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://jis.gov.jm/feed/",
+      "feed_url": "https://jis.gov.jm/feed/",
+      "title": "jis.gov.jm - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://nationwideradiojm.com/feed/",
+      "feed_url": "https://nationwideradiojm.com/feed/",
+      "title": "nationwideradiojm.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://news.jamaica-homes.com/feed/",
+      "feed_url": "https://news.jamaica-homes.com/feed/",
+      "title": "news.jamaica-homes.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    }
+  ]
+}

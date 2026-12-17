@@ -1,0 +1,232 @@
+{
+  "country": {
+    "code": "VNM",
+    "name": "Vietnam"
+  },
+  "feed_count": 10,
+  "feeds": [
+    {
+      "id": "https://dantri.com.vn/rss/home.rss",
+      "feed_url": "https://dantri.com.vn/rss/home.rss",
+      "title": "dantri.com.vn",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://e.vnexpress.net/rss/news.rss",
+      "feed_url": "https://e.vnexpress.net/rss/news.rss",
+      "title": "e.vnexpress.net",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://en.nhandan.vn/rss/home.rss",
+      "feed_url": "https://en.nhandan.vn/rss/home.rss",
+      "title": "en.nhandan.vn",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://thanhnien.vn/rss/home.rss",
+      "feed_url": "https://thanhnien.vn/rss/home.rss",
+      "title": "thanhnien.vn",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://tienphong.vn/rss/home.rss",
+      "feed_url": "https://tienphong.vn/rss/home.rss",
+      "title": "tienphong.vn",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
+      "feed_url": "https://tuoitre.vn/rss/tin-moi-nhat.rss",
+      "title": "tuoitre.vn",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/enclosure",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.vietnamplus.vn/rss/home.rss",
+      "feed_url": "https://www.vietnamplus.vn/rss/home.rss",
+      "title": "vietnamplus.vn",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://vnexpress.net/rss/kinh-doanh.rss",
+      "feed_url": "http://vnexpress.net/rss/kinh-doanh.rss",
+      "title": "vnexpress.net - kinh-doanh - rss - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "vi",
+          "name": "Vietnamese"
+        }
+      ]
+    },
+    {
+      "id": "https://vnexpress.net/rss/kinh-doanh.rss",
+      "feed_url": "https://vnexpress.net/rss/kinh-doanh.rss",
+      "title": "vnexpress.net - kinh-doanh - rss - https",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+      "feed_url": "https://vnexpress.net/rss/tin-moi-nhat.rss",
+      "title": "vnexpress.net - tin-moi-nhat",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

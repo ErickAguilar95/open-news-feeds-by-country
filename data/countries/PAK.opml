@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Pakistan (PAK)</title>
+  </head>
+  <body>
+    <outline text="Pakistan" title="Pakistan">
+      <outline type="rss" text="app.com.pk - feed" title="app.com.pk - feed" xmlUrl="https://www.app.com.pk/feed/" />
+      <outline type="rss" text="arynews.tv - feed" title="arynews.tv - feed" xmlUrl="https://arynews.tv/feed/" />
+      <outline type="rss" text="brecorder.com" title="brecorder.com" xmlUrl="https://www.brecorder.com/feeds/latest-news" />
+      <outline type="rss" text="dailytimes.com.pk - feed" title="dailytimes.com.pk - feed" xmlUrl="https://dailytimes.com.pk/feed/" />
+      <outline type="rss" text="dailytimes.com.pk - rss_feeds" title="dailytimes.com.pk - rss_feeds" xmlUrl="http://www.dailytimes.com.pk/rss_feeds" htmlUrl="http://dailytimes.com.pk/" />
+      <outline type="rss" text="dawn.com - business" title="dawn.com - business" xmlUrl="https://www.dawn.com/feeds/business" />
+      <outline type="rss" text="dawn.com - home" title="dawn.com - home" xmlUrl="https://www.dawn.com/feeds/home" />
+      <outline type="rss" text="express.pk - feed" title="express.pk - feed" xmlUrl="https://www.express.pk/feed/" description="Latest Breaking News from Pakistan, Business, Life, Style, Cricket, Videos, Comments" htmlUrl="https://www.express.pk/" />
+      <outline type="rss" text="jang.com.pk" title="jang.com.pk" xmlUrl="https://jang.com.pk/rss/1/1" description="Daily Jang Urdu News | Pakistan News | Latest News - Breaking News" htmlUrl="https://jang.com.pk/" />
+      <outline type="rss" text="nation.com.pk" title="nation.com.pk" xmlUrl="https://nation.com.pk/rss/top-stories" htmlUrl="https://nation.com.pk/" />
+      <outline type="rss" text="newsnblogs.com - feed" title="newsnblogs.com - feed" xmlUrl="https://newsnblogs.com/feed/" description="Latest News Technology, Travel, Sports, Health and Entertainment News from World" htmlUrl="https://newsnblogs.com/" />
+      <outline type="rss" text="thenews.com.pk" title="thenews.com.pk" xmlUrl="https://www.thenews.com.pk/rss/1/1" description="The News International Pakistan's Leading English Language Newspaper." htmlUrl="https://www.thenews.com.pk/" />
+      <outline type="rss" text="tribune.com.pk" title="tribune.com.pk" xmlUrl="https://tribune.com.pk/feed/home" description="The Express Tribune keeps you up to date with all the latest happenings from Pakistan and across the world!" htmlUrl="https://tribune.com.pk/" />
+      <outline type="rss" text="urdupoint.com" title="urdupoint.com" xmlUrl="https://www.urdupoint.com/rss/urdupoint.rss" description="تازہ ترین اردو خبریں" htmlUrl="https://www.urdupoint.com/" />
+    </outline>
+  </body>
+</opml>

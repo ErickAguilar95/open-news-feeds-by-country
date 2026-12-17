@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Haiti (HTI)</title>
+  </head>
+  <body>
+    <outline text="Haiti" title="Haiti">
+      <outline type="rss" text="alterpresse.org" title="alterpresse.org" xmlUrl="https://www.alterpresse.org/spip.php?page=backend" />
+      <outline type="rss" text="haitilibre.com - rss-flash" title="haitilibre.com - rss-flash" xmlUrl="https://www.haitilibre.com/rss-flash.xml" />
+      <outline type="rss" text="haitilibre.com - rss-flash-en - http" title="haitilibre.com - rss-flash-en - http" xmlUrl="http://www.haitilibre.com/rss-flash-en.xml" htmlUrl="http://haitilibre.com/" />
+      <outline type="rss" text="haitilibre.com - rss-flash-en - https" title="haitilibre.com - rss-flash-en - https" xmlUrl="https://www.haitilibre.com/rss-flash-en.xml" />
+      <outline type="rss" text="haitistandard.com - feed" title="haitistandard.com - feed" xmlUrl="https://haitistandard.com/feed/" />
+      <outline type="rss" text="juno7.ht - feed" title="juno7.ht - feed" xmlUrl="https://www.juno7.ht/feed/" />
+      <outline type="rss" text="lenouvelliste.com - rss" title="lenouvelliste.com - rss" xmlUrl="https://lenouvelliste.com/rss" />
+      <outline type="rss" text="radiotelevisioncaraibes.com - feed" title="radiotelevisioncaraibes.com - feed" xmlUrl="https://radiotelevisioncaraibes.com/feed/" />
+      <outline type="rss" text="rezonodwes.com - feed" title="rezonodwes.com - feed" xmlUrl="https://rezonodwes.com/feed" />
+      <outline type="rss" text="vantbefinfo.com - feed" title="vantbefinfo.com - feed" xmlUrl="https://vantbefinfo.com/feed/" />
+    </outline>
+  </body>
+</opml>

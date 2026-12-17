@@ -1,0 +1,393 @@
+{
+  "country": {
+    "code": "SVN",
+    "name": "Slovenia"
+  },
+  "feed_count": 13,
+  "feeds": [
+    {
+      "id": "https://www.24ur.com/rss",
+      "feed_url": "https://www.24ur.com/rss",
+      "title": "24ur.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.delo.si/rss/",
+      "feed_url": "http://www.delo.si/rss/",
+      "title": "delo.si - rss - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sl",
+          "name": "Slovenian"
+        }
+      ]
+    },
+    {
+      "id": "https://www.delo.si/rss",
+      "feed_url": "https://www.delo.si/rss",
+      "title": "delo.si - rss - https",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://n1info.si/feed/",
+      "feed_url": "https://n1info.si/feed/",
+      "title": "n1info.si - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://nova24tv.si/feed/",
+      "feed_url": "https://nova24tv.si/feed/",
+      "title": "nova24tv.si - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.rtvslo.si/feeds/00.xml",
+      "feed_url": "https://www.rtvslo.si/feeds/00.xml",
+      "title": "rtvslo.si - 00",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.rtvslo.si/feeds/01.xml",
+      "feed_url": "http://www.rtvslo.si/feeds/01.xml",
+      "title": "rtvslo.si - 01",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sl",
+          "name": "Slovenian"
+        }
+      ]
+    },
+    {
+      "id": "https://siol.net/feeds/latest",
+      "feed_url": "https://siol.net/feeds/latest",
+      "title": "siol.net - latest",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.siol.net/rss.aspx?path=SiOL.Net",
+      "feed_url": "http://www.siol.net/rss.aspx?path=SiOL.Net",
+      "title": "siol.net - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sl",
+          "name": "Slovenian"
+        }
+      ]
+    },
+    {
+      "id": "https://sloveniatimes.com/feed/",
+      "feed_url": "https://sloveniatimes.com/feed/",
+      "title": "sloveniatimes.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.slovenskenovice.si/rss",
+      "feed_url": "http://www.slovenskenovice.si/rss",
+      "title": "slovenskenovice.si - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sl",
+          "name": "Slovenian"
+        }
+      ]
+    },
+    {
+      "id": "https://vecer.com/rss",
+      "feed_url": "https://vecer.com/rss",
+      "title": "vecer.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.zurnal24.si/feeds/latest",
+      "feed_url": "https://www.zurnal24.si/feeds/latest",
+      "title": "zurnal24.si",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Djibouti (DJI)</title>
+  </head>
+  <body>
+    <outline text="Djibouti" title="Djibouti">
+      <outline type="rss" text="human-village.org" title="human-village.org" xmlUrl="https://human-village.org/spip.php?page=backend" />
+      <outline type="rss" text="lanation.dj - feed" title="lanation.dj - feed" xmlUrl="https://www.lanation.dj/feed/" />
+      <outline type="rss" text="nacion.com - rss" title="nacion.com - rss" xmlUrl="http://www.nacion.com/rss/" htmlUrl="http://www.lanation.dj/" />
+      <outline type="rss" text="rtd.dj - feed" title="rtd.dj - feed" xmlUrl="https://www.rtd.dj/feed/" />
+    </outline>
+  </body>
+</opml>

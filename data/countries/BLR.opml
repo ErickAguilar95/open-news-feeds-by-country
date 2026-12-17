@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Belarus (BLR)</title>
+  </head>
+  <body>
+    <outline text="Belarus" title="Belarus">
+      <outline type="rss" text="belta.by - rss" title="belta.by - rss" xmlUrl="https://www.belta.by/rss" />
+      <outline type="rss" text="charter97.org - rss" title="charter97.org - rss" xmlUrl="https://charter97.org/rss.php" />
+      <outline type="rss" text="minsknews.by - feed" title="minsknews.by - feed" xmlUrl="https://minsknews.by/feed/" />
+      <outline type="rss" text="nn.by" title="nn.by" xmlUrl="http://nn.by/?c=rss-all&amp;lang=en" htmlUrl="http://nn.by/" />
+      <outline type="rss" text="onliner.by - feed" title="onliner.by - feed" xmlUrl="https://www.onliner.by/feed" />
+      <outline type="rss" text="reform.news - feed" title="reform.news - feed" xmlUrl="https://reform.news/feed" />
+    </outline>
+  </body>
+</opml>

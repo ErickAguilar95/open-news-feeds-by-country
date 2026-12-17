@@ -1,0 +1,1330 @@
+{
+  "country": {
+    "code": "CAN",
+    "name": "Canada"
+  },
+  "feed_count": 40,
+  "feeds": [
+    {
+      "id": "https://www.biv.com/rss",
+      "feed_url": "https://www.biv.com/rss",
+      "title": "biv.com - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/author",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://business.financialpost.com/feed/",
+      "feed_url": "https://business.financialpost.com/feed/",
+      "title": "business.financialpost.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://calgaryherald.com/feed",
+      "feed_url": "https://calgaryherald.com/feed",
+      "title": "calgaryherald.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://calgarysun.com/feed",
+      "feed_url": "https://calgarysun.com/feed",
+      "title": "calgarysun.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.cbc.ca/cmlink/rss-topstories",
+      "feed_url": "https://www.cbc.ca/cmlink/rss-topstories",
+      "title": "cbc.ca - rss-topstories",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:rights",
+        "item/dc:type",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://www.cbc.ca/cmlink/rss-world",
+      "feed_url": "http://www.cbc.ca/cmlink/rss-world",
+      "title": "cbc.ca - rss-world",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:rights",
+        "item/dc:type",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.dailyheraldtribune.com/feed",
+      "feed_url": "https://www.dailyheraldtribune.com/feed",
+      "title": "dailyheraldtribune.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://edmontonjournal.com/feed/",
+      "feed_url": "https://edmontonjournal.com/feed/",
+      "title": "edmontonjournal.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://edmontonsun.com/feed",
+      "feed_url": "https://edmontonsun.com/feed",
+      "title": "edmontonsun.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://feeds.feedburner.com/FP_TopStories",
+      "feed_url": "http://feeds.feedburner.com/FP_TopStories",
+      "title": "feeds.feedburner.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://globalnews.ca/canada/feed/",
+      "feed_url": "https://globalnews.ca/canada/feed/",
+      "title": "globalnews.ca - feed - canada",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/entertainment/feed/",
+      "feed_url": "https://globalnews.ca/entertainment/feed/",
+      "title": "globalnews.ca - feed - entertainment",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/environment/feed/",
+      "feed_url": "https://globalnews.ca/environment/feed/",
+      "title": "globalnews.ca - feed - environment",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/health/feed/",
+      "feed_url": "https://globalnews.ca/health/feed/",
+      "title": "globalnews.ca - feed - health",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/feed/",
+      "feed_url": "https://globalnews.ca/feed/",
+      "title": "globalnews.ca - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://globalnews.ca/money/feed/",
+      "feed_url": "https://globalnews.ca/money/feed/",
+      "title": "globalnews.ca - feed - money",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/politics/feed/",
+      "feed_url": "https://globalnews.ca/politics/feed/",
+      "title": "globalnews.ca - feed - politics",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/sports/feed/",
+      "feed_url": "https://globalnews.ca/sports/feed/",
+      "title": "globalnews.ca - feed - sports",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/tech/feed/",
+      "feed_url": "https://globalnews.ca/tech/feed/",
+      "title": "globalnews.ca - feed - tech",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://globalnews.ca/world/feed/",
+      "feed_url": "https://globalnews.ca/world/feed/",
+      "title": "globalnews.ca - feed - world",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://ici.radio-canada.ca/rss/4159",
+      "feed_url": "https://ici.radio-canada.ca/rss/4159",
+      "title": "ici.radio-canada.ca",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    },
+    {
+      "id": "http://www.journaldemontreal.com/accueil/rss.xml",
+      "feed_url": "http://www.journaldemontreal.com/accueil/rss.xml",
+      "title": "journaldemontreal.com - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    },
+    {
+      "id": "https://www.journaldequebec.com/rss.xml",
+      "feed_url": "https://www.journaldequebec.com/rss.xml",
+      "title": "journaldequebec.com - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    },
+    {
+      "id": "https://www.lapresse.ca/actualites/rss",
+      "feed_url": "https://www.lapresse.ca/actualites/rss",
+      "title": "lapresse.ca - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/dc:source",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://leaderpost.com/feed/",
+      "feed_url": "https://leaderpost.com/feed/",
+      "title": "leaderpost.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://montrealgazette.com/feed/",
+      "feed_url": "https://montrealgazette.com/feed/",
+      "title": "montrealgazette.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.nationalobserver.com/front/rss",
+      "feed_url": "https://www.nationalobserver.com/front/rss",
+      "title": "nationalobserver.com - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://nationalpost.com/feed/",
+      "feed_url": "https://nationalpost.com/feed/",
+      "title": "nationalpost.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://o.canada.com/feed/",
+      "feed_url": "https://o.canada.com/feed/",
+      "title": "o.canada.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://ottawacitizen.com/feed/",
+      "feed_url": "https://ottawacitizen.com/feed/",
+      "title": "ottawacitizen.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://ottawasun.com/feed/",
+      "feed_url": "https://ottawasun.com/feed/",
+      "title": "ottawasun.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://theprovince.com/feed/",
+      "feed_url": "https://theprovince.com/feed/",
+      "title": "theprovince.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.topstories.rss",
+      "feed_url": "https://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.topstories.rss",
+      "title": "thestar.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://thestarphoenix.com/feed/",
+      "feed_url": "https://thestarphoenix.com/feed/",
+      "title": "thestarphoenix.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://thetyee.ca/rss2.xml",
+      "feed_url": "https://thetyee.ca/rss2.xml",
+      "title": "thetyee.ca",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/dc:subject",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/uuid"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://toronto.citynews.ca/feed/",
+      "feed_url": "https://toronto.citynews.ca/feed/",
+      "title": "toronto.citynews.ca - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/imageurl",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/sponsorshipMatched",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://torontosun.com/feed/",
+      "feed_url": "https://torontosun.com/feed/",
+      "title": "torontosun.com - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/postmedia:alexa",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://torontosun.com/category/news/feed",
+      "feed_url": "https://torontosun.com/category/news/feed",
+      "title": "torontosun.com - feed - news",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/dcterms:modified",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://windsorstar.com/feed",
+      "feed_url": "https://windsorstar.com/feed",
+      "title": "windsorstar.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.winnipegfreepress.com/breakingnews/feed",
+      "feed_url": "https://www.winnipegfreepress.com/breakingnews/feed",
+      "title": "winnipegfreepress.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    }
+  ]
+}

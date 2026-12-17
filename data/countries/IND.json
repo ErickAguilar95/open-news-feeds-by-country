@@ -1,0 +1,6394 @@
+{
+  "country": {
+    "code": "IND",
+    "name": "India"
+  },
+  "feed_count": 228,
+  "feeds": [
+    {
+      "id": "https://www.amarujala.com/rss/breaking-news.xml",
+      "feed_url": "https://www.amarujala.com/rss/breaking-news.xml",
+      "title": "amarujala.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "http://api.patrika.com/rss/india-news",
+      "feed_url": "http://api.patrika.com/rss/india-news",
+      "title": "api.patrika.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/auto",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/auto",
+      "title": "b2b.economictimes.indiatimes.com - auto",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/bfsi",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/bfsi",
+      "title": "b2b.economictimes.indiatimes.com - bfsi",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/brand-equity",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/brand-equity",
+      "title": "b2b.economictimes.indiatimes.com - brand-equity",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/cfo",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/cfo",
+      "title": "b2b.economictimes.indiatimes.com - cfo",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/cio",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/cio",
+      "title": "b2b.economictimes.indiatimes.com - cio",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/ciso",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/ciso",
+      "title": "b2b.economictimes.indiatimes.com - ciso",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/energy",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/energy",
+      "title": "b2b.economictimes.indiatimes.com - energy",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/entrepreneur",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/entrepreneur",
+      "title": "b2b.economictimes.indiatimes.com - entrepreneur",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/government",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/government",
+      "title": "b2b.economictimes.indiatimes.com - government",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/health",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/health",
+      "title": "b2b.economictimes.indiatimes.com - health",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/hospitality",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/hospitality",
+      "title": "b2b.economictimes.indiatimes.com - hospitality",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/hr",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/hr",
+      "title": "b2b.economictimes.indiatimes.com - hr",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/infra",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/infra",
+      "title": "b2b.economictimes.indiatimes.com - infra",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/legal",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/legal",
+      "title": "b2b.economictimes.indiatimes.com - legal",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/realty",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/realty",
+      "title": "b2b.economictimes.indiatimes.com - realty",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/recentstories",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/recentstories",
+      "title": "b2b.economictimes.indiatimes.com - recentstories",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/retail",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/retail",
+      "title": "b2b.economictimes.indiatimes.com - retail",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/telecom",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/telecom",
+      "title": "b2b.economictimes.indiatimes.com - telecom",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://b2b.economictimes.indiatimes.com/rss/travel",
+      "feed_url": "https://b2b.economictimes.indiatimes.com/rss/travel",
+      "title": "b2b.economictimes.indiatimes.com - travel",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-feed/1061/",
+      "feed_url": "https://www.bhaskar.com/rss-feed/1061/",
+      "title": "bhaskar.com - 1061",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1051.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1051.xml",
+      "title": "bhaskar.com - rss-v1--category-1051",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1053.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1053.xml",
+      "title": "bhaskar.com - rss-v1--category-1053",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1057.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1057.xml",
+      "title": "bhaskar.com - rss-v1--category-1057",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1061.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1061.xml",
+      "title": "bhaskar.com - rss-v1--category-1061",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-10711.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-10711.xml",
+      "title": "bhaskar.com - rss-v1--category-10711",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-10891.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-10891.xml",
+      "title": "bhaskar.com - rss-v1--category-10891",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-11215.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-11215.xml",
+      "title": "bhaskar.com - rss-v1--category-11215",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1125.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1125.xml",
+      "title": "bhaskar.com - rss-v1--category-1125",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-11616.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-11616.xml",
+      "title": "bhaskar.com - rss-v1--category-11616",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-11649.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-11649.xml",
+      "title": "bhaskar.com - rss-v1--category-11649",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-11945.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-11945.xml",
+      "title": "bhaskar.com - rss-v1--category-11945",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-12084.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-12084.xml",
+      "title": "bhaskar.com - rss-v1--category-12084",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-14994.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-14994.xml",
+      "title": "bhaskar.com - rss-v1--category-14994",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1532.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1532.xml",
+      "title": "bhaskar.com - rss-v1--category-1532",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1739.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1739.xml",
+      "title": "bhaskar.com - rss-v1--category-1739",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1740.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1740.xml",
+      "title": "bhaskar.com - rss-v1--category-1740",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1741.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1741.xml",
+      "title": "bhaskar.com - rss-v1--category-1741",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1742.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1742.xml",
+      "title": "bhaskar.com - rss-v1--category-1742",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1743.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1743.xml",
+      "title": "bhaskar.com - rss-v1--category-1743",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-1944.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-1944.xml",
+      "title": "bhaskar.com - rss-v1--category-1944",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-2052.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-2052.xml",
+      "title": "bhaskar.com - rss-v1--category-2052",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-2314.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-2314.xml",
+      "title": "bhaskar.com - rss-v1--category-2314",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-2318.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-2318.xml",
+      "title": "bhaskar.com - rss-v1--category-2318",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-3379.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-3379.xml",
+      "title": "bhaskar.com - rss-v1--category-3379",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-3679.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-3679.xml",
+      "title": "bhaskar.com - rss-v1--category-3679",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-3682.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-3682.xml",
+      "title": "bhaskar.com - rss-v1--category-3682",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-3998.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-3998.xml",
+      "title": "bhaskar.com - rss-v1--category-3998",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-4587.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-4587.xml",
+      "title": "bhaskar.com - rss-v1--category-4587",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-5707.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-5707.xml",
+      "title": "bhaskar.com - rss-v1--category-5707",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-7140.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-7140.xml",
+      "title": "bhaskar.com - rss-v1--category-7140",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bhaskar.com/rss-v1--category-7911.xml",
+      "feed_url": "https://www.bhaskar.com/rss-v1--category-7911.xml",
+      "title": "bhaskar.com - rss-v1--category-7911",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "feed_url": "https://www.business-standard.com/rss/home_page_top_stories.rss",
+      "title": "business-standard.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/media:group/media:credit",
+        "item/media:group/media:description",
+        "item/media:group/media:thumbnail",
+        "item/media:group/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dalimss.news/gurugram/feed.xml",
+      "feed_url": "https://dalimss.news/gurugram/feed.xml",
+      "title": "dalimss.news - feed - gurugram",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dalimss.news/hindi/feed.xml",
+      "feed_url": "https://dalimss.news/hindi/feed.xml",
+      "title": "dalimss.news - feed - hindi",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dalimss.news/feed.xml",
+      "feed_url": "https://dalimss.news/feed.xml",
+      "title": "dalimss.news - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dalimss.news/technology/feed.xml",
+      "feed_url": "https://dalimss.news/technology/feed.xml",
+      "title": "dalimss.news - feed - technology",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dalimss.news/varanasi/feed.xml",
+      "feed_url": "https://dalimss.news/varanasi/feed.xml",
+      "title": "dalimss.news - feed - varanasi",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.deccanchronicle.com/rss_feed/",
+      "feed_url": "https://www.deccanchronicle.com/rss_feed/",
+      "title": "deccanchronicle.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.divyabhaskar.co.in/rss-feed/1037/",
+      "feed_url": "https://www.divyabhaskar.co.in/rss-feed/1037/",
+      "title": "divyabhaskar.co.in",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "gu",
+          "name": "Gujarati"
+        }
+      ]
+    },
+    {
+      "id": "https://www.dnaindia.com/feeds/india.xml",
+      "feed_url": "https://www.dnaindia.com/feeds/india.xml",
+      "title": "dnaindia.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
+      "feed_url": "https://economictimes.indiatimes.com/rssfeedsdefault.cms",
+      "title": "economictimes.indiatimes.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feed.livehindustan.com/rss/3127",
+      "feed_url": "https://feed.livehindustan.com/rss/3127",
+      "title": "feed.livehindustan.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "feed_url": "http://feeds.bbci.co.uk/news/world/asia/india/rss.xml",
+      "title": "feeds.bbci.co.uk - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/gadgets360-latest",
+      "feed_url": "https://feeds.feedburner.com/gadgets360-latest",
+      "title": "feeds.feedburner.com - gadgets360-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvcooks-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvcooks-latest",
+      "title": "feeds.feedburner.com - ndtvcooks-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvkhabar-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvkhabar-latest",
+      "title": "feeds.feedburner.com - ndtvkhabar-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvmovies-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvmovies-latest",
+      "title": "feeds.feedburner.com - ndtvmovies-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-cities-news",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-cities-news",
+      "title": "feeds.feedburner.com - ndtvnews-cities-news",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-india-news",
+      "title": "feeds.feedburner.com - ndtvnews-india-news",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-indians-abroad",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-indians-abroad",
+      "title": "feeds.feedburner.com - ndtvnews-indians-abroad",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-latest",
+      "title": "feeds.feedburner.com - ndtvnews-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-offbeat-news",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-offbeat-news",
+      "title": "feeds.feedburner.com - ndtvnews-offbeat-news",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-people",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-people",
+      "title": "feeds.feedburner.com - ndtvnews-people",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-south",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-south",
+      "title": "feeds.feedburner.com - ndtvnews-south",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-top-stories",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-top-stories",
+      "title": "feeds.feedburner.com - ndtvnews-top-stories",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-trending-news",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-trending-news",
+      "title": "feeds.feedburner.com - ndtvnews-trending-news",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvnews-world-news",
+      "feed_url": "https://feeds.feedburner.com/ndtvnews-world-news",
+      "title": "feeds.feedburner.com - ndtvnews-world-news",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvprofit-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvprofit-latest",
+      "title": "feeds.feedburner.com - ndtvprofit-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvsports-cricket",
+      "feed_url": "https://feeds.feedburner.com/ndtvsports-cricket",
+      "title": "feeds.feedburner.com - ndtvsports-cricket",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/ndtvsports-latest",
+      "feed_url": "https://feeds.feedburner.com/ndtvsports-latest",
+      "title": "feeds.feedburner.com - ndtvsports-latest",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://feeds.feedburner.com/opindia",
+      "feed_url": "https://feeds.feedburner.com/opindia",
+      "title": "feeds.feedburner.com - opindia",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://feeds.feedburner.com/ScrollinArticles.rss",
+      "feed_url": "http://feeds.feedburner.com/ScrollinArticles.rss",
+      "title": "feeds.feedburner.com - ScrollinArticles",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://feeds.feedburner.com/techgenyz",
+      "feed_url": "http://feeds.feedburner.com/techgenyz",
+      "title": "feeds.feedburner.com - techgenyz",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.financialexpress.com/feed/",
+      "feed_url": "https://www.financialexpress.com/feed/",
+      "title": "financialexpress.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.firstpost.com/rss/india.xml",
+      "feed_url": "https://www.firstpost.com/rss/india.xml",
+      "title": "firstpost.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.freepressjournal.in/stories.rss",
+      "feed_url": "https://www.freepressjournal.in/stories.rss",
+      "title": "freepressjournal.in",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:author",
+        "item/atom:author/atom:name",
+        "item/atom:author/atom:uri",
+        "item/atom:updated",
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/media:keywords",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://www.india.com/feed/",
+      "feed_url": "http://www.india.com/feed/",
+      "title": "india.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://indianexpress.com/print/front-page/feed/",
+      "feed_url": "http://indianexpress.com/print/front-page/feed/",
+      "title": "indianexpress.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206494",
+      "feed_url": "https://www.indiatoday.in/rss/1206494",
+      "title": "indiatoday.in - 1206494",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206500",
+      "feed_url": "https://www.indiatoday.in/rss/1206500",
+      "title": "indiatoday.in - 1206500",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206503",
+      "feed_url": "https://www.indiatoday.in/rss/1206503",
+      "title": "indiatoday.in - 1206503",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206504",
+      "feed_url": "https://www.indiatoday.in/rss/1206504",
+      "title": "indiatoday.in - 1206504",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206506",
+      "feed_url": "https://www.indiatoday.in/rss/1206506",
+      "title": "indiatoday.in - 1206506",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206509",
+      "feed_url": "https://www.indiatoday.in/rss/1206509",
+      "title": "indiatoday.in - 1206509",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206513",
+      "feed_url": "https://www.indiatoday.in/rss/1206513",
+      "title": "indiatoday.in - 1206513",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206514",
+      "feed_url": "https://www.indiatoday.in/rss/1206514",
+      "title": "indiatoday.in - 1206514",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206550",
+      "feed_url": "https://www.indiatoday.in/rss/1206550",
+      "title": "indiatoday.in - 1206550",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206551",
+      "feed_url": "https://www.indiatoday.in/rss/1206551",
+      "title": "indiatoday.in - 1206551",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206577",
+      "feed_url": "https://www.indiatoday.in/rss/1206577",
+      "title": "indiatoday.in - 1206577",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206584",
+      "feed_url": "https://www.indiatoday.in/rss/1206584",
+      "title": "indiatoday.in - 1206584",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206610",
+      "feed_url": "https://www.indiatoday.in/rss/1206610",
+      "title": "indiatoday.in - 1206610",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206613",
+      "feed_url": "https://www.indiatoday.in/rss/1206613",
+      "title": "indiatoday.in - 1206613",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/1206614",
+      "feed_url": "https://www.indiatoday.in/rss/1206614",
+      "title": "indiatoday.in - 1206614",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.indiatoday.in/rss/home",
+      "feed_url": "https://www.indiatoday.in/rss/home",
+      "title": "indiatoday.in - home",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.jansatta.com/feed/",
+      "feed_url": "https://www.jansatta.com/feed/",
+      "title": "jansatta.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://lokmat.news18.com/rss/program.xml",
+      "feed_url": "https://lokmat.news18.com/rss/program.xml",
+      "title": "lokmat.news18.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.loksatta.com/desh-videsh/feed/",
+      "feed_url": "https://www.loksatta.com/desh-videsh/feed/",
+      "title": "loksatta.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.moneycontrol.com/rss/latestnews.xml",
+      "feed_url": "http://www.moneycontrol.com/rss/latestnews.xml",
+      "title": "moneycontrol.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/astrology.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/astrology.xml",
+      "title": "news18.com - astrology",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/auto.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/auto.xml",
+      "title": "news18.com - auto",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/business.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/business.xml",
+      "title": "news18.com - business",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/cricket.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/cricket.xml",
+      "title": "news18.com - cricket",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/education-career.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/education-career.xml",
+      "title": "news18.com - education-career",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/elections.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/elections.xml",
+      "title": "news18.com - elections",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/entertainment.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/entertainment.xml",
+      "title": "news18.com - entertainment",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/explainers.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/explainers.xml",
+      "title": "news18.com - explainers",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/football.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/football.xml",
+      "title": "news18.com - football",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/india.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/india.xml",
+      "title": "news18.com - india",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/lifestyle-2.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/lifestyle-2.xml",
+      "title": "news18.com - lifestyle-2",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/movies.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/movies.xml",
+      "title": "news18.com - movies",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/opinion.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/opinion.xml",
+      "title": "news18.com - opinion",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/politics.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/politics.xml",
+      "title": "news18.com - politics",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/sports.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/sports.xml",
+      "title": "news18.com - sports",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/tech.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/tech.xml",
+      "title": "news18.com - tech",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/viral.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/viral.xml",
+      "title": "news18.com - viral",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/web-stories.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/web-stories.xml",
+      "title": "news18.com - web-stories",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/commonfeeds/v1/eng/rss/world.xml",
+      "feed_url": "https://www.news18.com/commonfeeds/v1/eng/rss/world.xml",
+      "title": "news18.com - world - rss - eng",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.news18.com/rss/world.xml",
+      "feed_url": "https://www.news18.com/rss/world.xml",
+      "title": "news18.com - world - rss - https",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.newslaundry.com/stories.rss",
+      "feed_url": "https://www.newslaundry.com/stories.rss",
+      "title": "newslaundry.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.oneindia.com/rss/news-fb.xml",
+      "feed_url": "https://www.oneindia.com/rss/news-fb.xml",
+      "title": "oneindia.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml",
+      "feed_url": "https://prod-qt-images.s3.amazonaws.com/production/swarajya/feed.xml",
+      "title": "prod-qt-images.s3.amazonaws.com - feed",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://rss.jagran.com/local/uttar-pradesh/lucknow-city.xml",
+      "feed_url": "http://rss.jagran.com/local/uttar-pradesh/lucknow-city.xml",
+      "title": "rss.jagran.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "hi",
+          "name": "Hindi"
+        }
+      ]
+    },
+    {
+      "id": "https://www.sebi.gov.in/sebirss.xml",
+      "feed_url": "https://www.sebi.gov.in/sebirss.xml",
+      "title": "sebi.gov.in",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.theguardian.com/world/india/rss",
+      "feed_url": "https://www.theguardian.com/world/india/rss",
+      "title": "theguardian.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.thehindu.com/business/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/business/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - business",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/news/cities/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/news/cities/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - cities",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/entertainment/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/entertainment/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - entertainment",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/news/international/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - international",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/life-and-style/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/life-and-style/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - life-and-style",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/news/national/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - national",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/news/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/news/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - news",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/opinion/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/opinion/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - opinion",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/sci-tech/science/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - science",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindu.com/sport/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/sport/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - sport",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.thehindu.com/news/states/feeder/default.rss",
+      "feed_url": "https://www.thehindu.com/news/states/feeder/default.rss",
+      "title": "thehindu.com - default - feeder - states",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thehindubusinessline.com/feeder/default.rss",
+      "feed_url": "https://www.thehindubusinessline.com/feeder/default.rss",
+      "title": "thehindubusinessline.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://theprint.in/feed/",
+      "feed_url": "https://theprint.in/feed/",
+      "title": "theprint.in - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128672765.cms",
+      "title": "timesofindia.indiatimes.com - -2128672765",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128816011.cms",
+      "title": "timesofindia.indiatimes.com - -2128816011",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128816762.cms",
+      "title": "timesofindia.indiatimes.com - -2128816762",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128817995.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128817995.cms",
+      "title": "timesofindia.indiatimes.com - -2128817995",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128819658.cms",
+      "title": "timesofindia.indiatimes.com - -2128819658",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128821153.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128821153.cms",
+      "title": "timesofindia.indiatimes.com - -2128821153",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128821991.cms",
+      "title": "timesofindia.indiatimes.com - -2128821991",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128830821.cms",
+      "title": "timesofindia.indiatimes.com - -2128830821",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128833038.cms",
+      "title": "timesofindia.indiatimes.com - -2128833038",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128838597.cms",
+      "title": "timesofindia.indiatimes.com - -2128838597",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128839596.cms",
+      "title": "timesofindia.indiatimes.com - -2128839596",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms",
+      "title": "timesofindia.indiatimes.com - -2128936835",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1081479906.cms",
+      "title": "timesofindia.indiatimes.com - 1081479906",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1221656.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1221656.cms",
+      "title": "timesofindia.indiatimes.com - 1221656",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1898055.cms",
+      "title": "timesofindia.indiatimes.com - 1898055",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1898184.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1898184.cms",
+      "title": "timesofindia.indiatimes.com - 1898184",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1898272.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1898272.cms",
+      "title": "timesofindia.indiatimes.com - 1898272",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1898274.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1898274.cms",
+      "title": "timesofindia.indiatimes.com - 1898274",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/1945062111.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/1945062111.cms",
+      "title": "timesofindia.indiatimes.com - 1945062111",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/2177298.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/2177298.cms",
+      "title": "timesofindia.indiatimes.com - 2177298",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/2647163.cms",
+      "title": "timesofindia.indiatimes.com - 2647163",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/2886704.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/2886704.cms",
+      "title": "timesofindia.indiatimes.com - 2886704",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/2950623.cms",
+      "title": "timesofindia.indiatimes.com - 2950623",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/296589292.cms",
+      "title": "timesofindia.indiatimes.com - 296589292",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3012535.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3012535.cms",
+      "title": "timesofindia.indiatimes.com - 3012535",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3012544.cms",
+      "title": "timesofindia.indiatimes.com - 3012544",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/30359486.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/30359486.cms",
+      "title": "timesofindia.indiatimes.com - 30359486",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/30359534.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/30359534.cms",
+      "title": "timesofindia.indiatimes.com - 30359534",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3831863.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3831863.cms",
+      "title": "timesofindia.indiatimes.com - 3831863",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3907412.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3907412.cms",
+      "title": "timesofindia.indiatimes.com - 3907412",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3908999.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3908999.cms",
+      "title": "timesofindia.indiatimes.com - 3908999",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942660.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942660.cms",
+      "title": "timesofindia.indiatimes.com - 3942660",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942663.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942663.cms",
+      "title": "timesofindia.indiatimes.com - 3942663",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942666.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942666.cms",
+      "title": "timesofindia.indiatimes.com - 3942666",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942690.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942690.cms",
+      "title": "timesofindia.indiatimes.com - 3942690",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942693.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942693.cms",
+      "title": "timesofindia.indiatimes.com - 3942693",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3942695.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3942695.cms",
+      "title": "timesofindia.indiatimes.com - 3942695",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3947051.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3947051.cms",
+      "title": "timesofindia.indiatimes.com - 3947051",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3947060.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3947060.cms",
+      "title": "timesofindia.indiatimes.com - 3947060",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3947067.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3947067.cms",
+      "title": "timesofindia.indiatimes.com - 3947067",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/3947071.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/3947071.cms",
+      "title": "timesofindia.indiatimes.com - 3947071",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/4118215.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/4118215.cms",
+      "title": "timesofindia.indiatimes.com - 4118215",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/4118235.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/4118235.cms",
+      "title": "timesofindia.indiatimes.com - 4118235",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/4118245.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/4118245.cms",
+      "title": "timesofindia.indiatimes.com - 4118245",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/442002.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/442002.cms",
+      "title": "timesofindia.indiatimes.com - 442002",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/4719148.cms",
+      "title": "timesofindia.indiatimes.com - 4719148",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/4719161.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/4719161.cms",
+      "title": "timesofindia.indiatimes.com - 4719161",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/54829575.cms",
+      "title": "timesofindia.indiatimes.com - 54829575",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/5880659.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/5880659.cms",
+      "title": "timesofindia.indiatimes.com - 5880659",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/6547154.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/6547154.cms",
+      "title": "timesofindia.indiatimes.com - 6547154",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/rssfeeds/65857041.cms",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/65857041.cms",
+      "title": "timesofindia.indiatimes.com - 65857041",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/66949542.cms",
+      "title": "timesofindia.indiatimes.com - 66949542",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/671314.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/671314.cms",
+      "title": "timesofindia.indiatimes.com - 671314",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/7098551.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/7098551.cms",
+      "title": "timesofindia.indiatimes.com - 7098551",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/rssfeeds_us/72258322.cms",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds_us/72258322.cms",
+      "title": "timesofindia.indiatimes.com - 72258322",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/rssfeeds/74317216.cms",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeeds/74317216.cms",
+      "title": "timesofindia.indiatimes.com - 74317216",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/7503091.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/7503091.cms",
+      "title": "timesofindia.indiatimes.com - 7503091",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/784865811.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/784865811.cms",
+      "title": "timesofindia.indiatimes.com - 784865811",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/8021716.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/8021716.cms",
+      "title": "timesofindia.indiatimes.com - 8021716",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/878156304.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/878156304.cms",
+      "title": "timesofindia.indiatimes.com - 878156304",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeeds/913168846.cms",
+      "title": "timesofindia.indiatimes.com - 913168846",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeedmostcommented.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeedmostcommented.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedmostcommented",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeedmostread.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeedmostread.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedmostread",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeedmostrecent.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeedmostrecent.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedmostrecent",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeedmostshared.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeedmostshared.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedmostshared",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "http://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "feed_url": "http://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedstopstories - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "feed_url": "https://timesofindia.indiatimes.com/rssfeedstopstories.cms",
+      "title": "timesofindia.indiatimes.com - rssfeedstopstories - https",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://zeenews.india.com/rss/asia-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/asia-news.xml",
+      "title": "zeenews.india.com - asia-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/blog-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/blog-news.xml",
+      "title": "zeenews.india.com - blog-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/business.xml",
+      "feed_url": "https://zeenews.india.com/rss/business.xml",
+      "title": "zeenews.india.com - business",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/entertainment-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/entertainment-news.xml",
+      "title": "zeenews.india.com - entertainment-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/health-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/health-news.xml",
+      "title": "zeenews.india.com - health-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/india-national-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/india-national-news.xml",
+      "title": "zeenews.india.com - india-national-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/india-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/india-news.xml",
+      "title": "zeenews.india.com - india-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/science-environment-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/science-environment-news.xml",
+      "title": "zeenews.india.com - science-environment-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/sports-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/sports-news.xml",
+      "title": "zeenews.india.com - sports-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/technology-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/technology-news.xml",
+      "title": "zeenews.india.com - technology-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://zeenews.india.com/rss/world-news.xml",
+      "feed_url": "https://zeenews.india.com/rss/world-news.xml",
+      "title": "zeenews.india.com - world-news",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    }
+  ]
+}

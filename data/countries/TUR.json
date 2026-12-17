@@ -1,0 +1,861 @@
+{
+  "country": {
+    "code": "TUR",
+    "name": "Türkiye"
+  },
+  "feed_count": 27,
+  "feeds": [
+    {
+      "id": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+      "feed_url": "https://www.aa.com.tr/en/rss/default?cat=guncel",
+      "title": "aa.com.tr - default - rss - en",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "feed_url": "https://www.aa.com.tr/tr/rss/default?cat=guncel",
+      "title": "aa.com.tr - default - rss - tr",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.aktifhaber.com/rss/",
+      "feed_url": "http://www.aktifhaber.com/rss/",
+      "title": "aktifhaber.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://bianet.org/biamag.rss",
+      "feed_url": "https://bianet.org/biamag.rss",
+      "title": "bianet.org",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.cnnturk.com/feed/rss/all/news",
+      "feed_url": "https://www.cnnturk.com/feed/rss/all/news",
+      "title": "cnnturk.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+      "feed_url": "http://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+      "title": "cumhuriyet.com.tr - son_dakika - rss - http",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+      "feed_url": "https://www.cumhuriyet.com.tr/rss/son_dakika.xml",
+      "title": "cumhuriyet.com.tr - son_dakika - rss - https",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.dailysabah.com/rssFeed/turkey",
+      "feed_url": "https://www.dailysabah.com/rssFeed/turkey",
+      "title": "dailysabah.com",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.ensonhaber.com/rss.xml",
+      "feed_url": "http://www.ensonhaber.com/rss.xml",
+      "title": "ensonhaber.com - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.fotomac.com.tr/rss/besiktas.xml",
+      "feed_url": "http://www.fotomac.com.tr/rss/besiktas.xml",
+      "title": "fotomac.com.tr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.gazetevatan.com/rss/gundem.xml",
+      "feed_url": "http://www.gazetevatan.com/rss/gundem.xml",
+      "title": "gazetevatan.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.haberturk.com/haberturk.xml",
+      "feed_url": "http://www.haberturk.com/haberturk.xml",
+      "title": "haberturk.com - haberturk",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.haberturk.com/rss",
+      "feed_url": "https://www.haberturk.com/rss",
+      "title": "haberturk.com - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.hurriyet.com.tr/rss/anasayfa",
+      "feed_url": "https://www.hurriyet.com.tr/rss/anasayfa",
+      "title": "hurriyet.com.tr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/controlIxName",
+        "item/controlTitle",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:text",
+        "item/media:content/media:thumbnail",
+        "item/media:content/media:title",
+        "item/media:contentview",
+        "item/media:thumbnail",
+        "item/mi:dateTimeWritten",
+        "item/mi:hasSyndicationRights",
+        "item/pubDate",
+        "item/subcategory",
+        "item/title",
+        "item/{https://purl.org/dc/elements/1.1/}modified"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.internethaber.com/rss/last_min.xml",
+      "feed_url": "http://www.internethaber.com/rss/last_min.xml",
+      "title": "internethaber.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml",
+      "feed_url": "https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml",
+      "title": "milliyet.com.tr",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/description",
+        "item/guid",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.mynet.com/haber/rss/sondakika",
+      "feed_url": "http://www.mynet.com/haber/rss/sondakika",
+      "title": "mynet.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.ntv.com.tr/gundem.rss",
+      "feed_url": "https://www.ntv.com.tr/gundem.rss",
+      "title": "ntv.com.tr",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://rss.haberler.com/rsskonu.asp?konu=guncel",
+      "feed_url": "http://rss.haberler.com/rsskonu.asp?konu=guncel",
+      "title": "rss.haberler.com",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/news:news",
+        "item/news:news/news:keywords",
+        "item/news:news/news:publication",
+        "item/news:news/news:publication/news:language",
+        "item/news:news/news:publication/news:name",
+        "item/news:news/news:publication_date",
+        "item/news:news/news:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.sabah.com.tr/rss/anasayfa.xml",
+      "feed_url": "http://www.sabah.com.tr/rss/anasayfa.xml",
+      "title": "sabah.com.tr - anasayfa",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.sabah.com.tr/rss/gundem.xml",
+      "feed_url": "https://www.sabah.com.tr/rss/gundem.xml",
+      "title": "sabah.com.tr - gundem",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://sondakika.haber7.com/sondakika.rss",
+      "feed_url": "http://sondakika.haber7.com/sondakika.rss",
+      "title": "sondakika.haber7.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.sozcu.com.tr/feeds-rss-category-sozcu",
+      "feed_url": "https://www.sozcu.com.tr/feeds-rss-category-sozcu",
+      "title": "sozcu.com.tr",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.sporx.com/_xml/rss.php",
+      "feed_url": "http://www.sporx.com/_xml/rss.php",
+      "title": "sporx.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.star.com.tr/rss/rss.asp",
+      "feed_url": "http://www.star.com.tr/rss/rss.asp",
+      "title": "star.com.tr - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title",
+        "item/titleLong"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.stargazete.com/rss/rss.asp",
+      "feed_url": "http://www.stargazete.com/rss/rss.asp",
+      "title": "stargazete.com - rss",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/image",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title",
+        "item/titleLong"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.yenisafak.com.tr/rss/",
+      "feed_url": "http://www.yenisafak.com.tr/rss/",
+      "title": "yenisafak.com.tr - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    }
+  ]
+}

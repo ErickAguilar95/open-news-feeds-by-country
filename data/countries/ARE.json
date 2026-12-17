@@ -1,0 +1,91 @@
+{
+  "country": {
+    "code": "ARE",
+    "name": "United Arab Emirates"
+  },
+  "feed_count": 4,
+  "feeds": [
+    {
+      "id": "https://www.arabianbusiness.com/feed",
+      "feed_url": "https://www.arabianbusiness.com/feed",
+      "title": "arabianbusiness.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.constructionweekonline.com/feed",
+      "feed_url": "https://www.constructionweekonline.com/feed",
+      "title": "constructionweekonline.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.skynewsarabia.com/rss",
+      "feed_url": "https://www.skynewsarabia.com/rss",
+      "title": "skynewsarabia.com - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "feed_url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+      "title": "thenationalnews.com - rss",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

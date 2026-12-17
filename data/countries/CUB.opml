@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Cuba (CUB)</title>
+  </head>
+  <body>
+    <outline text="Cuba" title="Cuba">
+      <outline type="rss" text="14ymedio.com - rss" title="14ymedio.com - rss" xmlUrl="https://www.14ymedio.com/rss/" htmlUrl="https://www.14ymedio.com/" />
+      <outline type="rss" text="cibercuba.com - rss" title="cibercuba.com - rss" xmlUrl="https://www.cibercuba.com/rss.xml" htmlUrl="https://www.cibercuba.com/" />
+      <outline type="rss" text="cubadebate.cu - feed" title="cubadebate.cu - feed" xmlUrl="http://www.cubadebate.cu/feed/" />
+      <outline type="rss" text="cubanet.org - feed" title="cubanet.org - feed" xmlUrl="http://www.cubanet.org/feed/" htmlUrl="http://cubanet.org/" />
+      <outline type="rss" text="cubanosporelmundo.com - feed" title="cubanosporelmundo.com - feed" xmlUrl="https://www.cubanosporelmundo.com/feed/" htmlUrl="https://www.cubanosporelmundo.com/" />
+      <outline type="rss" text="diariodecuba.com - rss" title="diariodecuba.com - rss" xmlUrl="http://www.diariodecuba.com/rss.xml" htmlUrl="http://diariodecuba.com/" />
+      <outline type="rss" text="eltoque.com - feed - api" title="eltoque.com - feed - api" xmlUrl="https://eltoque.com/api/feed" htmlUrl="https://eltoque.com/" />
+      <outline type="rss" text="eltoque.com - feed - https" title="eltoque.com - feed - https" xmlUrl="https://eltoque.com/feed" />
+      <outline type="rss" text="en.granma.cu - feed" title="en.granma.cu - feed" xmlUrl="https://en.granma.cu/feed" />
+      <outline type="rss" text="escambray.cu - feed" title="escambray.cu - feed" xmlUrl="https://www.escambray.cu/feed/" />
+      <outline type="rss" text="granma.cu - feed" title="granma.cu - feed" xmlUrl="https://www.granma.cu/feed" />
+      <outline type="rss" text="laprensalatina.com - feed" title="laprensalatina.com - feed" xmlUrl="http://www.laprensalatina.com/feed/" htmlUrl="http://prensa-latina.cu/" />
+      <outline type="rss" text="martinoticias.com" title="martinoticias.com" xmlUrl="http://www.martinoticias.com/podcast/video.aspx?count=20&amp;zoneId=128" htmlUrl="http://martinoticias.com/" />
+      <outline type="rss" text="meteoradares.ladetec.com - feed" title="meteoradares.ladetec.com - feed" xmlUrl="https://meteoradares.ladetec.com/feed/" htmlUrl="https://meteoradares.ladetec.com/" />
+      <outline type="rss" text="oncubanews.com - feed" title="oncubanews.com - feed" xmlUrl="https://oncubanews.com/feed/" htmlUrl="https://oncubanews.com/" />
+      <outline type="rss" text="periodicocubano.com - feed" title="periodicocubano.com - feed" xmlUrl="https://www.periodicocubano.com/feed/" htmlUrl="https://www.periodicocubano.com/" />
+      <outline type="rss" text="plenglish.com - feed" title="plenglish.com - feed" xmlUrl="https://www.plenglish.com/feed/" />
+      <outline type="rss" text="prensa-latina.cu - feed" title="prensa-latina.cu - feed" xmlUrl="https://www.prensa-latina.cu/feed/" />
+      <outline type="rss" text="trabajadores.cu - feed" title="trabajadores.cu - feed" xmlUrl="https://www.trabajadores.cu/feed/" />
+    </outline>
+  </body>
+</opml>

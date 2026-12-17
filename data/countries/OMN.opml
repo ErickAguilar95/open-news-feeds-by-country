@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Oman (OMN)</title>
+  </head>
+  <body>
+    <outline text="Oman" title="Oman">
+      <outline type="rss" text="alroya.om - rss" title="alroya.om - rss" xmlUrl="https://alroya.om/rss" />
+      <outline type="rss" text="thearabianstories.com - feed" title="thearabianstories.com - feed" xmlUrl="https://www.thearabianstories.com/feed/" />
+      <outline type="rss" text="timesofoman.com - feed" title="timesofoman.com - feed" xmlUrl="https://timesofoman.com/feed" />
+    </outline>
+  </body>
+</opml>

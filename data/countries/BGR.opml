@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bulgaria (BGR)</title>
+  </head>
+  <body>
+    <outline text="Bulgaria" title="Bulgaria">
+      <outline type="rss" text="24chasa.bg - RSS" title="24chasa.bg - RSS" xmlUrl="http://www.24chasa.bg/RSS.asp" htmlUrl="http://24chasa.bg/" />
+      <outline type="rss" text="24chasa.bg - rss" title="24chasa.bg - rss" xmlUrl="https://www.24chasa.bg/rss" />
+      <outline type="rss" text="bivol.bg - feed" title="bivol.bg - feed" xmlUrl="https://bivol.bg/feed" />
+      <outline type="rss" text="capital.bg - rss" title="capital.bg - rss" xmlUrl="https://www.capital.bg/rss/" />
+      <outline type="rss" text="clubz.bg - rss" title="clubz.bg - rss" xmlUrl="https://clubz.bg/rss" />
+      <outline type="rss" text="dariknews.bg - rss" title="dariknews.bg - rss" xmlUrl="http://dariknews.bg/rss.php" htmlUrl="http://dariknews.bg/" />
+      <outline type="rss" text="dnes.bg - rss" title="dnes.bg - rss" xmlUrl="http://www.dnes.bg/rss.php?today" htmlUrl="http://dnes.bg/" />
+      <outline type="rss" text="dnes.dir.bg" title="dnes.dir.bg" xmlUrl="http://dnes.dir.bg/support/cat_rss.php" htmlUrl="http://dnes.dir.bg/" />
+      <outline type="rss" text="dnevnik.bg - rss - http" title="dnevnik.bg - rss - http" xmlUrl="http://www.dnevnik.bg/rss/" htmlUrl="http://dnevnik.bg/" />
+      <outline type="rss" text="dnevnik.bg - rss - https" title="dnevnik.bg - rss - https" xmlUrl="https://www.dnevnik.bg/rss/" />
+      <outline type="rss" text="fakti.bg - feed" title="fakti.bg - feed" xmlUrl="https://fakti.bg/feed" />
+      <outline type="rss" text="mediapool.bg - rss" title="mediapool.bg - rss" xmlUrl="https://www.mediapool.bg/rss/" />
+      <outline type="rss" text="novinite.com" title="novinite.com" xmlUrl="https://www.novinite.com/services/news_rdf.php" />
+      <outline type="rss" text="rss.actualno.com" title="rss.actualno.com" xmlUrl="http://rss.actualno.com/2" htmlUrl="http://actualno.com/" />
+      <outline type="rss" text="sofiaglobe.com - feed" title="sofiaglobe.com - feed" xmlUrl="https://sofiaglobe.com/feed/" />
+      <outline type="rss" text="vesti.bg - rss" title="vesti.bg - rss" xmlUrl="https://www.vesti.bg/rss" />
+    </outline>
+  </body>
+</opml>

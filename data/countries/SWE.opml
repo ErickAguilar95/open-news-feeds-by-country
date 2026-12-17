@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Sweden (SWE)</title>
+  </head>
+  <body>
+    <outline text="Sweden" title="Sweden">
+      <outline type="rss" text="api.sr.se" title="api.sr.se" xmlUrl="https://api.sr.se/api/rss/program/83" />
+      <outline type="rss" text="di.se - rss - http" title="di.se - rss - http" xmlUrl="http://www.di.se/rss/" htmlUrl="http://di.se/" />
+      <outline type="rss" text="di.se - rss - https" title="di.se - rss - https" xmlUrl="https://www.di.se/rss" />
+      <outline type="rss" text="dn.se - rss - https" title="dn.se - rss - https" xmlUrl="https://www.dn.se/rss/" />
+      <outline type="rss" text="dn.se - rss - m" title="dn.se - rss - m" xmlUrl="http://www.dn.se/nyheter/m/rss" htmlUrl="http://dn.se/" />
+      <outline type="rss" text="etc.se - rss" title="etc.se - rss" xmlUrl="https://www.etc.se/rss.xml" />
+      <outline type="rss" text="expressen.se" title="expressen.se" xmlUrl="http://www.expressen.se/rss/nyheter" htmlUrl="http://expressen.se/" />
+      <outline type="rss" text="feeds.expressen.se" title="feeds.expressen.se" xmlUrl="https://feeds.expressen.se/nyheter/" />
+      <outline type="rss" text="feeds.thelocal.com" title="feeds.thelocal.com" xmlUrl="https://feeds.thelocal.com/rss/builder/se" />
+      <outline type="rss" text="rss.aftonbladet.se" title="rss.aftonbladet.se" xmlUrl="https://rss.aftonbladet.se/rss2/small/pages/sections/senastenytt/" />
+      <outline type="rss" text="rss.nwt.se" title="rss.nwt.se" xmlUrl="http://rss.nwt.se/nwtse_karlstad" htmlUrl="http://nwt.se/" />
+      <outline type="rss" text="svt.se - rss - https" title="svt.se - rss - https" xmlUrl="https://www.svt.se/rss.xml" htmlUrl="http://svt.se/" />
+      <outline type="rss" text="svt.se - rss - inrikes" title="svt.se - rss - inrikes" xmlUrl="https://www.svt.se/nyheter/inrikes/rss.xml" />
+      <outline type="rss" text="svt.se - rss - nyheter" title="svt.se - rss - nyheter" xmlUrl="https://www.svt.se/nyheter/rss.xml" />
+      <outline type="rss" text="svt.se - rss - sport" title="svt.se - rss - sport" xmlUrl="https://www.svt.se/sport/rss.xml" />
+      <outline type="rss" text="svt.se - rss - utrikes" title="svt.se - rss - utrikes" xmlUrl="https://www.svt.se/nyheter/utrikes/rss.xml" />
+      <outline type="rss" text="sydsvenskan.se - feed" title="sydsvenskan.se - feed" xmlUrl="https://www.sydsvenskan.se/feeds/feed.xml" />
+      <outline type="rss" text="sydsvenskan.se - rss" title="sydsvenskan.se - rss" xmlUrl="http://www.sydsvenskan.se/rss.xml?type=section&amp;id=528225" htmlUrl="http://sydsvenskan.se/" />
+    </outline>
+  </body>
+</opml>

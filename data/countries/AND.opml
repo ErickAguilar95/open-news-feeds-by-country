@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Andorra (AND)</title>
+  </head>
+  <body>
+    <outline text="Andorra" title="Andorra">
+      <outline type="rss" text="bondia.ad - rss - http" title="bondia.ad - rss - http" xmlUrl="http://www.bondia.ad/rss.xml" htmlUrl="http://www.mes.ad/" />
+      <outline type="rss" text="bondia.ad - rss - https" title="bondia.ad - rss - https" xmlUrl="https://www.bondia.ad/rss.xml" />
+      <outline type="rss" text="fotomac.com.tr" title="fotomac.com.tr" xmlUrl="http://www.fotomac.com.tr/rss/anasayfa.xml" htmlUrl="http://www.ana.ad/" />
+    </outline>
+  </body>
+</opml>

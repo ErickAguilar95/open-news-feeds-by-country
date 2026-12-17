@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Faroe Islands (FRO)</title>
+  </head>
+  <body>
+    <outline text="Faroe Islands" title="Faroe Islands">
+      <outline type="rss" text="npr.org" title="npr.org" xmlUrl="http://www.npr.org/rss/podcast.php?id=510289" htmlUrl="http://planet.fo/" />
+    </outline>
+  </body>
+</opml>

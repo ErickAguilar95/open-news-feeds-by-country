@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Switzerland (CHE)</title>
+  </head>
+  <body>
+    <outline text="Switzerland" title="Switzerland">
+      <outline type="rss" text="24heures.ch - rss" title="24heures.ch - rss" xmlUrl="http://www.24heures.ch/rss.html" htmlUrl="http://24heures.ch/" />
+      <outline type="rss" text="bernerzeitung.ch - rss" title="bernerzeitung.ch - rss" xmlUrl="http://www.bernerzeitung.ch/rss.html" htmlUrl="http://bernerzeitung.ch/" />
+      <outline type="rss" text="letemps.ch" title="letemps.ch" xmlUrl="https://www.letemps.ch/articles.rss" />
+      <outline type="rss" text="nzz.ch - feuilleton" title="nzz.ch - feuilleton" xmlUrl="https://www.nzz.ch/feuilleton.rss" />
+      <outline type="rss" text="nzz.ch - international" title="nzz.ch - international" xmlUrl="https://www.nzz.ch/international.rss" />
+      <outline type="rss" text="nzz.ch - recent" title="nzz.ch - recent" xmlUrl="https://www.nzz.ch/recent.rss" />
+      <outline type="rss" text="nzz.ch - schweiz" title="nzz.ch - schweiz" xmlUrl="https://www.nzz.ch/schweiz.rss" />
+      <outline type="rss" text="nzz.ch - sport" title="nzz.ch - sport" xmlUrl="https://www.nzz.ch/sport.rss" />
+      <outline type="rss" text="nzz.ch - startseite" title="nzz.ch - startseite" xmlUrl="http://www.nzz.ch/startseite.rss" htmlUrl="http://nzz.ch/" />
+      <outline type="rss" text="nzz.ch - wirtschaft" title="nzz.ch - wirtschaft" xmlUrl="https://www.nzz.ch/wirtschaft.rss" />
+      <outline type="rss" text="srf.ch - 1646" title="srf.ch - 1646" xmlUrl="https://www.srf.ch/news/bnf/rss/1646" />
+      <outline type="rss" text="srf.ch - 1890" title="srf.ch - 1890" xmlUrl="https://www.srf.ch/news/bnf/rss/1890" />
+      <outline type="rss" text="srf.ch - 1922" title="srf.ch - 1922" xmlUrl="https://www.srf.ch/news/bnf/rss/1922" />
+      <outline type="rss" text="srf.ch - 1926" title="srf.ch - 1926" xmlUrl="https://www.srf.ch/news/bnf/rss/1926" />
+      <outline type="rss" text="srf.ch - 718" title="srf.ch - 718" xmlUrl="http://www.srf.ch/sport/bnf/rss/718" htmlUrl="http://sport.sf.tv/" />
+      <outline type="rss" text="tagesanzeiger.ch - rss" title="tagesanzeiger.ch - rss" xmlUrl="http://www.tagesanzeiger.ch/rss.html" htmlUrl="http://tagesanzeiger.ch/" />
+      <outline type="rss" text="tdg.ch - rss" title="tdg.ch - rss" xmlUrl="http://www.tdg.ch/rss.html" htmlUrl="http://tdg.ch/" />
+    </outline>
+  </body>
+</opml>

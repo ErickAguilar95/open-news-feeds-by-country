@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Ukraine (UKR)</title>
+  </head>
+  <body>
+    <outline text="Ukraine" title="Ukraine">
+      <outline type="rss" text="biz.liga.net - rss" title="biz.liga.net - rss" xmlUrl="https://biz.liga.net/ua/all/rss.xml" />
+      <outline type="rss" text="censor.net.ua - news_ru - includes - http" title="censor.net.ua - news_ru - includes - http" xmlUrl="http://censor.net.ua/includes/news_ru.xml" htmlUrl="http://censor.net.ua/" />
+      <outline type="rss" text="censor.net.ua - news_ru - includes - https" title="censor.net.ua - news_ru - includes - https" xmlUrl="https://censor.net.ua/includes/news_ru.xml" description="Самые свежие новости Украины и мира" htmlUrl="https://censor.net.ua/" />
+      <outline type="rss" text="comments.ua" title="comments.ua" xmlUrl="http://comments.ua/export/rss_ru.xml" htmlUrl="http://comments.ua/" />
+      <outline type="rss" text="espreso.tv - rss" title="espreso.tv - rss" xmlUrl="https://espreso.tv/rss" description="Новини України та світу" htmlUrl="https://espreso.tv/" />
+      <outline type="rss" text="euromaidanpress.com - feed" title="euromaidanpress.com - feed" xmlUrl="https://euromaidanpress.com/feed/" />
+      <outline type="rss" text="finance.liga.net - rss" title="finance.liga.net - rss" xmlUrl="https://finance.liga.net/ua/export/all/rss.xml" />
+      <outline type="rss" text="gazeta.ua - rss - https" title="gazeta.ua - rss - https" xmlUrl="https://gazeta.ua/rss" description="Всеукраїнська он-лайн газета. Оперативні новини з України і світу: події, політика, спорт, культура" htmlUrl="https://gazeta.ua/" />
+      <outline type="rss" text="gazeta.ua - rss - ru" title="gazeta.ua - rss - ru" xmlUrl="http://gazeta.ua/ru/rss" htmlUrl="http://gazeta.ua/" />
+      <outline type="rss" text="gordonua.com" title="gordonua.com" xmlUrl="https://gordonua.com/xml/rss_category/top.html" description="ГОРДОН" />
+      <outline type="rss" text="k.img.com.ua" title="k.img.com.ua" xmlUrl="http://k.img.com.ua/rss/ru/all_news2.0.xml" description="Корреспондент - информационно-новостной портал №1 в Украине. Объективно о событиях по всему миру." htmlUrl="http://k.img.com.ua/" />
+      <outline type="rss" text="kp.ua - feed" title="kp.ua - feed" xmlUrl="http://kp.ua/rss/feed.xml" htmlUrl="http://kp.ua/" />
+      <outline type="rss" text="kyivindependent.com - rss" title="kyivindependent.com - rss" xmlUrl="https://kyivindependent.com/news-archive/rss/" />
+      <outline type="rss" text="kyivpost.com - feed" title="kyivpost.com - feed" xmlUrl="https://www.kyivpost.com/feed" />
+      <outline type="rss" text="news.liga.net - rss" title="news.liga.net - rss" xmlUrl="https://news.liga.net/ua/all/rss.xml" />
+      <outline type="rss" text="nv.ua" title="nv.ua" xmlUrl="https://nv.ua/rss/all.xml" description="Главные новости Украины и мира, эксклюзивные комментарии, аналитика" htmlUrl="https://nv.ua/" />
+      <outline type="rss" text="obozrevatel.com - rss" title="obozrevatel.com - rss" xmlUrl="http://obozrevatel.com/rss.xml" htmlUrl="http://obozrevatel.com/" />
+      <outline type="rss" text="pravda.com.ua - rss - eng" title="pravda.com.ua - rss - eng" xmlUrl="https://www.pravda.com.ua/eng/rss/" />
+      <outline type="rss" text="pravda.com.ua - rss - https" title="pravda.com.ua - rss - https" xmlUrl="https://www.pravda.com.ua/rss/" htmlUrl="https://www.pravda.com.ua/" />
+      <outline type="rss" text="rbc.ua" title="rbc.ua" xmlUrl="https://www.rbc.ua/static/rss/all.ukr.rss.xml" />
+      <outline type="rss" text="rss.unian.net - news_eng" title="rss.unian.net - news_eng" xmlUrl="https://rss.unian.net/site/news_eng.rss" description="UNIAN" />
+      <outline type="rss" text="rss.unian.net - news_rus" title="rss.unian.net - news_rus" xmlUrl="https://rss.unian.net/site/news_rus.rss" description="Информационное агентство УНИАН :: Новости, Политика, Бизнес, Фотосервис, Регионы" htmlUrl="https://rss.unian.net/" />
+      <outline type="rss" text="telegraf.com.ua" title="telegraf.com.ua" xmlUrl="https://telegraf.com.ua/yandex-feed/" description="ТЕЛЕГРАФ - последние новости Украины и мира за последний час, свежие и популярные мировые новости технологий, бизнеса, культуры и спорта за неделю" />
+      <outline type="rss" text="tsn.ua" title="tsn.ua" xmlUrl="https://tsn.ua/rss/full.rss" description="TSN.UA RSS feed" htmlUrl="https://tsn.ua/" />
+      <outline type="rss" text="ukrinform.net" title="ukrinform.net" xmlUrl="https://www.ukrinform.net/rss/block-lastnews" />
+      <outline type="rss" text="unian.ua - rss" title="unian.ua - rss" xmlUrl="https://www.unian.ua/rss" />
+      <outline type="rss" text="vesti.ua" title="vesti.ua" xmlUrl="https://vesti.ua/feeds/partners" description="Вести Украина – это новостной медиа ресурс. Мы рассказываем обо всех событиях одними из первых и всегда честно." />
+      <outline type="rss" text="zn.ua" title="zn.ua" xmlUrl="https://zn.ua/ukr/rss/full/" />
+    </outline>
+  </body>
+</opml>

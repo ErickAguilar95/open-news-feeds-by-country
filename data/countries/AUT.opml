@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Austria (AUT)</title>
+  </head>
+  <body>
+    <outline text="Austria" title="Austria">
+      <outline type="rss" text="derstandard.at - inland" title="derstandard.at - inland" xmlUrl="https://www.derstandard.at/rss/inland" />
+      <outline type="rss" text="derstandard.at - international" title="derstandard.at - international" xmlUrl="https://www.derstandard.at/rss/international" />
+      <outline type="rss" text="derstandard.at - rss" title="derstandard.at - rss" xmlUrl="https://www.derstandard.at/rss" />
+      <outline type="rss" text="derstandard.at - sport" title="derstandard.at - sport" xmlUrl="https://www.derstandard.at/rss/sport" />
+      <outline type="rss" text="derstandard.at - wirtschaft" title="derstandard.at - wirtschaft" xmlUrl="https://www.derstandard.at/rss/wirtschaft" />
+      <outline type="rss" text="diepresse.com - rss" title="diepresse.com - rss" xmlUrl="https://www.diepresse.com/rss/" />
+      <outline type="rss" text="diepresse.com - Wirtschaft" title="diepresse.com - Wirtschaft" xmlUrl="http://diepresse.com/rss/Wirtschaft" htmlUrl="http://diepresse.com/" />
+      <outline type="rss" text="kleinezeitung.at - news" title="kleinezeitung.at - news" xmlUrl="https://www.kleinezeitung.at/rss/news" />
+      <outline type="rss" text="kleinezeitung.at - wirtschaft" title="kleinezeitung.at - wirtschaft" xmlUrl="http://www.kleinezeitung.at/rss/wirtschaft" htmlUrl="http://kleinezeitung.at/" />
+      <outline type="rss" text="krone.at - rss" title="krone.at - rss" xmlUrl="http://www.krone.at/Nachrichten/rss.html" htmlUrl="http://krone.at/" />
+      <outline type="rss" text="kurier.at - feed" title="kurier.at - feed" xmlUrl="http://kurier.at/xml/feed" htmlUrl="http://kurier.at/" />
+      <outline type="rss" text="kurier.at - rss" title="kurier.at - rss" xmlUrl="https://kurier.at/xml/rss" />
+      <outline type="rss" text="laola1.at" title="laola1.at" xmlUrl="https://www.laola1.at/templates/generated/1/xml/rss/newsRSS.xml" htmlUrl="http://laola1.at/" />
+      <outline type="rss" text="nachrichten.at" title="nachrichten.at" xmlUrl="http://www.nachrichten.at/storage/rss/rss/wirtschaft.xml" htmlUrl="http://nachrichten.at/" />
+      <outline type="rss" text="rss.orf.at - news" title="rss.orf.at - news" xmlUrl="https://rss.orf.at/news.xml" />
+      <outline type="rss" text="rss.orf.at - science" title="rss.orf.at - science" xmlUrl="https://rss.orf.at/science.xml" />
+      <outline type="rss" text="rss.orf.at - sport" title="rss.orf.at - sport" xmlUrl="https://rss.orf.at/sport.xml" />
+      <outline type="rss" text="tt.com" title="tt.com" xmlUrl="http://www.tt.com/rss/news.xml" htmlUrl="http://tt.com/" />
+      <outline type="rss" text="wienerzeitung.at - rss" title="wienerzeitung.at - rss" xmlUrl="https://www.wienerzeitung.at/rss.xml" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Saint Kitts and Nevis (KNA)</title>
+  </head>
+  <body>
+    <outline text="Saint Kitts and Nevis" title="Saint Kitts and Nevis">
+      <outline type="rss" text="nevispages.com - feed" title="nevispages.com - feed" xmlUrl="https://www.nevispages.com/feed/" />
+      <outline type="rss" text="sknis.gov.kn - feed" title="sknis.gov.kn - feed" xmlUrl="https://www.sknis.gov.kn/feed/" />
+      <outline type="rss" text="thestkittsnevisobserver.com - feed" title="thestkittsnevisobserver.com - feed" xmlUrl="https://www.thestkittsnevisobserver.com/feed/" />
+      <outline type="rss" text="timescaribbeanonline.com - feed" title="timescaribbeanonline.com - feed" xmlUrl="https://timescaribbeanonline.com/feed/" />
+      <outline type="rss" text="winnmediaskn.com - feed" title="winnmediaskn.com - feed" xmlUrl="https://www.winnmediaskn.com/feed/" />
+      <outline type="rss" text="zizonline.com - feed" title="zizonline.com - feed" xmlUrl="http://zizonline.com/feed/" htmlUrl="http://www.zizonline.com/" />
+    </outline>
+  </body>
+</opml>

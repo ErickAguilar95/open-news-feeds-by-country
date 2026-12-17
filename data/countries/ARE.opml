@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: United Arab Emirates (ARE)</title>
+  </head>
+  <body>
+    <outline text="United Arab Emirates" title="United Arab Emirates">
+      <outline type="rss" text="arabianbusiness.com - feed" title="arabianbusiness.com - feed" xmlUrl="https://www.arabianbusiness.com/feed" />
+      <outline type="rss" text="constructionweekonline.com - feed" title="constructionweekonline.com - feed" xmlUrl="https://www.constructionweekonline.com/feed" />
+      <outline type="rss" text="skynewsarabia.com - rss" title="skynewsarabia.com - rss" xmlUrl="https://www.skynewsarabia.com/rss" />
+      <outline type="rss" text="thenationalnews.com - rss" title="thenationalnews.com - rss" xmlUrl="https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml" />
+    </outline>
+  </body>
+</opml>

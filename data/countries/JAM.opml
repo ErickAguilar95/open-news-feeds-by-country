@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Jamaica (JAM)</title>
+  </head>
+  <body>
+    <outline text="Jamaica" title="Jamaica">
+      <outline type="rss" text="jamaica-gleaner.com - business" title="jamaica-gleaner.com - business" xmlUrl="https://jamaica-gleaner.com/feed/business.xml" />
+      <outline type="rss" text="jamaica-gleaner.com - news" title="jamaica-gleaner.com - news" xmlUrl="https://jamaica-gleaner.com/feed/news.xml" />
+      <outline type="rss" text="jamaica-gleaner.com - rss" title="jamaica-gleaner.com - rss" xmlUrl="http://jamaica-gleaner.com/feed/rss.xml" htmlUrl="http://jamaica-gleaner.com/" />
+      <outline type="rss" text="jamaica-star.com" title="jamaica-star.com" xmlUrl="http://jamaica-star.com/feed/news.xml" htmlUrl="http://jamaica-star.com/" />
+      <outline type="rss" text="jamaicaobserver.com - feed - business" title="jamaicaobserver.com - feed - business" xmlUrl="https://www.jamaicaobserver.com/category/business/feed/" />
+      <outline type="rss" text="jamaicaobserver.com - feed - https" title="jamaicaobserver.com - feed - https" xmlUrl="https://www.jamaicaobserver.com/feed/" />
+      <outline type="rss" text="jis.gov.jm - feed" title="jis.gov.jm - feed" xmlUrl="https://jis.gov.jm/feed/" />
+      <outline type="rss" text="nationwideradiojm.com - feed" title="nationwideradiojm.com - feed" xmlUrl="https://nationwideradiojm.com/feed/" />
+      <outline type="rss" text="news.jamaica-homes.com - feed" title="news.jamaica-homes.com - feed" xmlUrl="https://news.jamaica-homes.com/feed/" htmlUrl="https://news.jamaica-homes.com/" />
+    </outline>
+  </body>
+</opml>

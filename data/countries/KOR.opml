@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: South Korea (KOR)</title>
+  </head>
+  <body>
+    <outline text="South Korea" title="South Korea">
+      <outline type="rss" text="chosun.com - rss" title="chosun.com - rss" xmlUrl="https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="en.yna.co.kr" title="en.yna.co.kr" xmlUrl="https://en.yna.co.kr/RSS/news.xml" />
+      <outline type="rss" text="feed.koreatimes.co.kr" title="feed.koreatimes.co.kr" xmlUrl="https://feed.koreatimes.co.kr/k/allnews.xml" />
+      <outline type="rss" text="khan.co.kr" title="khan.co.kr" xmlUrl="https://www.khan.co.kr/rss/rssdata/total_news.xml" />
+      <outline type="rss" text="koreaherald.com" title="koreaherald.com" xmlUrl="https://www.koreaherald.com/rss/newsAll" />
+      <outline type="rss" text="mk.co.kr" title="mk.co.kr" xmlUrl="https://www.mk.co.kr/rss/30000001/" />
+      <outline type="rss" text="news.sbs.co.kr" title="news.sbs.co.kr" xmlUrl="https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01" />
+      <outline type="rss" text="rss.donga.com - sports" title="rss.donga.com - sports" xmlUrl="http://rss.donga.com/sports.xml" htmlUrl="http://donga.com/" />
+      <outline type="rss" text="rss.donga.com - total" title="rss.donga.com - total" xmlUrl="https://rss.donga.com/total.xml" />
+      <outline type="rss" text="world.kbs.co.kr" title="world.kbs.co.kr" xmlUrl="https://world.kbs.co.kr/rss/rss_news.htm?lang=e" />
+      <outline type="rss" text="yna.co.kr" title="yna.co.kr" xmlUrl="https://www.yna.co.kr/rss/news.xml" />
+    </outline>
+  </body>
+</opml>

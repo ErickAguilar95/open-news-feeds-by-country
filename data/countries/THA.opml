@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Thailand (THA)</title>
+  </head>
+  <body>
+    <outline text="Thailand" title="Thailand">
+      <outline type="rss" text="bangkokpost.com - business" title="bangkokpost.com - business" xmlUrl="https://www.bangkokpost.com/rss/data/business.xml" />
+      <outline type="rss" text="bangkokpost.com - thailand" title="bangkokpost.com - thailand" xmlUrl="https://www.bangkokpost.com/rss/data/thailand.xml" />
+      <outline type="rss" text="bangkokpost.com - topstories" title="bangkokpost.com - topstories" xmlUrl="https://www.bangkokpost.com/rss/data/topstories.xml" />
+      <outline type="rss" text="khaosod.co.th - feed" title="khaosod.co.th - feed" xmlUrl="https://www.khaosod.co.th/feed" />
+      <outline type="rss" text="khaosodenglish.com - feed" title="khaosodenglish.com - feed" xmlUrl="https://www.khaosodenglish.com/feed/" />
+      <outline type="rss" text="matichon.co.th - feed" title="matichon.co.th - feed" xmlUrl="https://www.matichon.co.th/feed" />
+      <outline type="rss" text="prachachat.net - feed" title="prachachat.net - feed" xmlUrl="https://www.prachachat.net/feed" />
+      <outline type="rss" text="prachatai.com - rss" title="prachatai.com - rss" xmlUrl="https://prachatai.com/rss.xml" />
+      <outline type="rss" text="prachataienglish.com - rss" title="prachataienglish.com - rss" xmlUrl="https://prachataienglish.com/rss.xml" />
+      <outline type="rss" text="rssfeeds.sanook.com" title="rssfeeds.sanook.com" xmlUrl="http://rssfeeds.sanook.com/rss/feeds/sanook/news.crime.xml" htmlUrl="http://news.sanook.com/" />
+      <outline type="rss" text="thaienquirer.com - feed" title="thaienquirer.com - feed" xmlUrl="https://www.thaienquirer.com/feed/" />
+      <outline type="rss" text="thestandard.co - feed" title="thestandard.co - feed" xmlUrl="https://thestandard.co/feed/" />
+      <outline type="rss" text="thethaiger.com - feed" title="thethaiger.com - feed" xmlUrl="https://thethaiger.com/feed" />
+    </outline>
+  </body>
+</opml>

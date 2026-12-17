@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Serbia (SRB)</title>
+  </head>
+  <body>
+    <outline text="Serbia" title="Serbia">
+      <outline type="rss" text="b92.net - feed" title="b92.net - feed" xmlUrl="https://www.b92.net/feed/" />
+      <outline type="rss" text="balkaninsight.com - feed" title="balkaninsight.com - feed" xmlUrl="https://balkaninsight.com/feed/" />
+      <outline type="rss" text="blic.rs" title="blic.rs" xmlUrl="http://www.blic.rs/rss/danasnje-vesti" htmlUrl="http://blic.rs/" />
+      <outline type="rss" text="cenzolovka.rs - feed" title="cenzolovka.rs - feed" xmlUrl="https://www.cenzolovka.rs/feed/" />
+      <outline type="rss" text="crittendenpress.blogspot.com" title="crittendenpress.blogspot.com" xmlUrl="http://crittendenpress.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="http://pressonline.rs/" />
+      <outline type="rss" text="danas.rs - feed" title="danas.rs - feed" xmlUrl="https://www.danas.rs/feed/" />
+      <outline type="rss" text="danas.rs - rss" title="danas.rs - rss" xmlUrl="http://www.danas.rs/rss/rss.asp?column_id=0" htmlUrl="http://danas.rs/" />
+      <outline type="rss" text="insajder.net - feed" title="insajder.net - feed" xmlUrl="https://insajder.net/feed.xml" />
+      <outline type="rss" text="juznevesti.com - feed" title="juznevesti.com - feed" xmlUrl="https://www.juznevesti.com/feed/" />
+      <outline type="rss" text="kurir-info.rs" title="kurir-info.rs" xmlUrl="http://www.kurir-info.rs/rss/zabava/" htmlUrl="http://kurir-info.rs/" />
+      <outline type="rss" text="n1info.rs - feed" title="n1info.rs - feed" xmlUrl="https://n1info.rs/feed/" htmlUrl="https://n1info.rs/" />
+      <outline type="rss" text="naslovi.net" title="naslovi.net" xmlUrl="http://www.naslovi.net/rss/politika/" htmlUrl="http://naslovi.net/" />
+      <outline type="rss" text="nova.rs - feed" title="nova.rs - feed" xmlUrl="https://nova.rs/feed/" />
+      <outline type="rss" text="novosti.rs" title="novosti.rs" xmlUrl="http://www.novosti.rs/rss/rss-vesti" htmlUrl="http://novosti.rs/" />
+      <outline type="rss" text="pirotskevesti.rs - feed" title="pirotskevesti.rs - feed" xmlUrl="http://www.pirotskevesti.rs/sport/13135/feed/" htmlUrl="http://vesti.rs/" />
+      <outline type="rss" text="politika.rs - rss" title="politika.rs - rss" xmlUrl="https://www.politika.rs/rss/" />
+      <outline type="rss" text="rts.rs - rss" title="rts.rs - rss" xmlUrl="https://www.rts.rs/vesti/rss.html" htmlUrl="http://rts.rs/" />
+      <outline type="rss" text="vreme.com - feed" title="vreme.com - feed" xmlUrl="https://vreme.com/feed/" />
+    </outline>
+  </body>
+</opml>

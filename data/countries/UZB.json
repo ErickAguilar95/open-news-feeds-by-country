@@ -1,0 +1,380 @@
+{
+  "country": {
+    "code": "UZB",
+    "name": "Uzbekistan"
+  },
+  "feed_count": 12,
+  "feeds": [
+    {
+      "id": "https://daryo.uz/en/feed/",
+      "feed_url": "https://daryo.uz/en/feed/",
+      "title": "daryo.uz - feed - en",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title",
+        "item/xhtml:link",
+        "item/yandex:full-text"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://daryo.uz/feed/",
+      "feed_url": "https://daryo.uz/feed/",
+      "title": "daryo.uz - feed - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title",
+        "item/xhtml:link",
+        "item/yandex:full-text"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.gazeta.uz/en/rss/",
+      "feed_url": "https://www.gazeta.uz/en/rss/",
+      "title": "gazeta.uz - rss - en",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.gazeta.uz/rss/",
+      "feed_url": "http://www.gazeta.uz/rss/",
+      "title": "gazeta.uz - rss - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "uz",
+          "name": "Uzbek"
+        }
+      ]
+    },
+    {
+      "id": "https://www.gazeta.uz/ru/rss/",
+      "feed_url": "https://www.gazeta.uz/ru/rss/",
+      "title": "gazeta.uz - rss - ru",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://kun.uz/en/news/rss",
+      "feed_url": "https://kun.uz/en/news/rss",
+      "title": "kun.uz - rss - news - en",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://kun.uz/news/rss",
+      "feed_url": "https://kun.uz/news/rss",
+      "title": "kun.uz - rss - news - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://podrobno.uz/rss/",
+      "feed_url": "https://podrobno.uz/rss/",
+      "title": "podrobno.uz - rss",
+      "article_fields": {
+        "categories": [
+          "item/{http://backend.userland.com/rss2}category"
+        ],
+        "published_date": [
+          "item/{http://backend.userland.com/rss2}pubDate"
+        ],
+        "summary": [
+          "item/{http://backend.userland.com/rss2}description"
+        ],
+        "title": [
+          "item/{http://backend.userland.com/rss2}title"
+        ],
+        "url": [
+          "item/{http://backend.userland.com/rss2}link"
+        ]
+      },
+      "article_nodes": [
+        "item/yandex:full-text",
+        "item/{http://backend.userland.com/rss2}category",
+        "item/{http://backend.userland.com/rss2}description",
+        "item/{http://backend.userland.com/rss2}enclosure",
+        "item/{http://backend.userland.com/rss2}link",
+        "item/{http://backend.userland.com/rss2}pubDate",
+        "item/{http://backend.userland.com/rss2}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://review.uz/rss",
+      "feed_url": "https://review.uz/rss",
+      "title": "review.uz - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.spot.uz/rss/",
+      "feed_url": "https://www.spot.uz/rss/",
+      "title": "spot.uz - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://uza.uz/en/rss",
+      "feed_url": "https://uza.uz/en/rss",
+      "title": "uza.uz - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/yandex:full-text",
+        "item/yandex:genre"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://uzdaily.uz/en/rss",
+      "feed_url": "https://uzdaily.uz/en/rss",
+      "title": "uzdaily.uz - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

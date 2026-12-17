@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Burkina Faso (BFA)</title>
+  </head>
+  <body>
+    <outline text="Burkina Faso" title="Burkina Faso">
+      <outline type="rss" text="burkina24.com - feed" title="burkina24.com - feed" xmlUrl="https://burkina24.com/feed/" />
+      <outline type="rss" text="faso7.com - feed" title="faso7.com - feed" xmlUrl="https://faso7.com/feed/" />
+      <outline type="rss" text="leconomistedufaso.bf - feed" title="leconomistedufaso.bf - feed" xmlUrl="https://www.leconomistedufaso.bf/feed/" />
+      <outline type="rss" text="lefaso.net" title="lefaso.net" xmlUrl="https://lefaso.net/spip.php?page=backend" />
+      <outline type="rss" text="lepays.bf - feed" title="lepays.bf - feed" xmlUrl="https://lepays.bf/feed/" />
+      <outline type="rss" text="minute.bf - feed" title="minute.bf - feed" xmlUrl="https://minute.bf/feed/" />
+      <outline type="rss" text="netafrique.net - feed" title="netafrique.net - feed" xmlUrl="https://netafrique.net/feed/" />
+      <outline type="rss" text="sidwaya.info - feed" title="sidwaya.info - feed" xmlUrl="https://www.sidwaya.info/feed/" />
+      <outline type="rss" text="wakatsera.com - feed" title="wakatsera.com - feed" xmlUrl="https://www.wakatsera.com/feed/" />
+    </outline>
+  </body>
+</opml>

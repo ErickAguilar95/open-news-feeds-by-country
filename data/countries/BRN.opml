@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Brunei (BRN)</title>
+  </head>
+  <body>
+    <outline text="Brunei" title="Brunei">
+      <outline type="rss" text="bizbrunei.com - feed" title="bizbrunei.com - feed" xmlUrl="https://www.bizbrunei.com/feed/" />
+      <outline type="rss" text="thescoop.co - feed" title="thescoop.co - feed" xmlUrl="https://thescoop.co/feed/" />
+    </outline>
+  </body>
+</opml>

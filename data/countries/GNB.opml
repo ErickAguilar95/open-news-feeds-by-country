@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Guinea-Bissau (GNB)</title>
+  </head>
+  <body>
+    <outline text="Guinea-Bissau" title="Guinea-Bissau">
+      <outline type="rss" text="ang.gw - feed" title="ang.gw - feed" xmlUrl="https://ang.gw/feed" />
+      <outline type="rss" text="conosaba.blogspot.com" title="conosaba.blogspot.com" xmlUrl="https://conosaba.blogspot.com/feeds/posts/default" />
+      <outline type="rss" text="odemocratagb.com" title="odemocratagb.com" xmlUrl="https://www.odemocratagb.com/?feed=rss2" />
+    </outline>
+  </body>
+</opml>

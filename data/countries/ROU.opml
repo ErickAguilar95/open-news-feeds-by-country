@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Romania (ROU)</title>
+  </head>
+  <body>
+    <outline text="Romania" title="Romania">
+      <outline type="rss" text="adevarul.ro - index" title="adevarul.ro - index" xmlUrl="https://adevarul.ro/rss/index" />
+      <outline type="rss" text="adevarul.ro - rss" title="adevarul.ro - rss" xmlUrl="http://adevarul.ro/rss/" htmlUrl="http://adevarul.ro/" />
+      <outline type="rss" text="biziday.ro - feed" title="biziday.ro - feed" xmlUrl="https://www.biziday.ro/feed/" htmlUrl="https://www.biziday.ro/" />
+      <outline type="rss" text="digi24.ro - rss" title="digi24.ro - rss" xmlUrl="https://www.digi24.ro/rss" />
+      <outline type="rss" text="edupedu.ro - feed" title="edupedu.ro - feed" xmlUrl="https://www.edupedu.ro/feed/" />
+      <outline type="rss" text="euronews.ro" title="euronews.ro" xmlUrl="https://www.euronews.ro/api/feed/toate-stirile" />
+      <outline type="rss" text="g4media.ro - feed" title="g4media.ro - feed" xmlUrl="https://www.g4media.ro/feed" />
+      <outline type="rss" text="gsp.ro - rss" title="gsp.ro - rss" xmlUrl="http://www.gsp.ro/rss.xml" htmlUrl="http://gsp.ro/" />
+      <outline type="rss" text="hotnews.ro - feed" title="hotnews.ro - feed" xmlUrl="https://hotnews.ro/feed" />
+      <outline type="rss" text="jurnalul.ro - rss" title="jurnalul.ro - rss" xmlUrl="http://jurnalul.ro/rss" htmlUrl="http://jurnalul.ro/" />
+      <outline type="rss" text="libertatea.ro - feed" title="libertatea.ro - feed" xmlUrl="https://www.libertatea.ro/feed" />
+      <outline type="rss" text="mediafax.ro - feed" title="mediafax.ro - feed" xmlUrl="https://www.mediafax.ro/feed" />
+      <outline type="rss" text="recorder.ro - feed" title="recorder.ro - feed" xmlUrl="https://recorder.ro/feed/" />
+      <outline type="rss" text="romania-insider.com - feed" title="romania-insider.com - feed" xmlUrl="https://www.romania-insider.com/feed" />
+      <outline type="rss" text="rss.realitatea.net" title="rss.realitatea.net" xmlUrl="http://rss.realitatea.net/stiri.xml" htmlUrl="http://realitatea.net/" />
+      <outline type="rss" text="rss.stirileprotv.ro" title="rss.stirileprotv.ro" xmlUrl="http://rss.stirileprotv.ro/" htmlUrl="http://stirileprotv.ro/" />
+      <outline type="rss" text="stirileprotv.ro - rss" title="stirileprotv.ro - rss" xmlUrl="https://stirileprotv.ro/rss/" />
+      <outline type="rss" text="tvr.ro" title="tvr.ro" xmlUrl="http://www.tvr.ro/rss/stiri.xml" htmlUrl="http://www.tvr.ro/" />
+      <outline type="rss" text="zf.ro - rss" title="zf.ro - rss" xmlUrl="https://www.zf.ro/rss" />
+      <outline type="rss" text="ziare.com" title="ziare.com" xmlUrl="http://www.ziare.com/rss/actualitate.xml" htmlUrl="http://ziare.com/" />
+    </outline>
+  </body>
+</opml>

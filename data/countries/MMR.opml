@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Myanmar (MMR)</title>
+  </head>
+  <body>
+    <outline text="Myanmar" title="Myanmar">
+      <outline type="rss" text="burma.irrawaddy.com - feed" title="burma.irrawaddy.com - feed" xmlUrl="https://burma.irrawaddy.com/feed" />
+      <outline type="rss" text="dvb.no - feed" title="dvb.no - feed" xmlUrl="http://www.dvb.no/feed" description="Latest news, business, comment and features from the leading independent Burmese media outlet" />
+      <outline type="rss" text="english.dvb.no - feed" title="english.dvb.no - feed" xmlUrl="https://english.dvb.no/feed/" />
+      <outline type="rss" text="gnlm.com.mm - feed" title="gnlm.com.mm - feed" xmlUrl="https://www.gnlm.com.mm/feed/" />
+      <outline type="rss" text="irrawaddy.com - feed" title="irrawaddy.com - feed" xmlUrl="https://www.irrawaddy.com/feed" />
+      <outline type="rss" text="irrawaddy.org - feed" title="irrawaddy.org - feed" xmlUrl="http://www.irrawaddy.org/feed" htmlUrl="http://irrawaddy.org/" />
+      <outline type="rss" text="myanmar-now.org - feed - en" title="myanmar-now.org - feed - en" xmlUrl="https://myanmar-now.org/en/feed/" />
+      <outline type="rss" text="myanmar-now.org - feed - mm" title="myanmar-now.org - feed - mm" xmlUrl="https://myanmar-now.org/mm/feed/" />
+    </outline>
+  </body>
+</opml>

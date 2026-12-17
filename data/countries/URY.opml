@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Uruguay (URY)</title>
+  </head>
+  <body>
+    <outline text="Uruguay" title="Uruguay">
+      <outline type="rss" text="brecha.com.uy - feed" title="brecha.com.uy - feed" xmlUrl="https://brecha.com.uy/feed/" />
+      <outline type="rss" text="elobservador.com.uy" title="elobservador.com.uy" xmlUrl="https://www.elobservador.com.uy/rss/pages/ultimo-momento.xml" htmlUrl="https://elobservador.com.uy/" />
+      <outline type="rss" text="elpais.com.uy - rss" title="elpais.com.uy - rss" xmlUrl="https://www.elpais.com.uy/rss" />
+      <outline type="rss" text="elpopular.uy - feed" title="elpopular.uy - feed" xmlUrl="https://elpopular.uy/feed/" htmlUrl="https://elpopular.uy/" />
+      <outline type="rss" text="en.mercopress.com - rss" title="en.mercopress.com - rss" xmlUrl="https://en.mercopress.com/rss/" />
+      <outline type="rss" text="ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos" title="ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos" xmlUrl="https://ladiaria.com.uy/feeds/articulos" htmlUrl="https://ladiaria.com.uy/" />
+      <outline type="rss" text="ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos/" title="ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos/" xmlUrl="https://ladiaria.com.uy/feeds/articulos/" />
+      <outline type="rss" text="montevideo.com.uy - anxml - ?58" title="montevideo.com.uy - anxml - ?58" xmlUrl="https://www.montevideo.com.uy/anxml.aspx?58" htmlUrl="https://www.montevideo.com.uy/" />
+      <outline type="rss" text="montevideo.com.uy - anxml - ?59" title="montevideo.com.uy - anxml - ?59" xmlUrl="https://www.montevideo.com.uy/anxml.aspx?59" />
+      <outline type="rss" text="subrayado.com.uy" title="subrayado.com.uy" xmlUrl="https://www.subrayado.com.uy/rss/pages/home.xml" htmlUrl="https://subrayado.com.uy/" />
+      <outline type="rss" text="teledoce.com - feed" title="teledoce.com - feed" xmlUrl="https://www.teledoce.com/feed/" />
+      <outline type="rss" text="xn--lamaana-7za.uy - feed" title="xn--lamaana-7za.uy - feed" xmlUrl="https://www.xn--lamaana-7za.uy/feed/" htmlUrl="https://www.lamañana.uy/" />
+    </outline>
+  </body>
+</opml>

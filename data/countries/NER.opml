@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Niger (NER)</title>
+  </head>
+  <body>
+    <outline text="Niger" title="Niger">
+      <outline type="rss" text="airinfoagadez.com - feed" title="airinfoagadez.com - feed" xmlUrl="https://www.airinfoagadez.com/feed/" />
+      <outline type="rss" text="lesahel.org - feed" title="lesahel.org - feed" xmlUrl="https://www.lesahel.org/feed/" />
+      <outline type="rss" text="nigerinter.com - feed" title="nigerinter.com - feed" xmlUrl="https://nigerinter.com/feed/" />
+      <outline type="rss" text="republicain-lorrain.fr - rss" title="republicain-lorrain.fr - rss" xmlUrl="http://www.republicain-lorrain.fr/rss" htmlUrl="http://www.republicain-niger.com/" />
+      <outline type="rss" text="studiokalangou.org - feed" title="studiokalangou.org - feed" xmlUrl="https://www.studiokalangou.org/feed" />
+      <outline type="rss" text="tamtaminfo.com - feed - http" title="tamtaminfo.com - feed - http" xmlUrl="http://www.tamtaminfo.com/feed/" htmlUrl="http://tamtaminfo.com/" />
+      <outline type="rss" text="tamtaminfo.com - feed - https" title="tamtaminfo.com - feed - https" xmlUrl="https://www.tamtaminfo.com/feed/" />
+    </outline>
+  </body>
+</opml>

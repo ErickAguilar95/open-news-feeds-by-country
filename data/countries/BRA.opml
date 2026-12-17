@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Brazil (BRA)</title>
+  </head>
+  <body>
+    <outline text="Brazil" title="Brazil">
+      <outline type="rss" text="agenciabrasil.ebc.com.br - feed - economia" title="agenciabrasil.ebc.com.br - feed - economia" xmlUrl="https://agenciabrasil.ebc.com.br/rss/economia/feed.xml" />
+      <outline type="rss" text="agenciabrasil.ebc.com.br - feed - politica" title="agenciabrasil.ebc.com.br - feed - politica" xmlUrl="https://agenciabrasil.ebc.com.br/rss/politica/feed.xml" />
+      <outline type="rss" text="agenciabrasil.ebc.com.br - feed - ultimasnoticias" title="agenciabrasil.ebc.com.br - feed - ultimasnoticias" xmlUrl="https://agenciabrasil.ebc.com.br/rss/ultimasnoticias/feed.xml" htmlUrl="https://agenciabrasil.ebc.com.br/" />
+      <outline type="rss" text="atarde.com.br - rss" title="atarde.com.br - rss" xmlUrl="https://www.atarde.com.br/rss" htmlUrl="https://www.atarde.com.br/" />
+      <outline type="rss" text="brasilwire.com - feed" title="brasilwire.com - feed" xmlUrl="http://www.brasilwire.com/feed/" />
+      <outline type="rss" text="cnnbrasil.com.br - feed" title="cnnbrasil.com.br - feed" xmlUrl="https://www.cnnbrasil.com.br/feed/" />
+      <outline type="rss" text="cnnbrasil.com.br - rss" title="cnnbrasil.com.br - rss" xmlUrl="https://www.cnnbrasil.com.br/rss/" htmlUrl="https://www.cnnbrasil.com.br/" />
+      <outline type="rss" text="correio24horas.com.br - rss" title="correio24horas.com.br - rss" xmlUrl="https://www.correio24horas.com.br/rss" htmlUrl="https://www.correio24horas.com.br/" />
+      <outline type="rss" text="estadao.com.br" title="estadao.com.br" xmlUrl="https://www.estadao.com.br/arc/outboundfeeds/feeds/rss/sections/geral/" htmlUrl="https://www.estadao.com.br/" />
+      <outline type="rss" text="exame.com - feed" title="exame.com - feed" xmlUrl="https://exame.com/feed/" />
+      <outline type="rss" text="extra.globo.com" title="extra.globo.com" xmlUrl="https://extra.globo.com/rss/extra" htmlUrl="http://extra.globo.com/" />
+      <outline type="rss" text="feeds.bbci.co.uk - rss" title="feeds.bbci.co.uk - rss" xmlUrl="https://feeds.bbci.co.uk/portuguese/rss.xml" htmlUrl="https://www.bbc.com/portuguese" />
+      <outline type="rss" text="feeds.folha.uol.com.br - rss091 - emcimadahora" title="feeds.folha.uol.com.br - rss091 - emcimadahora" xmlUrl="https://feeds.folha.uol.com.br/emcimadahora/rss091.xml" description="Primeiro jornal em tempo real em l�ngua portuguesa" htmlUrl="https://www.folha.uol.com.br/" />
+      <outline type="rss" text="feeds.folha.uol.com.br - rss091 - mercado" title="feeds.folha.uol.com.br - rss091 - mercado" xmlUrl="https://feeds.folha.uol.com.br/mercado/rss091.xml" />
+      <outline type="rss" text="feeds.folha.uol.com.br - rss091 - mundo" title="feeds.folha.uol.com.br - rss091 - mundo" xmlUrl="https://feeds.folha.uol.com.br/mundo/rss091.xml" />
+      <outline type="rss" text="feeds.folha.uol.com.br - rss091 - poder" title="feeds.folha.uol.com.br - rss091 - poder" xmlUrl="https://feeds.folha.uol.com.br/poder/rss091.xml" />
+      <outline type="rss" text="g1.globo.com - economia" title="g1.globo.com - economia" xmlUrl="https://g1.globo.com/rss/g1/economia/" />
+      <outline type="rss" text="g1.globo.com - g1" title="g1.globo.com - g1" xmlUrl="https://g1.globo.com/rss/g1/" htmlUrl="http://g1.globo.com/" />
+      <outline type="rss" text="g1.globo.com - mundo" title="g1.globo.com - mundo" xmlUrl="https://g1.globo.com/rss/g1/mundo/" />
+      <outline type="rss" text="g1.globo.com - politica" title="g1.globo.com - politica" xmlUrl="https://g1.globo.com/rss/g1/politica/" />
+      <outline type="rss" text="ge.globo.com" title="ge.globo.com" xmlUrl="https://ge.globo.com/rss/ge" htmlUrl="http://globoesporte.globo.com/" />
+      <outline type="rss" text="jc.uol.com.br - rss" title="jc.uol.com.br - rss" xmlUrl="https://jc.uol.com.br/ultimas/rss.xml" htmlUrl="https://jc.ne10.uol.com.br/" />
+      <outline type="rss" text="jornaldebrasilia.com.br - feed" title="jornaldebrasilia.com.br - feed" xmlUrl="https://jornaldebrasilia.com.br/feed/" description="Informação e Opinião" htmlUrl="https://jornaldebrasilia.com.br/" />
+      <outline type="rss" text="oglobo.globo.com" title="oglobo.globo.com" xmlUrl="https://oglobo.globo.com/rss/oglobo" htmlUrl="https://oglobo.globo.com/" />
+      <outline type="rss" text="poder360.com.br - feed" title="poder360.com.br - feed" xmlUrl="https://www.poder360.com.br/feed/" />
+      <outline type="rss" text="riotimesonline.com - feed - https - https://riotimesonline.com/feed/" title="riotimesonline.com - feed - https - https://riotimesonline.com/feed/" xmlUrl="https://riotimesonline.com/feed/" description="News in Rio de Janeiro, Brazil" htmlUrl="https://riotimesonline.com/" />
+      <outline type="rss" text="riotimesonline.com - feed - https - https://www.riotimesonline.com/feed/" title="riotimesonline.com - feed - https - https://www.riotimesonline.com/feed/" xmlUrl="https://www.riotimesonline.com/feed/" />
+      <outline type="rss" text="rss.home.uol.com.br" title="rss.home.uol.com.br" xmlUrl="http://rss.home.uol.com.br/index.xml" description="Home UOL" htmlUrl="https://www.uol.com.br/" />
+      <outline type="rss" text="veja.abril.com.br - rss" title="veja.abril.com.br - rss" xmlUrl="https://veja.abril.com.br/rss/" htmlUrl="https://veja.abril.com.br/" />
+    </outline>
+  </body>
+</opml>

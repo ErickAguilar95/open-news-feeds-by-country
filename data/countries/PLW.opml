@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Palau (PLW)</title>
+  </head>
+  <body>
+    <outline text="Palau" title="Palau">
+      <outline type="rss" text="islandtimes.org - feed" title="islandtimes.org - feed" xmlUrl="https://islandtimes.org/feed/" />
+      <outline type="rss" text="tiabelaunews.com - feed" title="tiabelaunews.com - feed" xmlUrl="https://tiabelaunews.com/feed" />
+    </outline>
+  </body>
+</opml>

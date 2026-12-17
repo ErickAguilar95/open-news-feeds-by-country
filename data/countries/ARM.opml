@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Armenia (ARM)</title>
+  </head>
+  <body>
+    <outline text="Armenia" title="Armenia">
+      <outline type="rss" text="168.am - feed" title="168.am - feed" xmlUrl="https://168.am/feed/" />
+      <outline type="rss" text="7or.am - feed" title="7or.am - feed" xmlUrl="http://www.7or.am/am/feed" htmlUrl="http://7or.am/" />
+      <outline type="rss" text="aravot.am - feed" title="aravot.am - feed" xmlUrl="https://www.aravot.am/feed/" />
+      <outline type="rss" text="civilnet.am - feed" title="civilnet.am - feed" xmlUrl="http://civilnet.am/feed/" htmlUrl="http://civilnet.am/" />
+      <outline type="rss" text="en.1in.am - feed" title="en.1in.am - feed" xmlUrl="http://en.1in.am/feed" htmlUrl="http://1in.am/" />
+      <outline type="rss" text="en.aravot.am - feed" title="en.aravot.am - feed" xmlUrl="http://en.aravot.am/feed/" htmlUrl="http://aravot.am/" />
+      <outline type="rss" text="en.armradio.am - feed" title="en.armradio.am - feed" xmlUrl="https://en.armradio.am/feed/" />
+      <outline type="rss" text="evnreport.com - feed" title="evnreport.com - feed" xmlUrl="https://evnreport.com/feed/" />
+      <outline type="rss" text="factor.am - feed" title="factor.am - feed" xmlUrl="https://factor.am/feed" />
+      <outline type="rss" text="hetq.am - rss" title="hetq.am - rss" xmlUrl="https://hetq.am/en/rss" />
+      <outline type="rss" text="infocom.am - feed" title="infocom.am - feed" xmlUrl="https://infocom.am/feed" />
+      <outline type="rss" text="news.am - rss" title="news.am - rss" xmlUrl="http://news.am/eng/rss/" htmlUrl="http://news.am/" />
+      <outline type="rss" text="stickers.panarmenian.net" title="stickers.panarmenian.net" xmlUrl="http://stickers.panarmenian.net/feeds/eng/news/" htmlUrl="http://panarmenian.net/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Italy (ITA)</title>
+  </head>
+  <body>
+    <outline text="Italy" title="Italy">
+      <outline type="rss" text="ansa.it - ansait_rss" title="ansa.it - ansait_rss" xmlUrl="https://www.ansa.it/sito/ansait_rss.xml" description="Updated every day - FOR PERSONAL USE ONLY" htmlUrl="https://www.ansa.it/" />
+      <outline type="rss" text="ansa.it - cultura_rss" title="ansa.it - cultura_rss" xmlUrl="https://www.ansa.it/sito/notizie/cultura/cultura_rss.xml" />
+      <outline type="rss" text="ansa.it - economia_rss" title="ansa.it - economia_rss" xmlUrl="https://www.ansa.it/sito/notizie/economia/economia_rss.xml" />
+      <outline type="rss" text="ansa.it - english_nr_rss" title="ansa.it - english_nr_rss" xmlUrl="https://www.ansa.it/english/news/english_nr_rss.xml" />
+      <outline type="rss" text="ansa.it - english_rss" title="ansa.it - english_rss" xmlUrl="http://www.ansa.it/english/english_rss.xml" htmlUrl="http://ansa.it/" />
+      <outline type="rss" text="ansa.it - mondo_rss" title="ansa.it - mondo_rss" xmlUrl="https://www.ansa.it/sito/notizie/mondo/mondo_rss.xml" />
+      <outline type="rss" text="ansa.it - politica_rss" title="ansa.it - politica_rss" xmlUrl="https://www.ansa.it/sito/notizie/politica/politica_rss.xml" />
+      <outline type="rss" text="ansa.it - sport_rss" title="ansa.it - sport_rss" xmlUrl="https://www.ansa.it/sito/notizie/sport/sport_rss.xml" />
+      <outline type="rss" text="ansa.it - topnews_rss" title="ansa.it - topnews_rss" xmlUrl="https://www.ansa.it/sito/notizie/topnews/topnews_rss.xml" />
+      <outline type="rss" text="corrieredellosport.it" title="corrieredellosport.it" xmlUrl="http://www.corrieredellosport.it/rss/Altri-Sport-2.xml" htmlUrl="http://corrieredellosport.it/" />
+      <outline type="rss" text="diariodelweb.it" title="diariodelweb.it" xmlUrl="https://www.diariodelweb.it/rss/home/" description="RSS DiariodelWeb.it" />
+      <outline type="rss" text="fanpage.it - feed" title="fanpage.it - feed" xmlUrl="https://www.fanpage.it/feed/" description="Indipendente, sociale, partecipativo - segui i nostri live, reportage, inchieste, storie e video da Youmedia, partecipa con noi all'informazione." />
+      <outline type="rss" text="feeds.thelocal.com" title="feeds.thelocal.com" xmlUrl="https://feeds.thelocal.com/rss/it" description="Europe's news in English" htmlUrl="https://feeds.thelocal.com/" />
+      <outline type="rss" text="ilgiornale.it - feed" title="ilgiornale.it - feed" xmlUrl="http://www.ilgiornale.it/taxonomy/term/40822/feed" htmlUrl="http://ilgiornale.it/" />
+      <outline type="rss" text="ilmattino.it" title="ilmattino.it" xmlUrl="https://www.ilmattino.it/?sez=XML&amp;args&amp;p=search&amp;args[box]=Home&amp;limit=20&amp;layout=rss" description="Gli articoli del Mattino" htmlUrl="https://www.ilmattino.it/" />
+      <outline type="rss" text="ilmessaggero.it" title="ilmessaggero.it" xmlUrl="http://www.ilmessaggero.it/rss/home.xml" htmlUrl="http://ilmessaggero.it/" />
+      <outline type="rss" text="ilpost.it - feed" title="ilpost.it - feed" xmlUrl="https://www.ilpost.it/feed/" description="Gli articoli, le rassegne, i blog, le foto, tutto quello che arriva dal mondo e dalla rete." />
+      <outline type="rss" text="ilsole24ore.com - economia" title="ilsole24ore.com - economia" xmlUrl="https://www.ilsole24ore.com/rss/economia.xml" />
+      <outline type="rss" text="ilsole24ore.com - finanza" title="ilsole24ore.com - finanza" xmlUrl="https://www.ilsole24ore.com/rss/finanza.xml" />
+      <outline type="rss" text="ilsole24ore.com - italia" title="ilsole24ore.com - italia" xmlUrl="https://www.ilsole24ore.com/rss/italia.xml" />
+      <outline type="rss" text="ilsole24ore.com - mondo" title="ilsole24ore.com - mondo" xmlUrl="https://www.ilsole24ore.com/rss/mondo.xml" />
+      <outline type="rss" text="internazionale.it - rss" title="internazionale.it - rss" xmlUrl="https://www.internazionale.it/sitemaps/rss.xml" description="Ogni settimana il meglio dei giornali di tutto il mondo." htmlUrl="https://www.internazionale.it/" />
+      <outline type="rss" text="leonardo.it - feed" title="leonardo.it - feed" xmlUrl="http://www.leonardo.it/feed" htmlUrl="http://leonardo.it/" />
+      <outline type="rss" text="milannews.it - rss" title="milannews.it - rss" xmlUrl="https://www.milannews.it/rss/" description="Milan News news" htmlUrl="https://www.milannews.it/" />
+      <outline type="rss" text="panorama.it - feed" title="panorama.it - feed" xmlUrl="https://www.panorama.it/feeds/feed.rss" description="Panorama" htmlUrl="https://www.panorama.it/" />
+      <outline type="rss" text="repubblica.it - rss2.0 - economia" title="repubblica.it - rss2.0 - economia" xmlUrl="https://www.repubblica.it/rss/economia/rss2.0.xml" />
+      <outline type="rss" text="repubblica.it - rss2.0 - esteri" title="repubblica.it - rss2.0 - esteri" xmlUrl="https://www.repubblica.it/rss/esteri/rss2.0.xml" />
+      <outline type="rss" text="repubblica.it - rss2.0 - homepage - rss - http" title="repubblica.it - rss2.0 - homepage - rss - http" xmlUrl="http://www.repubblica.it/rss/homepage/rss2.0.xml" htmlUrl="http://repubblica.it/" />
+      <outline type="rss" text="repubblica.it - rss2.0 - homepage - rss - https" title="repubblica.it - rss2.0 - homepage - rss - https" xmlUrl="https://www.repubblica.it/rss/homepage/rss2.0.xml" description="Repubblica.it: il quotidiano online in tempo reale." />
+      <outline type="rss" text="repubblica.it - rss2.0 - politica" title="repubblica.it - rss2.0 - politica" xmlUrl="https://www.repubblica.it/rss/politica/rss2.0.xml" />
+      <outline type="rss" text="rss.adnkronos.com" title="rss.adnkronos.com" xmlUrl="http://rss.adnkronos.com/RSS_PrimaPagina.xml" description="www.adnkronos.com mette a disposizione dei lettori le news pubblicate con il sistema Rss. Con Rss è possibile infatti ricevere in tempo reale sul proprio computer le notizie che vengono messe on line dal Gruppo Adnkronos." htmlUrl="http://rss.adnkronos.com/" />
+      <outline type="rss" text="tgcom24.mediaset.it" title="tgcom24.mediaset.it" xmlUrl="http://www.tgcom24.mediaset.it/rss/homepage.xml" htmlUrl="http://tgcom24.mediaset.it/" />
+      <outline type="rss" text="theguardian.com - rss" title="theguardian.com - rss" xmlUrl="https://www.theguardian.com/world/italy/rss" description="Latest news and features from theguardian.com, the world's leading liberal voice" htmlUrl="https://www.theguardian.com/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Martinique (MTQ)</title>
+  </head>
+  <body>
+    <outline text="Martinique" title="Martinique">
+      <outline type="rss" text="martinique.franceantilles.fr" title="martinique.franceantilles.fr" xmlUrl="http://www.martinique.franceantilles.fr/rss/lea_Une.xml" htmlUrl="http://www.martinique.franceantilles.fr/" />
+    </outline>
+  </body>
+</opml>

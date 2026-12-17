@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Isle of Man (IMN)</title>
+  </head>
+  <body>
+    <outline text="Isle of Man" title="Isle of Man">
+      <outline type="rss" text="three.fm - feed" title="three.fm - feed" xmlUrl="http://www.three.fm/news/isle-of-man-news/feed.xml" htmlUrl="http://www.three.fm/" />
+    </outline>
+  </body>
+</opml>

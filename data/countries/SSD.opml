@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: South Sudan (SSD)</title>
+  </head>
+  <body>
+    <outline text="South Sudan" title="South Sudan">
+      <outline type="rss" text="eyeradio.org - feed" title="eyeradio.org - feed" xmlUrl="https://www.eyeradio.org/feed/" />
+      <outline type="rss" text="hotinjuba.com - feed" title="hotinjuba.com - feed" xmlUrl="https://hotinjuba.com/feed/" />
+      <outline type="rss" text="radiotamazuj.org - rss" title="radiotamazuj.org - rss" xmlUrl="https://www.radiotamazuj.org/en/rss" />
+      <outline type="rss" text="sudanspost.com - feed" title="sudanspost.com - feed" xmlUrl="https://www.sudanspost.com/feed/" />
+    </outline>
+  </body>
+</opml>

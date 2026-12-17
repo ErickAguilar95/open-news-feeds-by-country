@@ -1,0 +1,476 @@
+{
+  "country": {
+    "code": "ISR",
+    "name": "Israel"
+  },
+  "feed_count": 14,
+  "feeds": [
+    {
+      "id": "https://www.972mag.com/feed/",
+      "feed_url": "https://www.972mag.com/feed/",
+      "title": "972mag.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942",
+      "feed_url": "https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942",
+      "title": "en.globes.co.il",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enn",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585",
+      "feed_url": "http://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585",
+      "title": "globes.co.il",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "he",
+          "name": "Hebrew"
+        }
+      ]
+    },
+    {
+      "id": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+      "feed_url": "https://www.haaretz.com/srv/haaretz-latest-headlines",
+      "title": "haaretz.com",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.israelhayom.com/feed/",
+      "feed_url": "https://www.israelhayom.com/feed/",
+      "title": "israelhayom.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.israelnationalnews.com/Rss.aspx",
+      "feed_url": "https://www.israelnationalnews.com/Rss.aspx",
+      "title": "israelnationalnews.com - Rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.jns.org/feed/",
+      "feed_url": "https://www.jns.org/feed/",
+      "title": "jns.org - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/id",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.jpost.com/RSS/RssFeedsFrontPage.aspx",
+      "feed_url": "http://www.jpost.com/RSS/RssFeedsFrontPage.aspx",
+      "title": "jpost.com - RssFeedsFrontPage",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/Author",
+        "item/CategoryID",
+        "item/Photographer",
+        "item/RelatedItemID1",
+        "item/RelatedItemID2",
+        "item/RelatedItemID3",
+        "item/SocialTitle",
+        "item/Sponsored",
+        "item/SubCategoryID",
+        "item/Tags",
+        "item/UpdateDate",
+        "item/description",
+        "item/isPremium",
+        "item/isVideo",
+        "item/itemID",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
+      "feed_url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
+      "title": "jpost.com - rssfeedsisraelnews",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/Author",
+        "item/CategoryID",
+        "item/Photographer",
+        "item/RelatedItemID1",
+        "item/RelatedItemID2",
+        "item/RelatedItemID3",
+        "item/SocialTitle",
+        "item/Sponsored",
+        "item/SubCategoryID",
+        "item/Tags",
+        "item/UpdateDate",
+        "item/description",
+        "item/isPremium",
+        "item/isVideo",
+        "item/itemID",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.maariv.co.il/Rss/RssChadashot",
+      "feed_url": "https://www.maariv.co.il/Rss/RssChadashot",
+      "title": "maariv.co.il",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/Author",
+        "item/CategoryID",
+        "item/Gallery1ID",
+        "item/Photographer",
+        "item/Sponsored",
+        "item/SubCategoryID",
+        "item/Tags",
+        "item/UpdateDate",
+        "item/description",
+        "item/guid",
+        "item/isPremium",
+        "item/isVideo",
+        "item/itemID",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://rcs.mako.co.il/rss/MainSliderRss.xml",
+      "feed_url": "http://rcs.mako.co.il/rss/MainSliderRss.xml",
+      "title": "rcs.mako.co.il",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/image139X80",
+        "item/image624X383",
+        "item/link",
+        "item/photographer",
+        "item/pubDate",
+        "item/shortDescription",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "he",
+          "name": "Hebrew"
+        }
+      ]
+    },
+    {
+      "id": "https://rss.walla.co.il/feed/1",
+      "feed_url": "https://rss.walla.co.il/feed/1",
+      "title": "rss.walla.co.il",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.timesofisrael.com/feed/",
+      "feed_url": "https://www.timesofisrael.com/feed/",
+      "title": "timesofisrael.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+      "feed_url": "https://www.ynet.co.il/Integration/StoryRss2.xml",
+      "title": "ynet.co.il",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/tags",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

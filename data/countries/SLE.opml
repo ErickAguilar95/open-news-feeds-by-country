@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Sierra Leone (SLE)</title>
+  </head>
+  <body>
+    <outline text="Sierra Leone" title="Sierra Leone">
+      <outline type="rss" text="ayvnews.com - feed" title="ayvnews.com - feed" xmlUrl="https://ayvnews.com/feed/" />
+      <outline type="rss" text="rss.wn.com" title="rss.wn.com" xmlUrl="http://rss.wn.com/English/related-articles/2014/12/08/Awareness_Times_News_Briefs_from_Sierra_Leone_8th_December_2/" htmlUrl="http://news.sl/" />
+      <outline type="rss" text="sierraloaded.sl - feed" title="sierraloaded.sl - feed" xmlUrl="https://www.sierraloaded.sl/feed/" />
+      <outline type="rss" text="thecalabashnewspaper.com - feed" title="thecalabashnewspaper.com - feed" xmlUrl="https://thecalabashnewspaper.com/feed/" />
+      <outline type="rss" text="thesierraleonetelegraph.com - feed" title="thesierraleonetelegraph.com - feed" xmlUrl="https://www.thesierraleonetelegraph.com/feed/" />
+    </outline>
+  </body>
+</opml>

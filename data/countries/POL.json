@@ -1,0 +1,926 @@
+{
+  "country": {
+    "code": "POL",
+    "name": "Poland"
+  },
+  "feed_count": 27,
+  "feeds": [
+    {
+      "id": "http://feeds.feedburner.com/wPolitycepl",
+      "feed_url": "http://feeds.feedburner.com/wPolitycepl",
+      "title": "feeds.feedburner.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://www.money.pl/rss/main.xml",
+      "feed_url": "http://www.money.pl/rss/main.xml",
+      "title": "money.pl - main",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.money.pl/rss/rss.xml",
+      "feed_url": "https://www.money.pl/rss/rss.xml",
+      "title": "money.pl - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.newsweek.pl/rss.xml",
+      "feed_url": "https://www.newsweek.pl/rss.xml",
+      "title": "newsweek.pl - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://notesfrompoland.com/feed/",
+      "feed_url": "https://notesfrompoland.com/feed/",
+      "title": "notesfrompoland.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://oko.press/feed/",
+      "feed_url": "https://oko.press/feed/",
+      "title": "oko.press - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.pap.pl/rss.xml",
+      "feed_url": "https://www.pap.pl/rss.xml",
+      "title": "pap.pl - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://pogoda.interia.pl/feed",
+      "feed_url": "http://pogoda.interia.pl/feed",
+      "title": "pogoda.interia.pl - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.polsatnews.pl/rss/polska.xml",
+      "feed_url": "https://www.polsatnews.pl/rss/polska.xml",
+      "title": "polsatnews.pl - polska",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.polsatnews.pl/rss/swiat.xml",
+      "feed_url": "https://www.polsatnews.pl/rss/swiat.xml",
+      "title": "polsatnews.pl - swiat",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.polsatnews.pl/rss/wszystkie.xml",
+      "feed_url": "https://www.polsatnews.pl/rss/wszystkie.xml",
+      "title": "polsatnews.pl - wszystkie",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.rmf24.pl/feed",
+      "feed_url": "https://www.rmf24.pl/feed",
+      "title": "rmf24.pl - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.rp.pl/rss/1019",
+      "feed_url": "https://www.rp.pl/rss/1019",
+      "title": "rp.pl - 1019",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/mainProfile",
+        "item/pay_status",
+        "item/pubDate",
+        "item/redirectUrl",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.rp.pl/rss_main",
+      "feed_url": "https://www.rp.pl/rss_main",
+      "title": "rp.pl - rss_main",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/mainProfile",
+        "item/pay_status",
+        "item/pubDate",
+        "item/redirectUrl",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://rss.dziennik.pl/Dziennik-PL/",
+      "feed_url": "http://rss.dziennik.pl/Dziennik-PL/",
+      "title": "rss.dziennik.pl - Dziennik-PL",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "content": [
+          "entry/media:content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/media:content",
+        "entry/media:thumbnail",
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}image",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://rss.dziennik.pl/Dziennik-Wiadomosci",
+      "feed_url": "http://rss.dziennik.pl/Dziennik-Wiadomosci",
+      "title": "rss.dziennik.pl - Dziennik-Wiadomosci",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "content": [
+          "entry/media:content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/media:content",
+        "entry/media:thumbnail",
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}image",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://rss.gazeta.pl/pub/rss/wiadomosci.xml",
+      "feed_url": "http://rss.gazeta.pl/pub/rss/wiadomosci.xml",
+      "title": "rss.gazeta.pl",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:date",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:copyright",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://rss.gazetaprawna.pl/GazetaPrawna",
+      "feed_url": "http://rss.gazetaprawna.pl/GazetaPrawna",
+      "title": "rss.gazetaprawna.pl",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "content": [
+          "entry/media:content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/media:content",
+        "entry/media:content/media:thumbnail",
+        "entry/media:content/media:title",
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}image",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://sport.tvp.pl/sport.tvp.pl/rss+xml.php",
+      "feed_url": "https://sport.tvp.pl/sport.tvp.pl/rss+xml.php",
+      "title": "sport.tvp.pl",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://tvn24.pl/najnowsze.xml",
+      "feed_url": "https://tvn24.pl/najnowsze.xml",
+      "title": "tvn24.pl",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm",
+      "feed_url": "https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm",
+      "title": "wiadomosci.gazeta.pl",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:date",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:copyright",
+        "item/media:content/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://wiadomosci.onet.pl/.feed",
+      "feed_url": "http://wiadomosci.onet.pl/.feed",
+      "title": "wiadomosci.onet.pl",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "http://wiadomosci.wp.pl/rss.xml",
+      "feed_url": "http://wiadomosci.wp.pl/rss.xml",
+      "title": "wiadomosci.wp.pl - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml",
+      "feed_url": "https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml",
+      "title": "wirtualnemedia.pl",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.wnp.pl/rss/serwis_rss.xml",
+      "feed_url": "https://www.wnp.pl/rss/serwis_rss.xml",
+      "title": "wnp.pl",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/img",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml",
+      "feed_url": "https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml",
+      "title": "wyborcza.pl",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "pl",
+          "name": "Polish"
+        }
+      ]
+    },
+    {
+      "id": "https://wydarzenia.interia.pl/feed",
+      "feed_url": "https://wydarzenia.interia.pl/feed",
+      "title": "wydarzenia.interia.pl - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

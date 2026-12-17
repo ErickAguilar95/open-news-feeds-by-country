@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: São Tomé and Príncipe (STP)</title>
+  </head>
+  <body>
+    <outline text="São Tomé and Príncipe" title="São Tomé and Príncipe">
+      <outline type="rss" text="jornaltropical.st - feed" title="jornaltropical.st - feed" xmlUrl="https://jornaltropical.st/feed" />
+      <outline type="rss" text="stp-press.st - feed" title="stp-press.st - feed" xmlUrl="https://www.stp-press.st/feed/" />
+      <outline type="rss" text="telanon.info - feed" title="telanon.info - feed" xmlUrl="https://www.telanon.info/feed/" />
+    </outline>
+  </body>
+</opml>

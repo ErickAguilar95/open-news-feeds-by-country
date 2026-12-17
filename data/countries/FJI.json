@@ -1,0 +1,74 @@
+{
+  "country": {
+    "code": "FJI",
+    "name": "Fiji"
+  },
+  "feed_count": 2,
+  "feeds": [
+    {
+      "id": "https://www.fbcnews.com.fj/feed/",
+      "feed_url": "https://www.fbcnews.com.fj/feed/",
+      "title": "fbcnews.com.fj - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://islandsbusiness.com/feed/",
+      "feed_url": "https://islandsbusiness.com/feed/",
+      "title": "islandsbusiness.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

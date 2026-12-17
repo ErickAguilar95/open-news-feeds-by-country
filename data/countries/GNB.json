@@ -1,0 +1,121 @@
+{
+  "country": {
+    "code": "GNB",
+    "name": "Guinea-Bissau"
+  },
+  "feed_count": 3,
+  "feeds": [
+    {
+      "id": "https://ang.gw/feed",
+      "feed_url": "https://ang.gw/feed",
+      "title": "ang.gw - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://conosaba.blogspot.com/feeds/posts/default",
+      "feed_url": "https://conosaba.blogspot.com/feeds/posts/default",
+      "title": "conosaba.blogspot.com",
+      "article_fields": {
+        "content": [
+          "entry/{http://www.w3.org/2005/Atom}content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/media:thumbnail",
+        "entry/thr:total",
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/gd:image",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}email",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}uri",
+        "entry/{http://www.w3.org/2005/Atom}content",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.odemocratagb.com/?feed=rss2",
+      "feed_url": "https://www.odemocratagb.com/?feed=rss2",
+      "title": "odemocratagb.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    }
+  ]
+}

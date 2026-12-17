@@ -1,0 +1,247 @@
+{
+  "country": {
+    "code": "MDV",
+    "name": "Maldives"
+  },
+  "feed_count": 10,
+  "feeds": [
+    {
+      "id": "https://atolltimes.mv/feed",
+      "feed_url": "https://atolltimes.mv/feed",
+      "title": "atolltimes.mv - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://corporatemaldives.com/feed/",
+      "feed_url": "https://corporatemaldives.com/feed/",
+      "title": "corporatemaldives.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dhauru.com/feed",
+      "feed_url": "https://dhauru.com/feed",
+      "title": "dhauru.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://hoteliermaldives.com/feed/",
+      "feed_url": "https://hoteliermaldives.com/feed/",
+      "title": "hoteliermaldives.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://mfr.mv/feed",
+      "feed_url": "https://mfr.mv/feed",
+      "title": "mfr.mv - feed",
+      "article_fields": {
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/title",
+        "item/updated"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://psmnews.mv/feed/",
+      "feed_url": "https://psmnews.mv/feed/",
+      "title": "psmnews.mv - feed",
+      "article_fields": {
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": [
+        {
+          "code": "vi",
+          "name": "Vietnamese"
+        }
+      ]
+    },
+    {
+      "id": "http://sun.mv/feed/",
+      "feed_url": "http://sun.mv/feed/",
+      "title": "sun.mv - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.traveltrademaldives.com/feed/",
+      "feed_url": "https://www.traveltrademaldives.com/feed/",
+      "title": "traveltrademaldives.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://vaguthu.mv/feed/",
+      "feed_url": "https://vaguthu.mv/feed/",
+      "title": "vaguthu.mv - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://vnews.mv/rss/",
+      "feed_url": "https://vnews.mv/rss/",
+      "title": "vnews.mv - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    }
+  ]
+}

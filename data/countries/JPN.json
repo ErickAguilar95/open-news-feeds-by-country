@@ -1,0 +1,631 @@
+{
+  "country": {
+    "code": "JPN",
+    "name": "Japan"
+  },
+  "feed_count": 21,
+  "feeds": [
+    {
+      "id": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+      "feed_url": "https://www.asahi.com/rss/asahi/newsheadlines.rdf",
+      "title": "asahi.com",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.dailymail.co.uk/sport/index.rss",
+      "feed_url": "http://www.dailymail.co.uk/sport/index.rss",
+      "title": "dailymail.co.uk",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://feeds.feedburner.com/SdJapan",
+      "feed_url": "http://feeds.feedburner.com/SdJapan",
+      "title": "feeds.feedburner.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": [
+        {
+          "code": "ja",
+          "name": "Japanese"
+        }
+      ]
+    },
+    {
+      "id": "https://gigazine.net/news/rss_2.0/",
+      "feed_url": "https://gigazine.net/news/rss_2.0/",
+      "title": "gigazine.net",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.japantimes.co.jp/feed/",
+      "feed_url": "https://www.japantimes.co.jp/feed/",
+      "title": "japantimes.co.jp - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/jto:author",
+        "item/jto:credit",
+        "item/jto:tag",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.japantimes.co.jp/feed/topstories/",
+      "feed_url": "https://www.japantimes.co.jp/feed/topstories/",
+      "title": "japantimes.co.jp - topstories",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/jto:author",
+        "item/jto:credit",
+        "item/jto:tag",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://japantoday.com/feed",
+      "feed_url": "https://japantoday.com/feed",
+      "title": "japantoday.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://joho-todai.com/pinterest-rss/",
+      "feed_url": "https://joho-todai.com/pinterest-rss/",
+      "title": "joho-todai.com - pinterest-rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://joho-todai.com/en/rss/",
+      "feed_url": "https://joho-todai.com/en/rss/",
+      "title": "joho-todai.com - rss",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
+      "feed_url": "https://mainichi.jp/rss/etc/mainichi-flash.rss",
+      "title": "mainichi.jp - mainichi-flash",
+      "article_fields": {
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://mainichi.jp/rss/etc/mainichi-sports.rss",
+      "feed_url": "https://mainichi.jp/rss/etc/mainichi-sports.rss",
+      "title": "mainichi.jp - mainichi-sports",
+      "article_fields": {
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://mainichi.jp/rss/etc/opinion.rss",
+      "feed_url": "https://mainichi.jp/rss/etc/opinion.rss",
+      "title": "mainichi.jp - opinion",
+      "article_fields": {
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.newsonjapan.com/rss/top.xml",
+      "feed_url": "http://www.newsonjapan.com/rss/top.xml",
+      "title": "newsonjapan.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.nhk.or.jp/rj/podcast/rss/english.xml",
+      "feed_url": "http://www.nhk.or.jp/rj/podcast/rss/english.xml",
+      "title": "nhk.or.jp",
+      "article_fields": {
+        "categories": [
+          "item/itunes:category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/itunes:author",
+        "item/itunes:category",
+        "item/itunes:duration",
+        "item/itunes:explicit",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    },
+    {
+      "id": "https://www.nikkansports.com/baseball/atom.xml",
+      "feed_url": "https://www.nikkansports.com/baseball/atom.xml",
+      "title": "nikkansports.com - atom - baseball",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "content": [
+          "entry/{http://www.w3.org/2005/Atom}content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}content",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.nikkansports.com/soccer/atom.xml",
+      "feed_url": "http://www.nikkansports.com/soccer/atom.xml",
+      "title": "nikkansports.com - atom - soccer",
+      "article_fields": {
+        "categories": [
+          "entry/{http://www.w3.org/2005/Atom}category/@term"
+        ],
+        "content": [
+          "entry/{http://www.w3.org/2005/Atom}content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}category",
+        "entry/{http://www.w3.org/2005/Atom}content",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title"
+      ],
+      "languages": [
+        {
+          "code": "ja",
+          "name": "Japanese"
+        }
+      ]
+    },
+    {
+      "id": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/destination/japan/rss.xml",
+      "feed_url": "https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/destination/japan/rss.xml",
+      "title": "nytimes.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:link",
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://rss.asahi.com/rss/asahi/newsheadlines.rdf",
+      "feed_url": "http://rss.asahi.com/rss/asahi/newsheadlines.rdf",
+      "title": "rss.asahi.com",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
+      "feed_url": "https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml",
+      "title": "rss.itmedia.co.jp - itmedia_all",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "feed_url": "https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml",
+      "title": "rss.itmedia.co.jp - news_bursts",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://soranews24.com/feed/",
+      "feed_url": "https://soranews24.com/feed/",
+      "title": "soranews24.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:title",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    }
+  ]
+}

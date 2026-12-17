@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Canada (CAN)</title>
+  </head>
+  <body>
+    <outline text="Canada" title="Canada">
+      <outline type="rss" text="biv.com - rss" title="biv.com - rss" xmlUrl="https://www.biv.com/rss" htmlUrl="https://www.biv.com/" />
+      <outline type="rss" text="business.financialpost.com - feed" title="business.financialpost.com - feed" xmlUrl="https://business.financialpost.com/feed/" description="Canada Business News | Financial Updates &amp; Information" htmlUrl="https://business.financialpost.com/" />
+      <outline type="rss" text="calgaryherald.com - feed" title="calgaryherald.com - feed" xmlUrl="https://calgaryherald.com/feed" htmlUrl="https://calgaryherald.com/" />
+      <outline type="rss" text="calgarysun.com - feed" title="calgarysun.com - feed" xmlUrl="https://calgarysun.com/feed" htmlUrl="https://www.calgarysun.com/" />
+      <outline type="rss" text="cbc.ca - rss-topstories" title="cbc.ca - rss-topstories" xmlUrl="https://www.cbc.ca/cmlink/rss-topstories" description="FOR PERSONAL USE ONLY" htmlUrl="https://www.cbc.ca/" />
+      <outline type="rss" text="cbc.ca - rss-world" title="cbc.ca - rss-world" xmlUrl="http://www.cbc.ca/cmlink/rss-world" />
+      <outline type="rss" text="dailyheraldtribune.com - feed" title="dailyheraldtribune.com - feed" xmlUrl="https://www.dailyheraldtribune.com/feed" htmlUrl="https://www.dailyheraldtribune.com/" />
+      <outline type="rss" text="edmontonjournal.com - feed" title="edmontonjournal.com - feed" xmlUrl="https://edmontonjournal.com/feed/" htmlUrl="https://edmontonjournal.com/" />
+      <outline type="rss" text="edmontonsun.com - feed" title="edmontonsun.com - feed" xmlUrl="https://edmontonsun.com/feed" htmlUrl="https://www.edmontonsun.com/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/FP_TopStories" htmlUrl="https://financialpost.com/" />
+      <outline type="rss" text="globalnews.ca - feed - canada" title="globalnews.ca - feed - canada" xmlUrl="https://globalnews.ca/canada/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - entertainment" title="globalnews.ca - feed - entertainment" xmlUrl="https://globalnews.ca/entertainment/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - environment" title="globalnews.ca - feed - environment" xmlUrl="https://globalnews.ca/environment/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - health" title="globalnews.ca - feed - health" xmlUrl="https://globalnews.ca/health/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - https" title="globalnews.ca - feed - https" xmlUrl="https://globalnews.ca/feed/" htmlUrl="https://www.globalnews.ca/" />
+      <outline type="rss" text="globalnews.ca - feed - money" title="globalnews.ca - feed - money" xmlUrl="https://globalnews.ca/money/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - politics" title="globalnews.ca - feed - politics" xmlUrl="https://globalnews.ca/politics/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - sports" title="globalnews.ca - feed - sports" xmlUrl="https://globalnews.ca/sports/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - tech" title="globalnews.ca - feed - tech" xmlUrl="https://globalnews.ca/tech/feed/" />
+      <outline type="rss" text="globalnews.ca - feed - world" title="globalnews.ca - feed - world" xmlUrl="https://globalnews.ca/world/feed/" />
+      <outline type="rss" text="ici.radio-canada.ca" title="ici.radio-canada.ca" xmlUrl="https://ici.radio-canada.ca/rss/4159" htmlUrl="http://www.radio-canada.ca/" />
+      <outline type="rss" text="journaldemontreal.com - rss" title="journaldemontreal.com - rss" xmlUrl="http://www.journaldemontreal.com/accueil/rss.xml" htmlUrl="http://www.journaldemontreal.com/" />
+      <outline type="rss" text="journaldequebec.com - rss" title="journaldequebec.com - rss" xmlUrl="https://www.journaldequebec.com/rss.xml" htmlUrl="https://www.journaldequebec.com/" />
+      <outline type="rss" text="lapresse.ca - rss" title="lapresse.ca - rss" xmlUrl="https://www.lapresse.ca/actualites/rss" />
+      <outline type="rss" text="leaderpost.com - feed" title="leaderpost.com - feed" xmlUrl="https://leaderpost.com/feed/" htmlUrl="https://leaderpost.com/" />
+      <outline type="rss" text="montrealgazette.com - feed" title="montrealgazette.com - feed" xmlUrl="https://montrealgazette.com/feed/" htmlUrl="https://montrealgazette.com/" />
+      <outline type="rss" text="nationalobserver.com - rss" title="nationalobserver.com - rss" xmlUrl="https://www.nationalobserver.com/front/rss" htmlUrl="https://www.nationalobserver.com/" />
+      <outline type="rss" text="nationalpost.com - feed" title="nationalpost.com - feed" xmlUrl="https://nationalpost.com/feed/" description="Canadian News, World News and Breaking Headlines" htmlUrl="https://www.nationalpost.com/" />
+      <outline type="rss" text="o.canada.com - feed" title="o.canada.com - feed" xmlUrl="https://o.canada.com/feed/" htmlUrl="https://canada.com/" />
+      <outline type="rss" text="ottawacitizen.com - feed" title="ottawacitizen.com - feed" xmlUrl="https://ottawacitizen.com/feed/" description="Ottawa Latest News, Breaking Headlines &amp; Sports" htmlUrl="https://www.ottawacitizen.com/" />
+      <outline type="rss" text="ottawasun.com - feed" title="ottawasun.com - feed" xmlUrl="https://ottawasun.com/feed/" htmlUrl="https://ottawasun.com/" />
+      <outline type="rss" text="theprovince.com - feed" title="theprovince.com - feed" xmlUrl="https://theprovince.com/feed/" description="Vancouver, BC News, Sports &amp; Breaking Headlines" htmlUrl="https://www.theprovince.com/" />
+      <outline type="rss" text="thestar.com" title="thestar.com" xmlUrl="https://www.thestar.com/content/thestar/feed.RSSManagerServlet.articles.topstories.rss" description="TOPSTORIES" />
+      <outline type="rss" text="thestarphoenix.com - feed" title="thestarphoenix.com - feed" xmlUrl="https://thestarphoenix.com/feed/" htmlUrl="https://thestarphoenix.com/" />
+      <outline type="rss" text="thetyee.ca" title="thetyee.ca" xmlUrl="https://thetyee.ca/rss2.xml" htmlUrl="https://thetyee.ca/" />
+      <outline type="rss" text="toronto.citynews.ca - feed" title="toronto.citynews.ca - feed" xmlUrl="https://toronto.citynews.ca/feed/" htmlUrl="https://toronto.citynews.ca/" />
+      <outline type="rss" text="torontosun.com - feed - https" title="torontosun.com - feed - https" xmlUrl="https://torontosun.com/feed/" htmlUrl="https://torontosun.com/" />
+      <outline type="rss" text="torontosun.com - feed - news" title="torontosun.com - feed - news" xmlUrl="https://torontosun.com/category/news/feed" htmlUrl="https://www.torontosun.com/" />
+      <outline type="rss" text="windsorstar.com - feed" title="windsorstar.com - feed" xmlUrl="https://windsorstar.com/feed" htmlUrl="https://windsorstar.com/" />
+      <outline type="rss" text="winnipegfreepress.com - feed" title="winnipegfreepress.com - feed" xmlUrl="https://www.winnipegfreepress.com/breakingnews/feed" htmlUrl="https://www.winnipegfreepress.com/" />
+    </outline>
+  </body>
+</opml>

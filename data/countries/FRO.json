@@ -1,0 +1,49 @@
+{
+  "country": {
+    "code": "FRO",
+    "name": "Faroe Islands"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://www.npr.org/rss/podcast.php?id=510289",
+      "feed_url": "http://www.npr.org/rss/podcast.php?id=510289",
+      "title": "npr.org",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/itunes:title",
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/itunes:block",
+        "item/itunes:duration",
+        "item/itunes:episodeType",
+        "item/itunes:explicit",
+        "item/itunes:image",
+        "item/itunes:title",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

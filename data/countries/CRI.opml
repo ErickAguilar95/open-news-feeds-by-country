@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Costa Rica (CRI)</title>
+  </head>
+  <body>
+    <outline text="Costa Rica" title="Costa Rica">
+      <outline type="rss" text="amprensa.com - feed" title="amprensa.com - feed" xmlUrl="https://amprensa.com/feed/" />
+      <outline type="rss" text="delfino.cr - feed" title="delfino.cr - feed" xmlUrl="https://delfino.cr/feed" />
+      <outline type="rss" text="elfinancierocr.com - rss - http" title="elfinancierocr.com - rss - http" xmlUrl="http://www.elfinancierocr.com/rss/" htmlUrl="http://elfinancierocr.com/" />
+      <outline type="rss" text="elfinancierocr.com - rss - outboundfeeds" title="elfinancierocr.com - rss - outboundfeeds" xmlUrl="https://www.elfinancierocr.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="elmundo.cr - feed" title="elmundo.cr - feed" xmlUrl="https://www.elmundo.cr/feed/" />
+      <outline type="rss" text="lateja.cr - rss" title="lateja.cr - rss" xmlUrl="https://www.lateja.cr/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="nacion.com - rss" title="nacion.com - rss" xmlUrl="https://www.nacion.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="observador.cr - feed" title="observador.cr - feed" xmlUrl="https://observador.cr/feed/" />
+      <outline type="rss" text="qcostarica.com - feed" title="qcostarica.com - feed" xmlUrl="https://qcostarica.com/feed/" />
+      <outline type="rss" text="semanariouniversidad.com - feed" title="semanariouniversidad.com - feed" xmlUrl="https://semanariouniversidad.com/feed/" />
+      <outline type="rss" text="ticotimes.net - feed" title="ticotimes.net - feed" xmlUrl="https://ticotimes.net/feed" />
+    </outline>
+  </body>
+</opml>

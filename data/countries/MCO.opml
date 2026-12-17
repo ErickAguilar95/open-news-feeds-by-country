@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Monaco (MCO)</title>
+  </head>
+  <body>
+    <outline text="Monaco" title="Monaco">
+      <outline type="rss" text="hellomonaco.com - feed" title="hellomonaco.com - feed" xmlUrl="https://hellomonaco.com/feed/" />
+      <outline type="rss" text="monacolife.net - feed" title="monacolife.net - feed" xmlUrl="https://monacolife.net/feed/" />
+      <outline type="rss" text="montecarlonews.it - rss" title="montecarlonews.it - rss" xmlUrl="http://www.montecarlonews.it/links/rss/argomenti/matrimonio-del-principe/rss.xml" htmlUrl="http://www.montecarlonews.it/" />
+      <outline type="rss" text="rivieraradio.mc - feed" title="rivieraradio.mc - feed" xmlUrl="https://rivieraradio.mc/feed/" />
+    </outline>
+  </body>
+</opml>

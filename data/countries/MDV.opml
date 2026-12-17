@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Maldives (MDV)</title>
+  </head>
+  <body>
+    <outline text="Maldives" title="Maldives">
+      <outline type="rss" text="atolltimes.mv - feed" title="atolltimes.mv - feed" xmlUrl="https://atolltimes.mv/feed" />
+      <outline type="rss" text="corporatemaldives.com - feed" title="corporatemaldives.com - feed" xmlUrl="https://corporatemaldives.com/feed/" />
+      <outline type="rss" text="dhauru.com - feed" title="dhauru.com - feed" xmlUrl="https://dhauru.com/feed" />
+      <outline type="rss" text="hoteliermaldives.com - feed" title="hoteliermaldives.com - feed" xmlUrl="https://hoteliermaldives.com/feed/" />
+      <outline type="rss" text="mfr.mv - feed" title="mfr.mv - feed" xmlUrl="https://mfr.mv/feed" />
+      <outline type="rss" text="psmnews.mv - feed" title="psmnews.mv - feed" xmlUrl="https://psmnews.mv/feed/" htmlUrl="https://psmnews.mv/" />
+      <outline type="rss" text="sun.mv - feed" title="sun.mv - feed" xmlUrl="http://sun.mv/feed/" htmlUrl="http://sun.mv/" />
+      <outline type="rss" text="traveltrademaldives.com - feed" title="traveltrademaldives.com - feed" xmlUrl="https://www.traveltrademaldives.com/feed/" />
+      <outline type="rss" text="vaguthu.mv - feed" title="vaguthu.mv - feed" xmlUrl="https://vaguthu.mv/feed/" htmlUrl="https://vaguthu.mv/" />
+      <outline type="rss" text="vnews.mv - rss" title="vnews.mv - rss" xmlUrl="https://vnews.mv/rss/" htmlUrl="https://vnews.mv/" />
+    </outline>
+  </body>
+</opml>

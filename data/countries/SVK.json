@@ -1,0 +1,622 @@
+{
+  "country": {
+    "code": "SVK",
+    "name": "Slovakia"
+  },
+  "feed_count": 19,
+  "feeds": [
+    {
+      "id": "http://www.aktuality.sk/rss/",
+      "feed_url": "http://www.aktuality.sk/rss/",
+      "title": "aktuality.sk - rss - http",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/image:image",
+        "item/image:image/image:height",
+        "item/image:image/image:link",
+        "item/image:image/image:title",
+        "item/image:image/image:url",
+        "item/image:image/image:width",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://www.aktuality.sk/rss/",
+      "feed_url": "https://www.aktuality.sk/rss/",
+      "title": "aktuality.sk - rss - https",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/image:image",
+        "item/image:image/image:height",
+        "item/image:image/image:link",
+        "item/image:image/image:title",
+        "item/image:image/image:url",
+        "item/image:image/image:width",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://dennikn.sk/feed/",
+      "feed_url": "https://dennikn.sk/feed/",
+      "title": "dennikn.sk - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/image:image",
+        "item/image:image/image:height",
+        "item/image:image/image:link",
+        "item/image:image/image:title",
+        "item/image:image/image:url",
+        "item/image:image/image:width",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://hnonline.sk/rss/1",
+      "feed_url": "http://hnonline.sk/rss/1",
+      "title": "hnonline.sk - 1",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://hnonline.sk/feed",
+      "feed_url": "https://hnonline.sk/feed",
+      "title": "hnonline.sk - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://openiazoch.zoznam.sk/rss.asp",
+      "feed_url": "http://openiazoch.zoznam.sk/rss.asp",
+      "title": "openiazoch.zoznam.sk - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "http://www.pluska.sk/rss.xml",
+      "feed_url": "http://www.pluska.sk/rss.xml",
+      "title": "pluska.sk - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://www.postoj.sk/rss",
+      "feed_url": "https://www.postoj.sk/rss",
+      "title": "postoj.sk - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.sme.sk/rss-title",
+      "feed_url": "https://www.sme.sk/rss-title",
+      "title": "sme.sk",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/media:title",
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://spectator.sme.sk/rss-title",
+      "feed_url": "https://spectator.sme.sk/rss-title",
+      "title": "spectator.sme.sk",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/media:title",
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:title",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://sport.aktuality.sk/rss/",
+      "feed_url": "http://sport.aktuality.sk/rss/",
+      "title": "sport.aktuality.sk - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://spravy.pravda.sk/rss/xml/",
+      "feed_url": "https://spravy.pravda.sk/rss/xml/",
+      "title": "spravy.pravda.sk",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://spravy.stvr.sk/feed/",
+      "feed_url": "https://spravy.stvr.sk/feed/",
+      "title": "spravy.stvr.sk - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/chatr:clicks",
+        "item/chatr:created-at",
+        "item/chatr:excerpt",
+        "item/chatr:gallery",
+        "item/chatr:gallery/chatr:image",
+        "item/chatr:image",
+        "item/chatr:modified-at",
+        "item/chatr:tags",
+        "item/chatr:tags/chatr:tag",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://www.startitup.sk/feed/",
+      "feed_url": "https://www.startitup.sk/feed/",
+      "title": "startitup.sk - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.teraz.sk/rss/rss-vsetky-spravy.rss",
+      "feed_url": "https://www.teraz.sk/rss/rss-vsetky-spravy.rss",
+      "title": "teraz.sk - rss-vsetky-spravy",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/comments",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "sk",
+          "name": "Slovak"
+        }
+      ]
+    },
+    {
+      "id": "https://www.teraz.sk/rss/vsetky-spravy.rss",
+      "feed_url": "https://www.teraz.sk/rss/vsetky-spravy.rss",
+      "title": "teraz.sk - vsetky-spravy",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/comments",
+        "item/description",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.topky.sk/rss/10/Spravy_-_Domace.rss",
+      "feed_url": "https://www.topky.sk/rss/10/Spravy_-_Domace.rss",
+      "title": "topky.sk",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dateFrom",
+        "item/description",
+        "item/enclosure",
+        "item/gallery",
+        "item/link",
+        "item/pubDate",
+        "item/section",
+        "item/title",
+        "item/video"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.webnoviny.sk/feed/",
+      "feed_url": "https://www.webnoviny.sk/feed/",
+      "title": "webnoviny.sk - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "http://www.webnoviny.sk/rss/rss-trenciansky-kraj.rss",
+      "feed_url": "http://www.webnoviny.sk/rss/rss-trenciansky-kraj.rss",
+      "title": "webnoviny.sk - rss-trenciansky-kraj",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    }
+  ]
+}

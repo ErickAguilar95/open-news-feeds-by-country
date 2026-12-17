@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Japan (JPN)</title>
+  </head>
+  <body>
+    <outline text="Japan" title="Japan">
+      <outline type="rss" text="asahi.com" title="asahi.com" xmlUrl="https://www.asahi.com/rss/asahi/newsheadlines.rdf" />
+      <outline type="rss" text="dailymail.co.uk" title="dailymail.co.uk" xmlUrl="http://www.dailymail.co.uk/sport/index.rss" htmlUrl="http://daily.co.jp/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/SdJapan" description="「起業家と投資家を繋ぐ」テクノロジー＆スタートアップ関連の話題をお届けするブログメディア" htmlUrl="https://thebridge.jp/" />
+      <outline type="rss" text="gigazine.net" title="gigazine.net" xmlUrl="https://gigazine.net/news/rss_2.0/" />
+      <outline type="rss" text="japantimes.co.jp - feed" title="japantimes.co.jp - feed" xmlUrl="https://www.japantimes.co.jp/feed/" />
+      <outline type="rss" text="japantimes.co.jp - topstories" title="japantimes.co.jp - topstories" xmlUrl="https://www.japantimes.co.jp/feed/topstories/" description="The latest news from Japan Times, Japan's leading English-language daily newspaper" htmlUrl="https://www.japantimes.co.jp/" />
+      <outline type="rss" text="japantoday.com - feed" title="japantoday.com - feed" xmlUrl="https://japantoday.com/feed" description="Japan News and Discussion" htmlUrl="https://japantoday.com/" />
+      <outline type="rss" text="joho-todai.com - pinterest-rss" title="joho-todai.com - pinterest-rss" xmlUrl="https://joho-todai.com/pinterest-rss/" />
+      <outline type="rss" text="joho-todai.com - rss" title="joho-todai.com - rss" xmlUrl="https://joho-todai.com/en/rss/" htmlUrl="https://joho-todai.com/" />
+      <outline type="rss" text="mainichi.jp - mainichi-flash" title="mainichi.jp - mainichi-flash" xmlUrl="https://mainichi.jp/rss/etc/mainichi-flash.rss" />
+      <outline type="rss" text="mainichi.jp - mainichi-sports" title="mainichi.jp - mainichi-sports" xmlUrl="https://mainichi.jp/rss/etc/mainichi-sports.rss" />
+      <outline type="rss" text="mainichi.jp - opinion" title="mainichi.jp - opinion" xmlUrl="https://mainichi.jp/rss/etc/opinion.rss" />
+      <outline type="rss" text="newsonjapan.com" title="newsonjapan.com" xmlUrl="http://www.newsonjapan.com/rss/top.xml" description="All the latest news on Japan" htmlUrl="http://www.newsonjapan.com/" />
+      <outline type="rss" text="nhk.or.jp" title="nhk.or.jp" xmlUrl="http://www.nhk.or.jp/rj/podcast/rss/english.xml" htmlUrl="http://nhk.or.jp/" />
+      <outline type="rss" text="nikkansports.com - atom - baseball" title="nikkansports.com - atom - baseball" xmlUrl="https://www.nikkansports.com/baseball/atom.xml" />
+      <outline type="rss" text="nikkansports.com - atom - soccer" title="nikkansports.com - atom - soccer" xmlUrl="http://www.nikkansports.com/soccer/atom.xml" htmlUrl="http://www.nikkansports.com/" />
+      <outline type="rss" text="nytimes.com - rss" title="nytimes.com - rss" xmlUrl="https://www.nytimes.com/svc/collections/v1/publish/http://www.nytimes.com/topic/destination/japan/rss.xml" />
+      <outline type="rss" text="rss.asahi.com" title="rss.asahi.com" xmlUrl="http://rss.asahi.com/rss/asahi/newsheadlines.rdf" description="朝日新聞デジタル" />
+      <outline type="rss" text="rss.itmedia.co.jp - itmedia_all" title="rss.itmedia.co.jp - itmedia_all" xmlUrl="https://rss.itmedia.co.jp/rss/2.0/itmedia_all.xml" />
+      <outline type="rss" text="rss.itmedia.co.jp - news_bursts" title="rss.itmedia.co.jp - news_bursts" xmlUrl="https://rss.itmedia.co.jp/rss/2.0/news_bursts.xml" />
+      <outline type="rss" text="soranews24.com - feed" title="soranews24.com - feed" xmlUrl="https://soranews24.com/feed/" />
+    </outline>
+  </body>
+</opml>

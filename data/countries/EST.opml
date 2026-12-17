@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Estonia (EST)</title>
+  </head>
+  <body>
+    <outline text="Estonia" title="Estonia">
+      <outline type="rss" text="aripaev.ee - rss" title="aripaev.ee - rss" xmlUrl="https://www.aripaev.ee/rss" />
+      <outline type="rss" text="estonianworld.com - feed" title="estonianworld.com - feed" xmlUrl="https://estonianworld.com/feed/" />
+      <outline type="rss" text="news.postimees.ee - rss" title="news.postimees.ee - rss" xmlUrl="https://news.postimees.ee/rss" />
+      <outline type="rss" text="ohtuleht.ee - rss" title="ohtuleht.ee - rss" xmlUrl="https://www.ohtuleht.ee/rss" />
+      <outline type="rss" text="parnupostimees.ee - rss" title="parnupostimees.ee - rss" xmlUrl="http://www.parnupostimees.ee/rss/" htmlUrl="http://parnupostimees.ee/" />
+      <outline type="rss" text="postimees.ee - rss" title="postimees.ee - rss" xmlUrl="https://www.postimees.ee/rss" />
+      <outline type="rss" text="uudised.ai - feed" title="uudised.ai - feed" xmlUrl="https://uudised.ai/feed.xml" htmlUrl="https://uudised.ai/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Lithuania (LTU)</title>
+  </head>
+  <body>
+    <outline text="Lithuania" title="Lithuania">
+      <outline type="rss" text="15min.lt - rss" title="15min.lt - rss" xmlUrl="http://www.15min.lt/rss" htmlUrl="http://15min.lt/" />
+      <outline type="rss" text="bernardinai.lt - feed" title="bernardinai.lt - feed" xmlUrl="https://www.bernardinai.lt/feed/" />
+      <outline type="rss" text="delfi.lt" title="delfi.lt" xmlUrl="http://www.delfi.lt/rss/feeds/lithuania.xml" htmlUrl="http://delfi.lt/" />
+      <outline type="rss" text="diena.lt - rss" title="diena.lt - rss" xmlUrl="https://www.diena.lt/rss" />
+      <outline type="rss" text="kauno.diena.lt - rss" title="kauno.diena.lt - rss" xmlUrl="https://kauno.diena.lt/rss" />
+      <outline type="rss" text="lrt.lt - ?rss" title="lrt.lt - ?rss" xmlUrl="https://www.lrt.lt/?rss" />
+      <outline type="rss" text="lrt.lt - news-in-english" title="lrt.lt - news-in-english" xmlUrl="https://www.lrt.lt/en/news-in-english?rss" />
+      <outline type="rss" text="lrytas.lt - rss" title="lrytas.lt - rss" xmlUrl="http://www.lrytas.lt/rss/" htmlUrl="http://lrytas.lt/" />
+      <outline type="rss" text="vz.lt - rss" title="vz.lt - rss" xmlUrl="https://www.vz.lt/rss" />
+    </outline>
+  </body>
+</opml>

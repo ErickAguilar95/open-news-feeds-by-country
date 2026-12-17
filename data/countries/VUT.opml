@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Vanuatu (VUT)</title>
+  </head>
+  <body>
+    <outline text="Vanuatu" title="Vanuatu">
+      <outline type="rss" text="vbtc.vu - feed" title="vbtc.vu - feed" xmlUrl="https://www.vbtc.vu/feed" />
+    </outline>
+  </body>
+</opml>

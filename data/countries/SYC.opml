@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Seychelles (SYC)</title>
+  </head>
+  <body>
+    <outline text="Seychelles" title="Seychelles">
+      <outline type="rss" text="sbc.sc - feed" title="sbc.sc - feed" xmlUrl="https://www.sbc.sc/feed/" />
+    </outline>
+  </body>
+</opml>

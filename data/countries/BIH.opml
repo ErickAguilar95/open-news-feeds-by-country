@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bosnia and Herzegovina (BIH)</title>
+  </head>
+  <body>
+    <outline text="Bosnia and Herzegovina" title="Bosnia and Herzegovina">
+      <outline type="rss" text="avaz.ba - rss" title="avaz.ba - rss" xmlUrl="https://avaz.ba/rss" htmlUrl="https://avaz.ba/" />
+      <outline type="rss" text="capital.ba - feed" title="capital.ba - feed" xmlUrl="https://www.capital.ba/feed/" />
+      <outline type="rss" text="dnevnik.ba - rss" title="dnevnik.ba - rss" xmlUrl="http://www.dnevnik.ba/rss.xml" htmlUrl="http://dnevnik.ba/" />
+      <outline type="rss" text="faktor.ba - rss" title="faktor.ba - rss" xmlUrl="https://faktor.ba/rss" />
+      <outline type="rss" text="fokus.ba - feed" title="fokus.ba - feed" xmlUrl="https://www.fokus.ba/feed/" />
+      <outline type="rss" text="istraga.ba - feed" title="istraga.ba - feed" xmlUrl="https://istraga.ba/feed/" />
+      <outline type="rss" text="istraga.ba - rss" title="istraga.ba - rss" xmlUrl="https://istraga.ba/rss" htmlUrl="https://istraga.ba/" />
+      <outline type="rss" text="klix.ba - rss" title="klix.ba - rss" xmlUrl="https://www.klix.ba/rss" htmlUrl="https://www.klix.ba/" />
+      <outline type="rss" text="n1info.ba - feed" title="n1info.ba - feed" xmlUrl="https://n1info.ba/feed/" htmlUrl="https://n1info.ba/" />
+      <outline type="rss" text="radiosarajevo.ba - rss" title="radiosarajevo.ba - rss" xmlUrl="https://radiosarajevo.ba/rss" />
+      <outline type="rss" text="sarajevotimes.com - feed" title="sarajevotimes.com - feed" xmlUrl="https://sarajevotimes.com/feed/" />
+      <outline type="rss" text="uzivoradio.com" title="uzivoradio.com" xmlUrl="http://www.uzivoradio.com/index.php?strana=rss&amp;opcija=najslusanije-bih" htmlUrl="http://radiosarajevo.ba/" />
+    </outline>
+  </body>
+</opml>

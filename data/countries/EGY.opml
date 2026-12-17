@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Egypt (EGY)</title>
+  </head>
+  <body>
+    <outline text="Egypt" title="Egypt">
+      <outline type="rss" text="almasryalyoum.com" title="almasryalyoum.com" xmlUrl="https://www.almasryalyoum.com/rss/rssfeeds" />
+      <outline type="rss" text="dailynewsegypt.com - feed" title="dailynewsegypt.com - feed" xmlUrl="https://www.dailynewsegypt.com/feed/" />
+      <outline type="rss" text="dostor.org - rss" title="dostor.org - rss" xmlUrl="https://www.dostor.org/rss" />
+      <outline type="rss" text="egyptianstreets.com - feed" title="egyptianstreets.com - feed" xmlUrl="https://egyptianstreets.com/feed/" />
+      <outline type="rss" text="ikhwanwiki.com" title="ikhwanwiki.com" xmlUrl="http://www.ikhwanwiki.com/index.php?title=%D9%85%D9%84%D9%81_%D8%A7%D9%84%D8%A5%D8%AE%D9%88%D8%A7%D9%86_%D9%81%D9%8A_%D8%A7%D9%84%D9%8A%D9%85%D9%86&amp;feed=atom&amp;action=history" htmlUrl="http://www.ikhwanonline.com/" />
+      <outline type="rss" text="madamasr.com - feed - en" title="madamasr.com - feed - en" xmlUrl="https://www.madamasr.com/en/feed/" />
+      <outline type="rss" text="madamasr.com - feed - https" title="madamasr.com - feed - https" xmlUrl="https://www.madamasr.com/feed/" />
+      <outline type="rss" text="masrawy.com" title="masrawy.com" xmlUrl="https://www.masrawy.com/rss/feed/25/news" />
+      <outline type="rss" text="shorouknews.com - rss" title="shorouknews.com - rss" xmlUrl="http://www.shorouknews.com/columns/rss/" htmlUrl="http://www.shorouknews.com/" />
+      <outline type="rss" text="vetogate.com - rss" title="vetogate.com - rss" xmlUrl="https://www.vetogate.com/rss" />
+    </outline>
+  </body>
+</opml>

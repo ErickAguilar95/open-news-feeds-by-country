@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Singapore (SGP)</title>
+  </head>
+  <body>
+    <outline text="Singapore" title="Singapore">
+      <outline type="rss" text="businesstimes.com.sg - rss" title="businesstimes.com.sg - rss" xmlUrl="https://www.businesstimes.com.sg/rss.xml" />
+      <outline type="rss" text="channelnewsasia.com - 8395744" title="channelnewsasia.com - 8395744" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395744" />
+      <outline type="rss" text="channelnewsasia.com - 8395838" title="channelnewsasia.com - 8395838" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395838" />
+      <outline type="rss" text="channelnewsasia.com - 8395884" title="channelnewsasia.com - 8395884" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395884" />
+      <outline type="rss" text="channelnewsasia.com - 8395954" title="channelnewsasia.com - 8395954" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395954" />
+      <outline type="rss" text="channelnewsasia.com - 8395986" title="channelnewsasia.com - 8395986" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8395986" />
+      <outline type="rss" text="channelnewsasia.com - 8396082" title="channelnewsasia.com - 8396082" xmlUrl="https://www.channelnewsasia.com/rssfeeds/8396082" />
+      <outline type="rss" text="mothership.sg - feed" title="mothership.sg - feed" xmlUrl="https://mothership.sg/feed/" />
+      <outline type="rss" text="straitstimes.com - rss - asia" title="straitstimes.com - rss - asia" xmlUrl="https://www.straitstimes.com/news/asia/rss.xml" />
+      <outline type="rss" text="straitstimes.com - rss - singapore" title="straitstimes.com - rss - singapore" xmlUrl="https://www.straitstimes.com/news/singapore/rss.xml" />
+      <outline type="rss" text="straitstimes.com - rss - world" title="straitstimes.com - rss - world" xmlUrl="https://www.straitstimes.com/news/world/rss.xml" />
+      <outline type="rss" text="techinasia.com - feed" title="techinasia.com - feed" xmlUrl="https://www.techinasia.com/feed/" />
+      <outline type="rss" text="theindependent.sg - feed" title="theindependent.sg - feed" xmlUrl="https://theindependent.sg/feed.xml" />
+      <outline type="rss" text="tnp.sg - rss" title="tnp.sg - rss" xmlUrl="http://www.tnp.sg/rss.xml" htmlUrl="http://tnp.sg/" />
+    </outline>
+  </body>
+</opml>

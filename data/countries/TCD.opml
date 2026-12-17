@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Chad (TCD)</title>
+  </head>
+  <body>
+    <outline text="Chad" title="Chad">
+      <outline type="rss" text="alwihdainfo.com - rss" title="alwihdainfo.com - rss" xmlUrl="https://www.alwihdainfo.com/rss" />
+      <outline type="rss" text="journaldutchad.com - feed" title="journaldutchad.com - feed" xmlUrl="https://journaldutchad.com/feed/" />
+      <outline type="rss" text="lepaystchad.com - feed" title="lepaystchad.com - feed" xmlUrl="https://lepaystchad.com/feed" />
+      <outline type="rss" text="tchadinfos.com - feed" title="tchadinfos.com - feed" xmlUrl="https://tchadinfos.com/feed/" />
+      <outline type="rss" text="tchadone.com - feed" title="tchadone.com - feed" xmlUrl="https://tchadone.com/feed" />
+      <outline type="rss" text="toumaiwebmedias.com - feed" title="toumaiwebmedias.com - feed" xmlUrl="https://toumaiwebmedias.com/feed/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,51 @@
+{
+  "country": {
+    "code": "MTQ",
+    "name": "Martinique"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://www.martinique.franceantilles.fr/rss/lea_Une.xml",
+      "feed_url": "http://www.martinique.franceantilles.fr/rss/lea_Une.xml",
+      "title": "martinique.franceantilles.fr",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:credit",
+        "item/media:description",
+        "item/pubDate",
+        "item/pubDateCreation",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "country": {
+    "code": "COG",
+    "name": "Republic of the Congo"
+  },
+  "feed_count": 4,
+  "feeds": [
+    {
+      "id": "https://www.adiac-congo.com/rss.xml",
+      "feed_url": "https://www.adiac-congo.com/rss.xml",
+      "title": "adiac-congo.com - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.congopage.com/spip.php?page=backend",
+      "feed_url": "https://www.congopage.com/spip.php?page=backend",
+      "title": "congopage.com",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/dc:format",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.journaldebrazza.com/feed",
+      "feed_url": "https://www.journaldebrazza.com/feed",
+      "title": "journaldebrazza.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.vox.cg/feed/",
+      "feed_url": "https://www.vox.cg/feed/",
+      "title": "vox.cg - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

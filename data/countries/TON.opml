@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Tonga (TON)</title>
+  </head>
+  <body>
+    <outline text="Tonga" title="Tonga">
+      <outline type="rss" text="gov.to - feed" title="gov.to - feed" xmlUrl="https://www.gov.to/feed/" />
+      <outline type="rss" text="kanivatonga.co.nz - feed" title="kanivatonga.co.nz - feed" xmlUrl="https://www.kanivatonga.co.nz/feed/" />
+      <outline type="rss" text="matangitonga.to - rss" title="matangitonga.to - rss" xmlUrl="https://matangitonga.to/rss.xml" />
+      <outline type="rss" text="tbc.to - feed" title="tbc.to - feed" xmlUrl="https://tbc.to/feed" />
+    </outline>
+  </body>
+</opml>

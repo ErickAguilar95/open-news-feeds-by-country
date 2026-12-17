@@ -1,0 +1,75 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: France (FRA)</title>
+  </head>
+  <body>
+    <outline text="France" title="France">
+      <outline type="rss" text="20minutes.fr" title="20minutes.fr" xmlUrl="https://www.20minutes.fr/feeds/rss-une.xml" htmlUrl="https://www.20minutes.fr/" />
+      <outline type="rss" text="diplomatie.gouv.fr - spip - ?page=backend-fd" title="diplomatie.gouv.fr - spip - ?page=backend-fd" xmlUrl="https://www.diplomatie.gouv.fr/spip.php?page=backend-fd" htmlUrl="https://www.diplomatie.gouv.fr/fr" />
+      <outline type="rss" text="diplomatie.gouv.fr - spip - ?page=backend-fd&amp;lang=en" title="diplomatie.gouv.fr - spip - ?page=backend-fd&amp;lang=en" xmlUrl="https://www.diplomatie.gouv.fr/spip.php?page=backend-fd&amp;lang=en" htmlUrl="https://www.diplomatie.gouv.fr/" />
+      <outline type="rss" text="dna.fr - rss" title="dna.fr - rss" xmlUrl="https://www.dna.fr/rss" htmlUrl="https://www.dna.fr/" />
+      <outline type="rss" text="dwh.lequipe.fr - rss" title="dwh.lequipe.fr - rss" xmlUrl="https://dwh.lequipe.fr/api/edito/rss?path=/" htmlUrl="https://www.lequipe.fr/" />
+      <outline type="rss" text="euronews.com - rss" title="euronews.com - rss" xmlUrl="https://www.euronews.com/rss?format=mrss&amp;level=theme&amp;name=news" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/euronews/en/home/" />
+      <outline type="rss" text="feeds.leparisien.fr - rss" title="feeds.leparisien.fr - rss" xmlUrl="https://feeds.leparisien.fr/leparisien/rss" htmlUrl="https://www.leparisien.fr/" />
+      <outline type="rss" text="france24.com - rss - africa" title="france24.com - rss - africa" xmlUrl="https://www.france24.com/en/africa/rss" />
+      <outline type="rss" text="france24.com - rss - americas" title="france24.com - rss - americas" xmlUrl="https://www.france24.com/en/americas/rss" />
+      <outline type="rss" text="france24.com - rss - asia-pacific" title="france24.com - rss - asia-pacific" xmlUrl="https://www.france24.com/en/asia-pacific/rss" />
+      <outline type="rss" text="france24.com - rss - business" title="france24.com - rss - business" xmlUrl="https://www.france24.com/en/business/rss" />
+      <outline type="rss" text="france24.com - rss - culture" title="france24.com - rss - culture" xmlUrl="https://www.france24.com/en/culture/rss" />
+      <outline type="rss" text="france24.com - rss - earth" title="france24.com - rss - earth" xmlUrl="https://www.france24.com/en/earth/rss" />
+      <outline type="rss" text="france24.com - rss - en" title="france24.com - rss - en" xmlUrl="https://www.france24.com/en/rss" htmlUrl="https://www.france24.com/" />
+      <outline type="rss" text="france24.com - rss - europe" title="france24.com - rss - europe" xmlUrl="https://www.france24.com/en/europe/rss" />
+      <outline type="rss" text="france24.com - rss - fr" title="france24.com - rss - fr" xmlUrl="https://www.france24.com/fr/rss" htmlUrl="https://www.france24.com/fr" />
+      <outline type="rss" text="france24.com - rss - france" title="france24.com - rss - france" xmlUrl="https://www.france24.com/en/france/rss" />
+      <outline type="rss" text="france24.com - rss - health" title="france24.com - rss - health" xmlUrl="https://www.france24.com/en/health/rss" />
+      <outline type="rss" text="france24.com - rss - middle-east" title="france24.com - rss - middle-east" xmlUrl="https://www.france24.com/en/middle-east/rss" />
+      <outline type="rss" text="france24.com - rss - sport" title="france24.com - rss - sport" xmlUrl="https://www.france24.com/en/sport/rss" />
+      <outline type="rss" text="francetvinfo.fr - culture" title="francetvinfo.fr - culture" xmlUrl="https://www.francetvinfo.fr/culture.rss" />
+      <outline type="rss" text="francetvinfo.fr - economie" title="francetvinfo.fr - economie" xmlUrl="https://www.francetvinfo.fr/economie.rss" />
+      <outline type="rss" text="francetvinfo.fr - monde" title="francetvinfo.fr - monde" xmlUrl="https://www.francetvinfo.fr/monde.rss" />
+      <outline type="rss" text="francetvinfo.fr - politique" title="francetvinfo.fr - politique" xmlUrl="https://www.francetvinfo.fr/politique.rss" />
+      <outline type="rss" text="francetvinfo.fr - sante" title="francetvinfo.fr - sante" xmlUrl="https://www.francetvinfo.fr/sante.rss" />
+      <outline type="rss" text="francetvinfo.fr - sports" title="francetvinfo.fr - sports" xmlUrl="https://www.francetvinfo.fr/sports.rss" />
+      <outline type="rss" text="francetvinfo.fr - titres" title="francetvinfo.fr - titres" xmlUrl="https://www.francetvinfo.fr/titres.rss" description="Franceinfo - Les Titres" htmlUrl="https://www.francetvinfo.fr/" />
+      <outline type="rss" text="huffingtonpost.fr" title="huffingtonpost.fr" xmlUrl="https://www.huffingtonpost.fr/feeds/index.xml" description="Le Huffington Post" htmlUrl="https://www.huffingtonpost.fr/" />
+      <outline type="rss" text="humanite.fr - rss" title="humanite.fr - rss" xmlUrl="https://www.humanite.fr/rss" htmlUrl="https://www.humanite.fr/" />
+      <outline type="rss" text="la-croix.com - rss" title="la-croix.com - rss" xmlUrl="https://www.la-croix.com/rss" htmlUrl="https://www.la-croix.com/" />
+      <outline type="rss" text="ladepeche.fr - rss" title="ladepeche.fr - rss" xmlUrl="https://www.ladepeche.fr/rss.xml" description="Toute l’actualité de Toulouse et sa région en direct, photos et vidéos avec La Dépêche du Midi. Retrouvez toutes les informations locales de la région Occitanie : faits divers, politique, sports, économie, loisirs…..." htmlUrl="https://www.ladepeche.fr/" />
+      <outline type="rss" text="lagazettecrypto.fr - feed" title="lagazettecrypto.fr - feed" xmlUrl="https://lagazettecrypto.fr/feed/" />
+      <outline type="rss" text="lagazetteia.fr - feed" title="lagazetteia.fr - feed" xmlUrl="https://lagazetteia.fr/feed/" />
+      <outline type="rss" text="lefigaro.fr - figaro_actualites" title="lefigaro.fr - figaro_actualites" xmlUrl="https://www.lefigaro.fr/rss/figaro_actualites.xml" htmlUrl="https://www.lefigaro.fr/" />
+      <outline type="rss" text="lefigaro.fr - figaro_culture" title="lefigaro.fr - figaro_culture" xmlUrl="https://www.lefigaro.fr/rss/figaro_culture.xml" />
+      <outline type="rss" text="lefigaro.fr - figaro_economie" title="lefigaro.fr - figaro_economie" xmlUrl="https://www.lefigaro.fr/rss/figaro_economie.xml" />
+      <outline type="rss" text="lefigaro.fr - figaro_international" title="lefigaro.fr - figaro_international" xmlUrl="https://www.lefigaro.fr/rss/figaro_international.xml" />
+      <outline type="rss" text="lefigaro.fr - figaro_politique" title="lefigaro.fr - figaro_politique" xmlUrl="https://www.lefigaro.fr/rss/figaro_politique.xml" />
+      <outline type="rss" text="lefigaro.fr - figaro_sciences" title="lefigaro.fr - figaro_sciences" xmlUrl="https://www.lefigaro.fr/rss/figaro_sciences.xml" />
+      <outline type="rss" text="lefigaro.fr - figaro_sport" title="lefigaro.fr - figaro_sport" xmlUrl="https://www.lefigaro.fr/rss/figaro_sport.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - culture" title="lemonde.fr - rss_full - culture" xmlUrl="https://www.lemonde.fr/culture/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - economie" title="lemonde.fr - rss_full - economie" xmlUrl="https://www.lemonde.fr/economie/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - europe" title="lemonde.fr - rss_full - europe" xmlUrl="https://www.lemonde.fr/europe/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - international" title="lemonde.fr - rss_full - international" xmlUrl="https://www.lemonde.fr/international/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - pixels" title="lemonde.fr - rss_full - pixels" xmlUrl="https://www.lemonde.fr/pixels/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - planete" title="lemonde.fr - rss_full - planete" xmlUrl="https://www.lemonde.fr/planete/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - politique" title="lemonde.fr - rss_full - politique" xmlUrl="https://www.lemonde.fr/politique/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - sciences" title="lemonde.fr - rss_full - sciences" xmlUrl="https://www.lemonde.fr/sciences/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - societe" title="lemonde.fr - rss_full - societe" xmlUrl="https://www.lemonde.fr/societe/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - rss_full - sport" title="lemonde.fr - rss_full - sport" xmlUrl="https://www.lemonde.fr/sport/rss_full.xml" />
+      <outline type="rss" text="lemonde.fr - une - rss - en" title="lemonde.fr - une - rss - en" xmlUrl="https://www.lemonde.fr/en/rss/une.xml" />
+      <outline type="rss" text="lemonde.fr - une - rss - https" title="lemonde.fr - une - rss - https" xmlUrl="https://www.lemonde.fr/rss/une.xml" description="Le Monde.fr - 1er site d’information. Les articles du journal et toute l’actualité en continu : International, France, Société, Economie, Culture, Environnement, Blogs ..." htmlUrl="https://www.lemonde.fr/fr" />
+      <outline type="rss" text="leprogres.fr - rss" title="leprogres.fr - rss" xmlUrl="https://www.leprogres.fr/rss" htmlUrl="https://www.leprogres.fr/" />
+      <outline type="rss" text="liberation.fr" title="liberation.fr" xmlUrl="https://www.liberation.fr/arc/outboundfeeds/rss-all/?outputType=xml" htmlUrl="https://www.liberation.fr/" />
+      <outline type="rss" text="mediapart.fr - feed" title="mediapart.fr - feed" xmlUrl="https://www.mediapart.fr/articles/feed" description="Mediapart" htmlUrl="https://www.mediapart.fr/" />
+      <outline type="rss" text="nouvelobs.com - rss" title="nouvelobs.com - rss" xmlUrl="https://www.nouvelobs.com/a-la-une/rss.xml" description="Actualité politique, information sociale ou internationale" htmlUrl="https://www.nouvelobs.com/" />
+      <outline type="rss" text="ouest-france.fr - france" title="ouest-france.fr - france" xmlUrl="https://www.ouest-france.fr/rss/france" htmlUrl="https://www.ouest-france.fr/" />
+      <outline type="rss" text="ouest-france.fr - rss-en-continu" title="ouest-france.fr - rss-en-continu" xmlUrl="https://www.ouest-france.fr/rss-en-continu.xml" description="Dernières minutes" htmlUrl="https://www.ouest-france.fr/" />
+      <outline type="rss" text="parisstaronline.com - feed" title="parisstaronline.com - feed" xmlUrl="https://www.parisstaronline.com/feed" />
+      <outline type="rss" text="rfi.fr - rss - en" title="rfi.fr - rss - en" xmlUrl="https://www.rfi.fr/en/rss" />
+      <outline type="rss" text="rfi.fr - rss - fr" title="rfi.fr - rss - fr" xmlUrl="https://www.rfi.fr/fr/rss" />
+      <outline type="rss" text="rfi.fr - rss - france" title="rfi.fr - rss - france" xmlUrl="https://www.rfi.fr/fr/france/rss" htmlUrl="https://www.rfi.fr/fr" />
+      <outline type="rss" text="sudouest.fr - rss" title="sudouest.fr - rss" xmlUrl="https://www.sudouest.fr/essentiel/rss.xml" description="Retrouvez l'actualité du Sud Ouest en direct et toutes les informations régionales : politique, économie, sport, photos et vidéos." htmlUrl="https://www.sudouest.fr/" />
+      <outline type="rss" text="thelocal.fr - rss" title="thelocal.fr - rss" xmlUrl="https://www.thelocal.fr/feeds/rss.php" htmlUrl="https://www.thelocal.fr" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bhutan (BTN)</title>
+  </head>
+  <body>
+    <outline text="Bhutan" title="Bhutan">
+      <outline type="rss" text="bbs.bt - feed" title="bbs.bt - feed" xmlUrl="https://www.bbs.bt/feed/" />
+      <outline type="rss" text="bhutantimes.bt - feed" title="bhutantimes.bt - feed" xmlUrl="https://bhutantimes.bt/feed/" />
+      <outline type="rss" text="businessbhutan.bt - feed" title="businessbhutan.bt - feed" xmlUrl="https://businessbhutan.bt/feed/" />
+      <outline type="rss" text="thebhutanese.bt - feed" title="thebhutanese.bt - feed" xmlUrl="https://thebhutanese.bt/feed/" />
+    </outline>
+  </body>
+</opml>

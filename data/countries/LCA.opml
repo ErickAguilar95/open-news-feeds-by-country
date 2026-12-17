@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Saint Lucia (LCA)</title>
+  </head>
+  <body>
+    <outline text="Saint Lucia" title="Saint Lucia">
+      <outline type="rss" text="thevoiceslu.com - feed" title="thevoiceslu.com - feed" xmlUrl="https://www.thevoiceslu.com/feed/" />
+    </outline>
+  </body>
+</opml>

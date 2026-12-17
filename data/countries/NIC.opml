@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Nicaragua (NIC)</title>
+  </head>
+  <body>
+    <outline text="Nicaragua" title="Nicaragua">
+      <outline type="rss" text="confidencial.digital - feed" title="confidencial.digital - feed" xmlUrl="https://confidencial.digital/feed/" />
+      <outline type="rss" text="despacho505.com - feed" title="despacho505.com - feed" xmlUrl="https://www.despacho505.com/feed/" />
+      <outline type="rss" text="divergentes.com - feed" title="divergentes.com - feed" xmlUrl="https://www.divergentes.com/feed/" />
+      <outline type="rss" text="nicaraguaactual.tv - feed" title="nicaraguaactual.tv - feed" xmlUrl="https://nicaraguaactual.tv/feed/" />
+      <outline type="rss" text="nicaraguainvestiga.com - feed" title="nicaraguainvestiga.com - feed" xmlUrl="https://nicaraguainvestiga.com/feed/" />
+      <outline type="rss" text="nuevaya.com.ni - feed" title="nuevaya.com.ni - feed" xmlUrl="http://nuevaya.com.ni/feed/" htmlUrl="http://nuevaya.com.ni/" />
+    </outline>
+  </body>
+</opml>

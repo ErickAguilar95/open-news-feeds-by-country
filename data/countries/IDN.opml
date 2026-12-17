@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Indonesia (IDN)</title>
+  </head>
+  <body>
+    <outline text="Indonesia" title="Indonesia">
+      <outline type="rss" text="antaranews.com - ekonomi" title="antaranews.com - ekonomi" xmlUrl="https://www.antaranews.com/rss/ekonomi.xml" />
+      <outline type="rss" text="antaranews.com - politik" title="antaranews.com - politik" xmlUrl="https://www.antaranews.com/rss/politik.xml" />
+      <outline type="rss" text="antaranews.com - terkini" title="antaranews.com - terkini" xmlUrl="https://www.antaranews.com/rss/terkini.xml" />
+      <outline type="rss" text="cnbcindonesia.com - rss" title="cnbcindonesia.com - rss" xmlUrl="https://www.cnbcindonesia.com/news/rss" />
+      <outline type="rss" text="cnnindonesia.com - rss - ekonomi" title="cnnindonesia.com - rss - ekonomi" xmlUrl="https://www.cnnindonesia.com/ekonomi/rss" />
+      <outline type="rss" text="cnnindonesia.com - rss - internasional" title="cnnindonesia.com - rss - internasional" xmlUrl="https://www.cnnindonesia.com/internasional/rss" />
+      <outline type="rss" text="cnnindonesia.com - rss - nasional" title="cnnindonesia.com - rss - nasional" xmlUrl="https://www.cnnindonesia.com/nasional/rss" />
+      <outline type="rss" text="en.antaranews.com" title="en.antaranews.com" xmlUrl="https://en.antaranews.com/rss/news.xml" />
+      <outline type="rss" text="republika.co.id - rss - https - https://www.republika.co.id/rss" title="republika.co.id - rss - https - https://www.republika.co.id/rss" xmlUrl="https://www.republika.co.id/rss" />
+      <outline type="rss" text="republika.co.id - rss - https - https://www.republika.co.id/rss/" title="republika.co.id - rss - https - https://www.republika.co.id/rss/" xmlUrl="https://www.republika.co.id/rss/" htmlUrl="https://www.republika.co.id/" />
+      <outline type="rss" text="rss.tempo.co - bisnis" title="rss.tempo.co - bisnis" xmlUrl="https://rss.tempo.co/bisnis" />
+      <outline type="rss" text="rss.tempo.co - nasional" title="rss.tempo.co - nasional" xmlUrl="https://rss.tempo.co/nasional" />
+      <outline type="rss" text="sindikasi.okezone.com - RSS2 - 0 - rss - index.php - http" title="sindikasi.okezone.com - RSS2 - 0 - rss - index.php - http" xmlUrl="http://sindikasi.okezone.com/index.php/rss/0/RSS2.0" htmlUrl="http://okezone.com/" />
+      <outline type="rss" text="sindikasi.okezone.com - RSS2 - 0 - rss - index.php - https" title="sindikasi.okezone.com - RSS2 - 0 - rss - index.php - https" xmlUrl="https://sindikasi.okezone.com/index.php/rss/0/RSS2.0" />
+      <outline type="rss" text="tribunnews.com - rss" title="tribunnews.com - rss" xmlUrl="https://www.tribunnews.com/rss" description="Berita Terkini dari Tribunnews.com" />
+    </outline>
+  </body>
+</opml>

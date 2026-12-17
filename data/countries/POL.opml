@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Poland (POL)</title>
+  </head>
+  <body>
+    <outline text="Poland" title="Poland">
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/wPolitycepl" description="Nowoczesny portal ludzi myślących założony przez Jacka i Michała Karnowskich. Porządkujemy rzeczywistość, dociekamy prawdy, prowadzimy poważną debatę o Polsce." htmlUrl="https://wpolityce.pl/" />
+      <outline type="rss" text="money.pl - main" title="money.pl - main" xmlUrl="http://www.money.pl/rss/main.xml" htmlUrl="http://money.pl/" />
+      <outline type="rss" text="money.pl - rss" title="money.pl - rss" xmlUrl="https://www.money.pl/rss/rss.xml" />
+      <outline type="rss" text="newsweek.pl - rss" title="newsweek.pl - rss" xmlUrl="https://www.newsweek.pl/rss.xml" description="Wiadomości newsweek.pl" htmlUrl="https://www.newsweek.pl/" />
+      <outline type="rss" text="notesfrompoland.com - feed" title="notesfrompoland.com - feed" xmlUrl="https://notesfrompoland.com/feed/" />
+      <outline type="rss" text="oko.press - feed" title="oko.press - feed" xmlUrl="https://oko.press/feed/" />
+      <outline type="rss" text="pap.pl - rss" title="pap.pl - rss" xmlUrl="https://www.pap.pl/rss.xml" />
+      <outline type="rss" text="pogoda.interia.pl - feed" title="pogoda.interia.pl - feed" xmlUrl="http://pogoda.interia.pl/feed" htmlUrl="http://interia.pl/" />
+      <outline type="rss" text="polsatnews.pl - polska" title="polsatnews.pl - polska" xmlUrl="https://www.polsatnews.pl/rss/polska.xml" />
+      <outline type="rss" text="polsatnews.pl - swiat" title="polsatnews.pl - swiat" xmlUrl="https://www.polsatnews.pl/rss/swiat.xml" />
+      <outline type="rss" text="polsatnews.pl - wszystkie" title="polsatnews.pl - wszystkie" xmlUrl="https://www.polsatnews.pl/rss/wszystkie.xml" />
+      <outline type="rss" text="rmf24.pl - feed" title="rmf24.pl - feed" xmlUrl="https://www.rmf24.pl/feed" description="Radio numer 1 w Polsce! Największa i najpopularniejsza stacja muzyczno-informacyjna. Zawsze najlepsza muzyka i najświeższe fakty. Posłuchaj nas online." htmlUrl="https://www.rmf24.pl/" />
+      <outline type="rss" text="rp.pl - 1019" title="rp.pl - 1019" xmlUrl="https://www.rp.pl/rss/1019" htmlUrl="https://www.rp.pl/" />
+      <outline type="rss" text="rp.pl - rss_main" title="rp.pl - rss_main" xmlUrl="https://www.rp.pl/rss_main" htmlUrl="http://rp.pl/" />
+      <outline type="rss" text="rss.dziennik.pl - Dziennik-PL" title="rss.dziennik.pl - Dziennik-PL" xmlUrl="http://rss.dziennik.pl/Dziennik-PL/" htmlUrl="http://rss.dziennik.pl/" />
+      <outline type="rss" text="rss.dziennik.pl - Dziennik-Wiadomosci" title="rss.dziennik.pl - Dziennik-Wiadomosci" xmlUrl="http://rss.dziennik.pl/Dziennik-Wiadomosci" htmlUrl="http://dziennik.pl/" />
+      <outline type="rss" text="rss.gazeta.pl" title="rss.gazeta.pl" xmlUrl="http://rss.gazeta.pl/pub/rss/wiadomosci.xml" htmlUrl="http://gazeta.pl/" />
+      <outline type="rss" text="rss.gazetaprawna.pl" title="rss.gazetaprawna.pl" xmlUrl="http://rss.gazetaprawna.pl/GazetaPrawna" htmlUrl="http://rss.gazetaprawna.pl/" />
+      <outline type="rss" text="sport.tvp.pl" title="sport.tvp.pl" xmlUrl="https://sport.tvp.pl/sport.tvp.pl/rss+xml.php" htmlUrl="http://tvp.pl/" />
+      <outline type="rss" text="tvn24.pl" title="tvn24.pl" xmlUrl="https://tvn24.pl/najnowsze.xml" />
+      <outline type="rss" text="wiadomosci.gazeta.pl" title="wiadomosci.gazeta.pl" xmlUrl="https://wiadomosci.gazeta.pl/pub/rss/wiadomosci.htm" />
+      <outline type="rss" text="wiadomosci.onet.pl" title="wiadomosci.onet.pl" xmlUrl="http://wiadomosci.onet.pl/.feed" htmlUrl="http://wiadomosci.onet.pl/" />
+      <outline type="rss" text="wiadomosci.wp.pl - rss" title="wiadomosci.wp.pl - rss" xmlUrl="http://wiadomosci.wp.pl/rss.xml" htmlUrl="http://wiadomosci.wp.pl/" />
+      <outline type="rss" text="wirtualnemedia.pl" title="wirtualnemedia.pl" xmlUrl="https://www.wirtualnemedia.pl/rss/wirtualnemedia_rss.xml" description="Newsy ze wszystkich działów" htmlUrl="https://www.wirtualnemedia.pl/" />
+      <outline type="rss" text="wnp.pl" title="wnp.pl" xmlUrl="https://www.wnp.pl/rss/serwis_rss.xml" />
+      <outline type="rss" text="wyborcza.pl" title="wyborcza.pl" xmlUrl="https://wyborcza.pl/pub/rss/najnowsze_wyborcza.xml" htmlUrl="http://wyborcza.pl/" />
+      <outline type="rss" text="wydarzenia.interia.pl - feed" title="wydarzenia.interia.pl - feed" xmlUrl="https://wydarzenia.interia.pl/feed" />
+    </outline>
+  </body>
+</opml>

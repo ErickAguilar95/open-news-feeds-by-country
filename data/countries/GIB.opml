@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Gibraltar (GIB)</title>
+  </head>
+  <body>
+    <outline text="Gibraltar" title="Gibraltar">
+      <outline type="rss" text="vox.com" title="vox.com" xmlUrl="https://www.vox.com/rss/index.xml" htmlUrl="http://www.vox.gi/" />
+    </outline>
+  </body>
+</opml>

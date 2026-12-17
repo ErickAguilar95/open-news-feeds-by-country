@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Eritrea (ERI)</title>
+  </head>
+  <body>
+    <outline text="Eritrea" title="Eritrea">
+      <outline type="rss" text="asmarino.com" title="asmarino.com" xmlUrl="http://asmarino.com/?format=feed&amp;type=rss" htmlUrl="http://www.asmarino.com/" />
+      <outline type="rss" text="awate.com - feed" title="awate.com - feed" xmlUrl="https://awate.com/feed/" />
+      <outline type="rss" text="feeds.bbci.co.uk - rss" title="feeds.bbci.co.uk - rss" xmlUrl="http://feeds.bbci.co.uk/news/world/africa/rss.xml" htmlUrl="http://www.shabait.com/eritrea-profile" />
+      <outline type="rss" text="shabait.com - feed" title="shabait.com - feed" xmlUrl="https://shabait.com/feed/" />
+    </outline>
+  </body>
+</opml>

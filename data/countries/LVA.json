@@ -1,0 +1,313 @@
+{
+  "country": {
+    "code": "LVA",
+    "name": "Latvia"
+  },
+  "feed_count": 11,
+  "feeds": [
+    {
+      "id": "https://www.apollo.lv/rss",
+      "feed_url": "https://www.apollo.lv/rss",
+      "title": "apollo.lv - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://bnn-news.com/feed",
+      "feed_url": "https://bnn-news.com/feed",
+      "title": "bnn-news.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.delfi.lv/rss.php",
+      "feed_url": "http://www.delfi.lv/rss.php",
+      "title": "delfi.lv - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "lv",
+          "name": "Latvian"
+        }
+      ]
+    },
+    {
+      "id": "https://www.diena.lv/rss",
+      "feed_url": "https://www.diena.lv/rss",
+      "title": "diena.lv - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://eng.lsm.lv/rss/",
+      "feed_url": "https://eng.lsm.lv/rss/",
+      "title": "eng.lsm.lv - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.gorod.lv/rss-news.php",
+      "feed_url": "http://www.gorod.lv/rss-news.php",
+      "title": "gorod.lv",
+      "article_fields": {
+        "published_date": [
+          "item/{http://backend.userland.com/rss2}pubDate"
+        ],
+        "summary": [
+          "item/{http://backend.userland.com/rss2}description"
+        ],
+        "title": [
+          "item/{http://backend.userland.com/rss2}title"
+        ],
+        "url": [
+          "item/{http://backend.userland.com/rss2}link"
+        ]
+      },
+      "article_nodes": [
+        "item/yandex:full-text",
+        "item/{http://backend.userland.com/rss2}description",
+        "item/{http://backend.userland.com/rss2}enclosure",
+        "item/{http://backend.userland.com/rss2}guid",
+        "item/{http://backend.userland.com/rss2}link",
+        "item/{http://backend.userland.com/rss2}pubDate",
+        "item/{http://backend.userland.com/rss2}title"
+      ],
+      "languages": [
+        {
+          "code": "ru",
+          "name": "Russian"
+        }
+      ]
+    },
+    {
+      "id": "https://jauns.lv/rss",
+      "feed_url": "https://jauns.lv/rss",
+      "title": "jauns.lv - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.lsm.lv/rss/",
+      "feed_url": "https://www.lsm.lv/rss/",
+      "title": "lsm.lv - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rebaltica.lv/feed/",
+      "feed_url": "https://rebaltica.lv/feed/",
+      "title": "rebaltica.lv - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rus.lsm.lv/rss/",
+      "feed_url": "https://rus.lsm.lv/rss/",
+      "title": "rus.lsm.lv - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tvnet.lv/rss",
+      "feed_url": "https://www.tvnet.lv/rss",
+      "title": "tvnet.lv - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

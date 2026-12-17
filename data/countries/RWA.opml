@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Rwanda (RWA)</title>
+  </head>
+  <body>
+    <outline text="Rwanda" title="Rwanda">
+      <outline type="rss" text="chronicles.rw - feed" title="chronicles.rw - feed" xmlUrl="https://www.chronicles.rw/feed/" />
+      <outline type="rss" text="kigalitoday.com" title="kigalitoday.com" xmlUrl="https://www.kigalitoday.com/spip.php?page=backend" />
+      <outline type="rss" text="ktpress.rw - feed" title="ktpress.rw - feed" xmlUrl="https://www.ktpress.rw/feed/" />
+      <outline type="rss" text="rwandadispatch.com - feed" title="rwandadispatch.com - feed" xmlUrl="https://rwandadispatch.com/feed/" />
+      <outline type="rss" text="taarifa.rw - feed" title="taarifa.rw - feed" xmlUrl="https://taarifa.rw/feed/" />
+      <outline type="rss" text="umuseke.rw - feed" title="umuseke.rw - feed" xmlUrl="https://umuseke.rw/feed" />
+    </outline>
+  </body>
+</opml>

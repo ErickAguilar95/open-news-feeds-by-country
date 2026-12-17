@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mauritius (MUS)</title>
+  </head>
+  <body>
+    <outline text="Mauritius" title="Mauritius">
+      <outline type="rss" text="defimedia.info - rss" title="defimedia.info - rss" xmlUrl="https://defimedia.info/rss.xml" />
+      <outline type="rss" text="ionnews.mu - feed" title="ionnews.mu - feed" xmlUrl="https://ionnews.mu/feed/" />
+      <outline type="rss" text="lexpress.mu - rss" title="lexpress.mu - rss" xmlUrl="http://www.lexpress.mu/rss.xml" htmlUrl="http://lexpress.mu/" />
+      <outline type="rss" text="mauritiustimes.com - feed" title="mauritiustimes.com - feed" xmlUrl="https://www.mauritiustimes.com/feed" />
+      <outline type="rss" text="newsmoris.com - feed" title="newsmoris.com - feed" xmlUrl="https://newsmoris.com/feed/" />
+      <outline type="rss" text="wazaa.mu - feed" title="wazaa.mu - feed" xmlUrl="https://www.wazaa.mu/feed" />
+    </outline>
+  </body>
+</opml>

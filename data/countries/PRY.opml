@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Paraguay (PRY)</title>
+  </head>
+  <body>
+    <outline text="Paraguay" title="Paraguay">
+      <outline type="rss" text="abc.com.py - rss" title="abc.com.py - rss" xmlUrl="https://www.abc.com.py/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="independiente.com.py - feed" title="independiente.com.py - feed" xmlUrl="https://independiente.com.py/feed/" />
+      <outline type="rss" text="laclave.com.py - feed" title="laclave.com.py - feed" xmlUrl="https://www.laclave.com.py/feed/" />
+      <outline type="rss" text="lanacion.com.py - rss" title="lanacion.com.py - rss" xmlUrl="https://www.lanacion.com.py/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="marketdata.com.py - feed" title="marketdata.com.py - feed" xmlUrl="https://marketdata.com.py/feed/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Kazakhstan (KAZ)</title>
+  </head>
+  <body>
+    <outline text="Kazakhstan" title="Kazakhstan">
+      <outline type="rss" text="astanatimes.com - feed" title="astanatimes.com - feed" xmlUrl="https://astanatimes.com/feed/" />
+      <outline type="rss" text="egemen.kz - rss" title="egemen.kz - rss" xmlUrl="https://egemen.kz/rss" />
+      <outline type="rss" text="en.tengrinews.kz" title="en.tengrinews.kz" xmlUrl="https://en.tengrinews.kz/news.rss" />
+      <outline type="rss" text="inbusiness.kz - rss" title="inbusiness.kz - rss" xmlUrl="https://inbusiness.kz/ru/rss" />
+      <outline type="rss" text="inform.kz" title="inform.kz" xmlUrl="https://www.inform.kz/rss/eng.xml" />
+      <outline type="rss" text="kt.kz - rss" title="kt.kz - rss" xmlUrl="http://www.kt.kz/kaz/rss/" htmlUrl="http://kt.kz/" />
+      <outline type="rss" text="kz.kursiv.media - feed" title="kz.kursiv.media - feed" xmlUrl="https://kz.kursiv.media/feed/" />
+      <outline type="rss" text="tengrinews.kz - news - http" title="tengrinews.kz - news - http" xmlUrl="http://tengrinews.kz/news.rss" htmlUrl="http://tengrinews.kz/" />
+      <outline type="rss" text="tengrinews.kz - news - https" title="tengrinews.kz - news - https" xmlUrl="https://tengrinews.kz/news.rss" />
+      <outline type="rss" text="total.kz - rss" title="total.kz - rss" xmlUrl="https://total.kz/ru/rss" />
+    </outline>
+  </body>
+</opml>

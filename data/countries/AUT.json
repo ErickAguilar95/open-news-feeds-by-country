@@ -1,0 +1,683 @@
+{
+  "country": {
+    "code": "AUT",
+    "name": "Austria"
+  },
+  "feed_count": 19,
+  "feeds": [
+    {
+      "id": "https://www.derstandard.at/rss/inland",
+      "feed_url": "https://www.derstandard.at/rss/inland",
+      "title": "derstandard.at - inland",
+      "article_fields": {
+        "content": [
+          "item/{http://search.yahoo.com/mrss/}content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}credit",
+        "item/{http://search.yahoo.com/mrss/}group",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}credit"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.derstandard.at/rss/international",
+      "feed_url": "https://www.derstandard.at/rss/international",
+      "title": "derstandard.at - international",
+      "article_fields": {
+        "content": [
+          "item/{http://search.yahoo.com/mrss/}content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}credit",
+        "item/{http://search.yahoo.com/mrss/}group",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}credit"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.derstandard.at/rss",
+      "feed_url": "https://www.derstandard.at/rss",
+      "title": "derstandard.at - rss",
+      "article_fields": {
+        "content": [
+          "item/{http://search.yahoo.com/mrss/}content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}credit",
+        "item/{http://search.yahoo.com/mrss/}group",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}credit"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.derstandard.at/rss/sport",
+      "feed_url": "https://www.derstandard.at/rss/sport",
+      "title": "derstandard.at - sport",
+      "article_fields": {
+        "content": [
+          "item/{http://search.yahoo.com/mrss/}content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}credit",
+        "item/{http://search.yahoo.com/mrss/}group",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}credit"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.derstandard.at/rss/wirtschaft",
+      "feed_url": "https://www.derstandard.at/rss/wirtschaft",
+      "title": "derstandard.at - wirtschaft",
+      "article_fields": {
+        "content": [
+          "item/{http://search.yahoo.com/mrss/}content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}credit",
+        "item/{http://search.yahoo.com/mrss/}group",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}content",
+        "item/{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}credit"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.diepresse.com/rss/",
+      "feed_url": "https://www.diepresse.com/rss/",
+      "title": "diepresse.com - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://diepresse.com/rss/Wirtschaft",
+      "feed_url": "http://diepresse.com/rss/Wirtschaft",
+      "title": "diepresse.com - Wirtschaft",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.kleinezeitung.at/rss/news",
+      "feed_url": "https://www.kleinezeitung.at/rss/news",
+      "title": "kleinezeitung.at - news",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.kleinezeitung.at/rss/wirtschaft",
+      "feed_url": "http://www.kleinezeitung.at/rss/wirtschaft",
+      "title": "kleinezeitung.at - wirtschaft",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "http://www.krone.at/Nachrichten/rss.html",
+      "feed_url": "http://www.krone.at/Nachrichten/rss.html",
+      "title": "krone.at - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/enclosure",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/vorleger"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "http://kurier.at/xml/feed",
+      "feed_url": "http://kurier.at/xml/feed",
+      "title": "kurier.at - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/counter",
+        "item/dcterms:abstract",
+        "item/dcterms:modified",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/hermes:nid",
+        "item/hermes:paid-content",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:copyright",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://kurier.at/xml/rss",
+      "feed_url": "https://kurier.at/xml/rss",
+      "title": "kurier.at - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/counter",
+        "item/dcterms:abstract",
+        "item/dcterms:modified",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/hermes:nid",
+        "item/hermes:paid-content",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:copyright",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.laola1.at/templates/generated/1/xml/rss/newsRSS.xml",
+      "feed_url": "https://www.laola1.at/templates/generated/1/xml/rss/newsRSS.xml",
+      "title": "laola1.at",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "http://www.nachrichten.at/storage/rss/rss/wirtschaft.xml",
+      "feed_url": "http://www.nachrichten.at/storage/rss/rss/wirtschaft.xml",
+      "title": "nachrichten.at",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://rss.orf.at/news.xml",
+      "feed_url": "https://rss.orf.at/news.xml",
+      "title": "rss.orf.at - news",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/orfon:oewaCategory",
+        "item/orfon:storyType",
+        "item/orfon:usid",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.orf.at/science.xml",
+      "feed_url": "https://rss.orf.at/science.xml",
+      "title": "rss.orf.at - science",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.orf.at/sport.xml",
+      "feed_url": "https://rss.orf.at/sport.xml",
+      "title": "rss.orf.at - sport",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:subject",
+        "item/orfon:oewaCategory",
+        "item/orfon:storyType",
+        "item/orfon:usid",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.tt.com/rss/news.xml",
+      "feed_url": "http://www.tt.com/rss/news.xml",
+      "title": "tt.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.wienerzeitung.at/rss.xml",
+      "feed_url": "https://www.wienerzeitung.at/rss.xml",
+      "title": "wienerzeitung.at - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

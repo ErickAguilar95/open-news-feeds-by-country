@@ -1,0 +1,45 @@
+{
+  "country": {
+    "code": "PYF",
+    "name": "French Polynesia"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://www.tahiti-infos.com/xml/syndication.rss",
+      "feed_url": "http://www.tahiti-infos.com/xml/syndication.rss",
+      "title": "tahiti-infos.com",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/photo:imgsrc",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "fr",
+          "name": "French"
+        }
+      ]
+    }
+  ]
+}

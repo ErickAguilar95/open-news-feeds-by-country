@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bangladesh (BGD)</title>
+  </head>
+  <body>
+    <outline text="Bangladesh" title="Bangladesh">
+      <outline type="rss" text="banglanews24.com - rss" title="banglanews24.com - rss" xmlUrl="https://www.banglanews24.com/rss/rss.xml" description="banglanews24.com RSS Feed" />
+      <outline type="rss" text="banglatribune.com - feed" title="banglatribune.com - feed" xmlUrl="https://www.banglatribune.com/feed/" />
+      <outline type="rss" text="bd24live.com - feed" title="bd24live.com - feed" xmlUrl="https://www.bd24live.com/feed" description="Bangla Online News Portal" />
+      <outline type="rss" text="bdnews24.com" title="bdnews24.com" xmlUrl="https://bdnews24.com/?widgetName=rssfeed&amp;widgetId=1150&amp;getXmlFeed=true" description="The RSS feed of bdnews24.com" />
+      <outline type="rss" text="dhakapost.com - rss" title="dhakapost.com - rss" xmlUrl="https://www.dhakapost.com/rss/rss.xml" />
+      <outline type="rss" text="en.prothomalo.com" title="en.prothomalo.com" xmlUrl="https://en.prothomalo.com/stories.rss" />
+      <outline type="rss" text="jagonews24.com - rss" title="jagonews24.com - rss" xmlUrl="https://www.jagonews24.com/rss/rss.xml" description="A RSS news feed containing the latest Jago News articles." htmlUrl="https://www.jagonews24.com/" />
+      <outline type="rss" text="jugantor.com - rss" title="jugantor.com - rss" xmlUrl="https://www.jugantor.com/feed/rss.xml" description="RSS feed of latest topics" />
+      <outline type="rss" text="kalerkantho.com - rss - http" title="kalerkantho.com - rss - http" xmlUrl="http://www.kalerkantho.com/rss.xml" htmlUrl="http://kalerkantho.com/" />
+      <outline type="rss" text="kalerkantho.com - rss - https" title="kalerkantho.com - rss - https" xmlUrl="https://www.kalerkantho.com/rss.xml" description="kalerkantho.com RSS Feed" htmlUrl="https://www.kalerkantho.com/" />
+      <outline type="rss" text="prothomalo.com - feed" title="prothomalo.com - feed" xmlUrl="https://www.prothomalo.com/feed/" htmlUrl="https://www.prothomalo.com/" />
+      <outline type="rss" text="prothomalo.com - stories" title="prothomalo.com - stories" xmlUrl="https://www.prothomalo.com/stories.rss" />
+      <outline type="rss" text="thedailystar.net - rss - bangladesh" title="thedailystar.net - rss - bangladesh" xmlUrl="https://www.thedailystar.net/news/bangladesh/rss.xml" />
+      <outline type="rss" text="thedailystar.net - rss - business" title="thedailystar.net - rss - business" xmlUrl="https://www.thedailystar.net/business/rss.xml" />
+      <outline type="rss" text="thedailystar.net - rss - frontpage" title="thedailystar.net - rss - frontpage" xmlUrl="https://www.thedailystar.net/frontpage/rss.xml" description="Headlines from The Daily Star" />
+      <outline type="rss" text="thedailystar.net - rss - opinion" title="thedailystar.net - rss - opinion" xmlUrl="https://www.thedailystar.net/opinion/rss.xml" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Cabo Verde (CPV)</title>
+  </head>
+  <body>
+    <outline text="Cabo Verde" title="Cabo Verde">
+      <outline type="rss" text="anacao.cv - feed" title="anacao.cv - feed" xmlUrl="https://anacao.cv/feed/" />
+      <outline type="rss" text="balai.cv - feed" title="balai.cv - feed" xmlUrl="https://www.balai.cv/feed/" />
+      <outline type="rss" text="expressodasilhas.cv - rss" title="expressodasilhas.cv - rss" xmlUrl="https://expressodasilhas.cv/rss" />
+      <outline type="rss" text="mindelinsite.com - feed" title="mindelinsite.com - feed" xmlUrl="https://www.mindelinsite.com/feed/" />
+      <outline type="rss" text="noticiasdonorte.publ.cv - feed" title="noticiasdonorte.publ.cv - feed" xmlUrl="https://noticiasdonorte.publ.cv/feed/" />
+    </outline>
+  </body>
+</opml>

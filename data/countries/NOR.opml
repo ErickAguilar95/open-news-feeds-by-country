@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Norway (NOR)</title>
+  </head>
+  <body>
+    <outline text="Norway" title="Norway">
+      <outline type="rss" text="adressa.no - rss" title="adressa.no - rss" xmlUrl="https://www.adressa.no/rss" />
+      <outline type="rss" text="aftenbladet.no - rss" title="aftenbladet.no - rss" xmlUrl="http://www.aftenbladet.no/rss/" htmlUrl="http://aftenbladet.no/" />
+      <outline type="rss" text="aftenposten.no - rss - http" title="aftenposten.no - rss - http" xmlUrl="http://www.aftenposten.no/rss/" htmlUrl="http://aftenposten.no/" />
+      <outline type="rss" text="aftenposten.no - rss - https" title="aftenposten.no - rss - https" xmlUrl="https://www.aftenposten.no/rss" />
+      <outline type="rss" text="bt.no - rss" title="bt.no - rss" xmlUrl="http://www.bt.no/rss/" htmlUrl="http://bt.no/" />
+      <outline type="rss" text="dagbladet.no - rss" title="dagbladet.no - rss" xmlUrl="https://www.dagbladet.no/rss/" />
+      <outline type="rss" text="e24.no - rss - http" title="e24.no - rss - http" xmlUrl="http://e24.no/rss/" htmlUrl="http://e24.no/" />
+      <outline type="rss" text="e24.no - rss - https" title="e24.no - rss - https" xmlUrl="https://e24.no/rss" />
+      <outline type="rss" text="feeds.thelocal.com" title="feeds.thelocal.com" xmlUrl="https://feeds.thelocal.com/rss/builder/no" />
+      <outline type="rss" text="klassekampen.no - rss" title="klassekampen.no - rss" xmlUrl="https://klassekampen.no/rss" />
+      <outline type="rss" text="nrk.no - siste" title="nrk.no - siste" xmlUrl="https://www.nrk.no/nyheter/siste.rss" htmlUrl="http://nrk.no/" />
+      <outline type="rss" text="nrk.no - toppsaker - https" title="nrk.no - toppsaker - https" xmlUrl="https://www.nrk.no/toppsaker.rss" />
+      <outline type="rss" text="nrk.no - toppsaker - sport" title="nrk.no - toppsaker - sport" xmlUrl="https://www.nrk.no/sport/toppsaker.rss" />
+      <outline type="rss" text="nrk.no - toppsaker - urix" title="nrk.no - toppsaker - urix" xmlUrl="https://www.nrk.no/urix/toppsaker.rss" />
+      <outline type="rss" text="tv2.no - nyheter" title="tv2.no - nyheter" xmlUrl="https://www.tv2.no/rss/nyheter" />
+      <outline type="rss" text="tv2.no - tv2nyhetene-siste" title="tv2.no - tv2nyhetene-siste" xmlUrl="http://www.tv2.no/rss/tv2nyhetene-siste.xml" htmlUrl="http://tv2.no/" />
+      <outline type="rss" text="vg.no - feed - rss - ?limit=10&amp;format=rss&amp;categories=&amp;keywords=" title="vg.no - feed - rss - ?limit=10&amp;format=rss&amp;categories=&amp;keywords=" xmlUrl="http://www.vg.no/rss/feed/?limit=10&amp;format=rss&amp;categories=&amp;keywords=" htmlUrl="http://vg.no/" />
+      <outline type="rss" text="vg.no - feed - rss - https" title="vg.no - feed - rss - https" xmlUrl="https://www.vg.no/rss/feed/" />
+    </outline>
+  </body>
+</opml>

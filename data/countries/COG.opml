@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Republic of the Congo (COG)</title>
+  </head>
+  <body>
+    <outline text="Republic of the Congo" title="Republic of the Congo">
+      <outline type="rss" text="adiac-congo.com - rss" title="adiac-congo.com - rss" xmlUrl="https://www.adiac-congo.com/rss.xml" />
+      <outline type="rss" text="congopage.com" title="congopage.com" xmlUrl="https://www.congopage.com/spip.php?page=backend" />
+      <outline type="rss" text="journaldebrazza.com - feed" title="journaldebrazza.com - feed" xmlUrl="https://www.journaldebrazza.com/feed" />
+      <outline type="rss" text="vox.cg - feed" title="vox.cg - feed" xmlUrl="https://www.vox.cg/feed/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Slovakia (SVK)</title>
+  </head>
+  <body>
+    <outline text="Slovakia" title="Slovakia">
+      <outline type="rss" text="aktuality.sk - rss - http" title="aktuality.sk - rss - http" xmlUrl="http://www.aktuality.sk/rss/" htmlUrl="http://aktuality.sk/" />
+      <outline type="rss" text="aktuality.sk - rss - https" title="aktuality.sk - rss - https" xmlUrl="https://www.aktuality.sk/rss/" />
+      <outline type="rss" text="dennikn.sk - feed" title="dennikn.sk - feed" xmlUrl="https://dennikn.sk/feed/" />
+      <outline type="rss" text="hnonline.sk - 1" title="hnonline.sk - 1" xmlUrl="http://hnonline.sk/rss/1" htmlUrl="http://hnonline.sk/" />
+      <outline type="rss" text="hnonline.sk - feed" title="hnonline.sk - feed" xmlUrl="https://hnonline.sk/feed" />
+      <outline type="rss" text="openiazoch.zoznam.sk - rss" title="openiazoch.zoznam.sk - rss" xmlUrl="http://openiazoch.zoznam.sk/rss.asp" htmlUrl="http://openiazoch.zoznam.sk/" />
+      <outline type="rss" text="pluska.sk - rss" title="pluska.sk - rss" xmlUrl="http://www.pluska.sk/rss.xml" htmlUrl="http://pluska.sk/" />
+      <outline type="rss" text="postoj.sk - rss" title="postoj.sk - rss" xmlUrl="https://www.postoj.sk/rss" />
+      <outline type="rss" text="sme.sk" title="sme.sk" xmlUrl="https://www.sme.sk/rss-title" />
+      <outline type="rss" text="spectator.sme.sk" title="spectator.sme.sk" xmlUrl="https://spectator.sme.sk/rss-title" />
+      <outline type="rss" text="sport.aktuality.sk - rss" title="sport.aktuality.sk - rss" xmlUrl="http://sport.aktuality.sk/rss/" htmlUrl="http://sport.aktuality.sk/" />
+      <outline type="rss" text="spravy.pravda.sk" title="spravy.pravda.sk" xmlUrl="https://spravy.pravda.sk/rss/xml/" />
+      <outline type="rss" text="spravy.stvr.sk - feed" title="spravy.stvr.sk - feed" xmlUrl="https://spravy.stvr.sk/feed/" htmlUrl="https://spravy.stvr.sk/" />
+      <outline type="rss" text="startitup.sk - feed" title="startitup.sk - feed" xmlUrl="https://www.startitup.sk/feed/" />
+      <outline type="rss" text="teraz.sk - rss-vsetky-spravy" title="teraz.sk - rss-vsetky-spravy" xmlUrl="https://www.teraz.sk/rss/rss-vsetky-spravy.rss" htmlUrl="https://www.teraz.sk/" />
+      <outline type="rss" text="teraz.sk - vsetky-spravy" title="teraz.sk - vsetky-spravy" xmlUrl="https://www.teraz.sk/rss/vsetky-spravy.rss" />
+      <outline type="rss" text="topky.sk" title="topky.sk" xmlUrl="https://www.topky.sk/rss/10/Spravy_-_Domace.rss" />
+      <outline type="rss" text="webnoviny.sk - feed" title="webnoviny.sk - feed" xmlUrl="https://www.webnoviny.sk/feed/" />
+      <outline type="rss" text="webnoviny.sk - rss-trenciansky-kraj" title="webnoviny.sk - rss-trenciansky-kraj" xmlUrl="http://www.webnoviny.sk/rss/rss-trenciansky-kraj.rss" htmlUrl="http://webnoviny.sk/" />
+    </outline>
+  </body>
+</opml>

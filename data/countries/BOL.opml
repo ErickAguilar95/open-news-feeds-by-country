@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bolivia (BOL)</title>
+  </head>
+  <body>
+    <outline text="Bolivia" title="Bolivia">
+      <outline type="rss" text="boliviaverifica.bo - feed" title="boliviaverifica.bo - feed" xmlUrl="https://boliviaverifica.bo/feed/" />
+      <outline type="rss" text="eldiario.net - feed" title="eldiario.net - feed" xmlUrl="https://www.eldiario.net/portal/feed/" />
+      <outline type="rss" text="la-epoca.com.bo - feed" title="la-epoca.com.bo - feed" xmlUrl="https://www.la-epoca.com.bo/feed/" htmlUrl="https://www.la-epoca.com.bo/" />
+      <outline type="rss" text="la-razon.com - feed" title="la-razon.com - feed" xmlUrl="https://www.la-razon.com/feed/" />
+      <outline type="rss" text="lapatria.bo - feed - https - https://lapatria.bo/feed" title="lapatria.bo - feed - https - https://lapatria.bo/feed" xmlUrl="https://lapatria.bo/feed" />
+      <outline type="rss" text="lapatria.bo - feed - https - https://lapatria.bo/feed/" title="lapatria.bo - feed - https - https://lapatria.bo/feed/" xmlUrl="https://lapatria.bo/feed/" htmlUrl="https://lapatria.bo/" />
+      <outline type="rss" text="larazon.bo - feed" title="larazon.bo - feed" xmlUrl="https://larazon.bo/feed/" htmlUrl="https://la-razon.com/" />
+      <outline type="rss" text="muywaso.com - feed" title="muywaso.com - feed" xmlUrl="https://muywaso.com/feed/" />
+      <outline type="rss" text="opinion.com.bo - rss - https - https://www.opinion.com.bo/rss" title="opinion.com.bo - rss - https - https://www.opinion.com.bo/rss" xmlUrl="https://www.opinion.com.bo/rss" />
+      <outline type="rss" text="opinion.com.bo - rss - https - https://www.opinion.com.bo/rss/" title="opinion.com.bo - rss - https - https://www.opinion.com.bo/rss/" xmlUrl="https://www.opinion.com.bo/rss/" htmlUrl="https://www.opinion.com.bo/" />
+    </outline>
+  </body>
+</opml>

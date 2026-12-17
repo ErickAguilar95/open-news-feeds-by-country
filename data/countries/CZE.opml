@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Czechia (CZE)</title>
+  </head>
+  <body>
+    <outline text="Czechia" title="Czechia">
+      <outline type="rss" text="ahaonline.cz - rss" title="ahaonline.cz - rss" xmlUrl="http://www.ahaonline.cz/rss.php" htmlUrl="http://ahaonline.cz/" />
+      <outline type="rss" text="blesk.cz - rss" title="blesk.cz - rss" xmlUrl="http://www.blesk.cz/rss/" htmlUrl="http://blesk.cz/" />
+      <outline type="rss" text="ct24.ceskatelevize.cz" title="ct24.ceskatelevize.cz" xmlUrl="https://ct24.ceskatelevize.cz/rss/hlavni-zpravy" />
+      <outline type="rss" text="denik.cz - sport" title="denik.cz - sport" xmlUrl="http://www.denik.cz/rss/sport.html" htmlUrl="http://denik.cz/" />
+      <outline type="rss" text="denik.cz - vse" title="denik.cz - vse" xmlUrl="https://www.denik.cz/rss/vse.xml" />
+      <outline type="rss" text="echo24.cz" title="echo24.cz" xmlUrl="https://www.echo24.cz/rss/s" />
+      <outline type="rss" text="english.radio.cz" title="english.radio.cz" xmlUrl="https://english.radio.cz/rcz-rss/en" />
+      <outline type="rss" text="expats.cz - feed" title="expats.cz - feed" xmlUrl="https://www.expats.cz/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/penize?format=xml" htmlUrl="http://penize.cz/" />
+      <outline type="rss" text="forum24.cz - feed" title="forum24.cz - feed" xmlUrl="https://www.forum24.cz/feed" />
+      <outline type="rss" text="hn.cz" title="hn.cz" xmlUrl="https://hn.cz/?m=rss" />
+      <outline type="rss" text="ihned.cz" title="ihned.cz" xmlUrl="http://ihned.cz/?p=000000_rss" htmlUrl="http://ihned.cz/" />
+      <outline type="rss" text="irozhlas.cz" title="irozhlas.cz" xmlUrl="https://www.irozhlas.cz/rss/irozhlas" />
+      <outline type="rss" text="kurzy.cz" title="kurzy.cz" xmlUrl="http://www.kurzy.cz/zpravy/util/forext.dat?type=rss" htmlUrl="http://kurzy.cz/" />
+      <outline type="rss" text="novinky.cz - rss - http" title="novinky.cz - rss - http" xmlUrl="http://www.novinky.cz/rss/" htmlUrl="http://novinky.cz/" />
+      <outline type="rss" text="novinky.cz - rss - https" title="novinky.cz - rss - https" xmlUrl="https://www.novinky.cz/rss" />
+      <outline type="rss" text="servis.idnes.cz - rss" title="servis.idnes.cz - rss" xmlUrl="https://servis.idnes.cz/rss.aspx?c=zpravodaj" />
+      <outline type="rss" text="servis.lidovky.cz - rss" title="servis.lidovky.cz - rss" xmlUrl="http://servis.lidovky.cz/rss.aspx?c=ln_lidovky" htmlUrl="http://lidovky.cz/" />
+      <outline type="rss" text="seznamzpravy.cz - rss" title="seznamzpravy.cz - rss" xmlUrl="https://www.seznamzpravy.cz/rss" />
+      <outline type="rss" text="showbiz.cz - feed" title="showbiz.cz - feed" xmlUrl="http://www.showbiz.cz/feed/" htmlUrl="http://showbiz.cz/" />
+      <outline type="rss" text="sport.cz" title="sport.cz" xmlUrl="http://www.sport.cz/rss2/" htmlUrl="http://sport.cz/" />
+      <outline type="rss" text="super.cz" title="super.cz" xmlUrl="http://www.super.cz/rss2/" htmlUrl="http://super.cz/" />
+      <outline type="rss" text="zpravy.aktualne.cz - rss - http" title="zpravy.aktualne.cz - rss - http" xmlUrl="http://zpravy.aktualne.cz/rss/" htmlUrl="http://aktualne.centrum.cz/" />
+      <outline type="rss" text="zpravy.aktualne.cz - rss - https" title="zpravy.aktualne.cz - rss - https" xmlUrl="https://zpravy.aktualne.cz/rss/" />
+    </outline>
+  </body>
+</opml>

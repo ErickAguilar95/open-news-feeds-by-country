@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Libya (LBY)</title>
+  </head>
+  <body>
+    <outline text="Libya" title="Libya">
+      <outline type="rss" text="almarsad.co - feed" title="almarsad.co - feed" xmlUrl="https://almarsad.co/feed/" />
+      <outline type="rss" text="dubaisavers.com - feed" title="dubaisavers.com - feed" xmlUrl="http://www.dubaisavers.com/tag/al-manara/feed/" htmlUrl="http://www.almanaralink.com/" />
+      <outline type="rss" text="eanlibya.com - feed" title="eanlibya.com - feed" xmlUrl="https://www.eanlibya.com/feed/" />
+      <outline type="rss" text="libyaherald.com - feed" title="libyaherald.com - feed" xmlUrl="https://libyaherald.com/feed/" />
+      <outline type="rss" text="libyanexpress.com - feed" title="libyanexpress.com - feed" xmlUrl="https://www.libyanexpress.com/feed/" />
+      <outline type="rss" text="libyareview.com - feed" title="libyareview.com - feed" xmlUrl="https://libyareview.com/feed/" />
+      <outline type="rss" text="libyaupdate.com - feed" title="libyaupdate.com - feed" xmlUrl="https://libyaupdate.com/feed/" />
+    </outline>
+  </body>
+</opml>

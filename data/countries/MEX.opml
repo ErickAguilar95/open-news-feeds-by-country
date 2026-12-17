@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mexico (MEX)</title>
+  </head>
+  <body>
+    <outline text="Mexico" title="Mexico">
+      <outline type="rss" text="24-horas.mx - feed" title="24-horas.mx - feed" xmlUrl="https://www.24-horas.mx/feed/" description="El Diario Sin Límites" htmlUrl="https://www.24-horas.mx/" />
+      <outline type="rss" text="8columnas.com.mx - feed" title="8columnas.com.mx - feed" xmlUrl="https://8columnas.com.mx/feed/" description="La nueva era del periodismo" htmlUrl="https://8columnas.com.mx/" />
+      <outline type="rss" text="debate.com.mx - feed" title="debate.com.mx - feed" xmlUrl="https://www.debate.com.mx/rss/feed.xml" description="Últimas Noticias de México y el Mundo" />
+      <outline type="rss" text="diario.mx - rss" title="diario.mx - rss" xmlUrl="https://diario.mx/jrz/media/sitemaps/rss.xml" description="Noticias en tiempo real de Ciudad Juárez, México y el mundo" />
+      <outline type="rss" text="eleconomista.com.mx" title="eleconomista.com.mx" xmlUrl="https://www.eleconomista.com.mx/rss/ultimas-noticias" />
+      <outline type="rss" text="elfinanciero.com.mx - economia" title="elfinanciero.com.mx - economia" xmlUrl="https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/category/economia/?outputType=xml" />
+      <outline type="rss" text="elfinanciero.com.mx - rss" title="elfinanciero.com.mx - rss" xmlUrl="https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml" description="El Financiero News Feed" htmlUrl="https://www.elfinanciero.com.mx/" />
+      <outline type="rss" text="elnorte.com" title="elnorte.com" xmlUrl="https://www.elnorte.com/rss/portada.xml" description="Las �ltimas noticias publicadas m�s relevantes" />
+      <outline type="rss" text="elsiglodetorreon.com.mx" title="elsiglodetorreon.com.mx" xmlUrl="https://www.elsiglodetorreon.com.mx/index.xml" description="El Siglo de Torreón en Línea - Defensor de la Comunidad (Portada)" htmlUrl="https://www.elsiglodetorreon.com.mx/" />
+      <outline type="rss" text="eluniversal.com.mx - rss" title="eluniversal.com.mx - rss" xmlUrl="https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="excelsior.com.mx" title="excelsior.com.mx" xmlUrl="https://www.excelsior.com.mx/rss/nacional" />
+      <outline type="rss" text="expansion.mx - economia" title="expansion.mx - economia" xmlUrl="https://expansion.mx/rss/economia" />
+      <outline type="rss" text="expansion.mx - rss" title="expansion.mx - rss" xmlUrl="https://expansion.mx/rss" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/SDPnoticiascom" htmlUrl="http://sdpnoticias.com/" />
+      <outline type="rss" text="informador.mx" title="informador.mx" xmlUrl="https://www.informador.mx/rss/ultimas-noticias.xml" description="RSS con las últimas noticias" htmlUrl="https://www.informador.mx/" />
+      <outline type="rss" text="jornada.com.mx - cultura" title="jornada.com.mx - cultura" xmlUrl="https://www.jornada.com.mx/rss/cultura.xml" />
+      <outline type="rss" text="jornada.com.mx - economia" title="jornada.com.mx - economia" xmlUrl="https://www.jornada.com.mx/rss/economia.xml" />
+      <outline type="rss" text="jornada.com.mx - edicion" title="jornada.com.mx - edicion" xmlUrl="https://www.jornada.com.mx/rss/edicion.xml" />
+      <outline type="rss" text="jornada.com.mx - estados" title="jornada.com.mx - estados" xmlUrl="https://www.jornada.com.mx/rss/estados.xml" />
+      <outline type="rss" text="jornada.com.mx - mundo" title="jornada.com.mx - mundo" xmlUrl="https://www.jornada.com.mx/rss/mundo.xml" />
+      <outline type="rss" text="jornada.com.mx - politica" title="jornada.com.mx - politica" xmlUrl="https://www.jornada.com.mx/rss/politica.xml" />
+      <outline type="rss" text="lopezdoriga.com - feed" title="lopezdoriga.com - feed" xmlUrl="https://lopezdoriga.com/feed/" />
+      <outline type="rss" text="mexiconewsdaily.com - feed" title="mexiconewsdaily.com - feed" xmlUrl="https://mexiconewsdaily.com/feed/" htmlUrl="https://mexiconewsdaily.com/" />
+      <outline type="rss" text="oem.com.mx - rss" title="oem.com.mx - rss" xmlUrl="https://oem.com.mx/elsoldemexico/rss" />
+      <outline type="rss" text="quequi.com.mx - feed" title="quequi.com.mx - feed" xmlUrl="https://quequi.com.mx/feed/" description="Las noticias más Importantes de Quintana Roo" />
+      <outline type="rss" text="reforma.com - portada - rss - http" title="reforma.com - portada - rss - http" xmlUrl="http://www.reforma.com/rss/portada.xml" htmlUrl="http://reforma.com/" />
+      <outline type="rss" text="reforma.com - portada - rss - https" title="reforma.com - portada - rss - https" xmlUrl="https://www.reforma.com/rss/portada.xml" description="Las �ltimas noticias publicadas m�s relevantes" htmlUrl="https://www.reforma.com/" />
+      <outline type="rss" text="theguardian.com - rss" title="theguardian.com - rss" xmlUrl="https://www.theguardian.com/world/mexico/rss" description="Latest news and features from theguardian.com, the world's leading liberal voice" htmlUrl="https://www.theguardian.com/" />
+      <outline type="rss" text="vanguardia.com.mx - rss" title="vanguardia.com.mx - rss" xmlUrl="https://vanguardia.com.mx/rss.xml" description="Vanguardia" htmlUrl="https://vanguardia.com.mx/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,384 @@
+{
+  "country": {
+    "code": "SGP",
+    "name": "Singapore"
+  },
+  "feed_count": 14,
+  "feeds": [
+    {
+      "id": "https://www.businesstimes.com.sg/rss.xml",
+      "feed_url": "https://www.businesstimes.com.sg/rss.xml",
+      "title": "businesstimes.com.sg - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8395744",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8395744",
+      "title": "channelnewsasia.com - 8395744",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8395838",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8395838",
+      "title": "channelnewsasia.com - 8395838",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8395884",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8395884",
+      "title": "channelnewsasia.com - 8395884",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8395954",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8395954",
+      "title": "channelnewsasia.com - 8395954",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8395986",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8395986",
+      "title": "channelnewsasia.com - 8395986",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.channelnewsasia.com/rssfeeds/8396082",
+      "feed_url": "https://www.channelnewsasia.com/rssfeeds/8396082",
+      "title": "channelnewsasia.com - 8396082",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://mothership.sg/feed/",
+      "feed_url": "https://mothership.sg/feed/",
+      "title": "mothership.sg - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://www.straitstimes.com/news/asia/rss.xml",
+      "feed_url": "https://www.straitstimes.com/news/asia/rss.xml",
+      "title": "straitstimes.com - rss - asia",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.straitstimes.com/news/singapore/rss.xml",
+      "feed_url": "https://www.straitstimes.com/news/singapore/rss.xml",
+      "title": "straitstimes.com - rss - singapore",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.straitstimes.com/news/world/rss.xml",
+      "feed_url": "https://www.straitstimes.com/news/world/rss.xml",
+      "title": "straitstimes.com - rss - world",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.techinasia.com/feed/",
+      "feed_url": "https://www.techinasia.com/feed/",
+      "title": "techinasia.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://theindependent.sg/feed.xml",
+      "feed_url": "https://theindependent.sg/feed.xml",
+      "title": "theindependent.sg - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.tnp.sg/rss.xml",
+      "feed_url": "http://www.tnp.sg/rss.xml",
+      "title": "tnp.sg - rss",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    }
+  ]
+}

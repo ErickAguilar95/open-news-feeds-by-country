@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Argentina (ARG)</title>
+  </head>
+  <body>
+    <outline text="Argentina" title="Argentina">
+      <outline type="rss" text="ambito.com" title="ambito.com" xmlUrl="https://www.ambito.com/rss/pages/home.xml" />
+      <outline type="rss" text="batimes.com.ar - feed" title="batimes.com.ar - feed" xmlUrl="https://www.batimes.com.ar/feed" htmlUrl="https://www.batimes.com.ar/" />
+      <outline type="rss" text="buenosairesherald.com - atom" title="buenosairesherald.com - atom" xmlUrl="https://buenosairesherald.com/feed/atom" htmlUrl="https://buenosairesherald.com/" />
+      <outline type="rss" text="chequeado.com - feed" title="chequeado.com - feed" xmlUrl="https://chequeado.com/feed/" />
+      <outline type="rss" text="clarin.com - economia" title="clarin.com - economia" xmlUrl="https://www.clarin.com/rss/economia/" />
+      <outline type="rss" text="clarin.com - lo-ultimo" title="clarin.com - lo-ultimo" xmlUrl="https://www.clarin.com/rss/lo-ultimo/" htmlUrl="https://www.clarin.com/" />
+      <outline type="rss" text="clarin.com - mundo" title="clarin.com - mundo" xmlUrl="https://www.clarin.com/rss/mundo/" />
+      <outline type="rss" text="clarin.com - politica" title="clarin.com - politica" xmlUrl="https://www.clarin.com/rss/politica/" />
+      <outline type="rss" text="cronista.com" title="cronista.com" xmlUrl="https://www.cronista.com/files/rss/news.xml" htmlUrl="https://www.cronista.com/" />
+      <outline type="rss" text="derechadiario.com.ar" title="derechadiario.com.ar" xmlUrl="https://derechadiario.com.ar/rss/last-posts" htmlUrl="https://derechadiario.com.ar/" />
+      <outline type="rss" text="eldia.com" title="eldia.com" xmlUrl="https://www.eldia.com/.rss" htmlUrl="https://www.eldia.com/" />
+      <outline type="rss" text="eldiarioar.com - rss" title="eldiarioar.com - rss" xmlUrl="https://www.eldiarioar.com/rss/" />
+      <outline type="rss" text="eleconomista.com.ar - feed" title="eleconomista.com.ar - feed" xmlUrl="https://eleconomista.com.ar/ultimas-noticias/feed/" htmlUrl="https://eleconomista.com.ar/" />
+      <outline type="rss" text="elintransigente.com - feed" title="elintransigente.com - feed" xmlUrl="https://elintransigente.com/feed/" htmlUrl="https://elintransigente.com/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="https://feeds.feedburner.com/LaGaceta-General" htmlUrl="http://www.lagaceta.com.ar/" />
+      <outline type="rss" text="infobae.com - rss - outboundfeeds - arc - ?outputType=xml" title="infobae.com - rss - outboundfeeds - arc - ?outputType=xml" xmlUrl="https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="infobae.com - rss - outboundfeeds - arc - https" title="infobae.com - rss - outboundfeeds - arc - https" xmlUrl="https://www.infobae.com/arc/outboundfeeds/rss/" htmlUrl="https://www.infobae.com/" />
+      <outline type="rss" text="lanacion.com.ar - rss" title="lanacion.com.ar - rss" xmlUrl="https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://www.lanacion.com.ar/" />
+      <outline type="rss" text="lapoliticaonline.com" title="lapoliticaonline.com" xmlUrl="https://www.lapoliticaonline.com/files/rss/ultimasnoticias.xml" htmlUrl="https://www.lapoliticaonline.com/" />
+      <outline type="rss" text="lavoz.com.ar - rss" title="lavoz.com.ar - rss" xmlUrl="https://www.lavoz.com.ar/arc/outboundfeeds/feeds/rss/?outputType=xml" htmlUrl="https://www.lavoz.com.ar/" />
+      <outline type="rss" text="ole.com.ar" title="ole.com.ar" xmlUrl="https://www.ole.com.ar/rss/ultimas-noticias" htmlUrl="https://www.ole.com.ar/" />
+      <outline type="rss" text="perfil.com - feed" title="perfil.com - feed" xmlUrl="https://www.perfil.com/feed" htmlUrl="https://www.perfil.com/" />
+    </outline>
+  </body>
+</opml>

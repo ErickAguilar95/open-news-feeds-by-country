@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Côte d'Ivoire (CIV)</title>
+  </head>
+  <body>
+    <outline text="Côte d'Ivoire" title="Côte d'Ivoire">
+      <outline type="rss" text="7info.ci - rss" title="7info.ci - rss" xmlUrl="https://7info.ci/rss" />
+      <outline type="rss" text="afrikmag.com - feed" title="afrikmag.com - feed" xmlUrl="https://www.afrikmag.com/feed/" />
+      <outline type="rss" text="aip.ci - feed" title="aip.ci - feed" xmlUrl="https://www.aip.ci/feed/" />
+      <outline type="rss" text="lebanco.net - feed" title="lebanco.net - feed" xmlUrl="https://lebanco.net/feed" />
+      <outline type="rss" text="linfodrome.com - rss" title="linfodrome.com - rss" xmlUrl="https://www.linfodrome.com/rss" />
+      <outline type="rss" text="rti.info - feed" title="rti.info - feed" xmlUrl="https://www.rti.info/feed" />
+      <outline type="rss" text="yeclo.com - feed" title="yeclo.com - feed" xmlUrl="https://www.yeclo.com/feed" />
+    </outline>
+  </body>
+</opml>

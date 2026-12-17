@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Cameroon (CMR)</title>
+  </head>
+  <body>
+    <outline text="Cameroon" title="Cameroon">
+      <outline type="rss" text="actucameroun.com - feed" title="actucameroun.com - feed" xmlUrl="https://actucameroun.com/feed/" />
+      <outline type="rss" text="afrik.com" title="afrik.com" xmlUrl="http://www.afrik.com/affiliation/backend-foot-pays34.html" htmlUrl="http://www.afrik.com/" />
+      <outline type="rss" text="allafrica.com" title="allafrica.com" xmlUrl="http://allafrica.com/tools/headlines/rdf/cameroon/headlines.rdf" htmlUrl="http://allafrica.com/cameroon/" />
+      <outline type="rss" text="cameroonnewsagency.com - feed" title="cameroonnewsagency.com - feed" xmlUrl="https://cameroonnewsagency.com/feed/" />
+      <outline type="rss" text="datacameroon.com - feed" title="datacameroon.com - feed" xmlUrl="https://datacameroon.com/feed/" />
+      <outline type="rss" text="journalducameroun.com - feed" title="journalducameroun.com - feed" xmlUrl="https://www.journalducameroun.com/feed/" />
+      <outline type="rss" text="lebledparle.com - feed" title="lebledparle.com - feed" xmlUrl="https://www.lebledparle.com/feed" />
+      <outline type="rss" text="mimimefoinfos.com - feed" title="mimimefoinfos.com - feed" xmlUrl="https://mimimefoinfos.com/feed/" />
+    </outline>
+  </body>
+</opml>

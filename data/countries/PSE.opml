@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Palestine (PSE)</title>
+  </head>
+  <body>
+    <outline text="Palestine" title="Palestine">
+      <outline type="rss" text="nablustv.net" title="nablustv.net" xmlUrl="http://www.nablustv.net/xml.asp" htmlUrl="http://nablustv.net/" />
+      <outline type="rss" text="rss.wn.com" title="rss.wn.com" xmlUrl="http://rss.wn.com/English/related-articles/2014/11/29/Timeline_of_violations_against_freedom_of_information_in_Ira/" htmlUrl="http://irarab.com/" />
+    </outline>
+  </body>
+</opml>

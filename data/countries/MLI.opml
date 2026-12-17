@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mali (MLI)</title>
+  </head>
+  <body>
+    <outline text="Mali" title="Mali">
+      <outline type="rss" text="bamada.net - feed" title="bamada.net - feed" xmlUrl="https://bamada.net/feed" />
+      <outline type="rss" text="journaldumali.com - feed" title="journaldumali.com - feed" xmlUrl="https://www.journaldumali.com/feed/" />
+      <outline type="rss" text="journaldumali.com - rss" title="journaldumali.com - rss" xmlUrl="http://www.journaldumali.com/rss/" htmlUrl="http://www.journaldumali.com/" />
+      <outline type="rss" text="maliactu.net - feed" title="maliactu.net - feed" xmlUrl="https://maliactu.net/feed/" />
+      <outline type="rss" text="malijet.com - feed" title="malijet.com - feed" xmlUrl="https://malijet.com/feed" />
+      <outline type="rss" text="sahelien.com - feed" title="sahelien.com - feed" xmlUrl="https://sahelien.com/feed/" />
+      <outline type="rss" text="studiotamani.org - feed" title="studiotamani.org - feed" xmlUrl="https://www.studiotamani.org/feed/" />
+    </outline>
+  </body>
+</opml>

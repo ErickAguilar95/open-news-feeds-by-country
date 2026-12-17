@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Guatemala (GTM)</title>
+  </head>
+  <body>
+    <outline text="Guatemala" title="Guatemala">
+      <outline type="rss" text="agenciaocote.com - feed" title="agenciaocote.com - feed" xmlUrl="https://www.agenciaocote.com/feed/" />
+      <outline type="rss" text="concriterio.gt - feed" title="concriterio.gt - feed" xmlUrl="https://concriterio.gt/feed/" />
+      <outline type="rss" text="emisorasunidas.com - feed" title="emisorasunidas.com - feed" xmlUrl="https://emisorasunidas.com/feed/" />
+      <outline type="rss" text="lahora.gt - feed" title="lahora.gt - feed" xmlUrl="https://lahora.gt/feed/" />
+      <outline type="rss" text="plazapublica.com.gt - rss" title="plazapublica.com.gt - rss" xmlUrl="http://www.plazapublica.com.gt/rss" htmlUrl="http://plazapublica.com.gt/" />
+      <outline type="rss" text="prensacomunitaria.org - feed" title="prensacomunitaria.org - feed" xmlUrl="https://prensacomunitaria.org/feed/" />
+      <outline type="rss" text="prensalibre.com - feed" title="prensalibre.com - feed" xmlUrl="https://www.prensalibre.com/feed/" />
+      <outline type="rss" text="republica.gt - feed" title="republica.gt - feed" xmlUrl="https://republica.gt/feed" />
+    </outline>
+  </body>
+</opml>

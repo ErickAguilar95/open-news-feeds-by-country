@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Israel (ISR)</title>
+  </head>
+  <body>
+    <outline text="Israel" title="Israel">
+      <outline type="rss" text="972mag.com - feed" title="972mag.com - feed" xmlUrl="https://www.972mag.com/feed/" />
+      <outline type="rss" text="en.globes.co.il" title="en.globes.co.il" xmlUrl="https://en.globes.co.il/WebService/Rss/RssFeeder.asmx/FeederNode?iID=942" />
+      <outline type="rss" text="globes.co.il" title="globes.co.il" xmlUrl="http://www.globes.co.il/webservice/rss/rssfeeder.asmx/FeederNode?iID=585" htmlUrl="http://globes.co.il/" />
+      <outline type="rss" text="haaretz.com" title="haaretz.com" xmlUrl="https://www.haaretz.com/srv/haaretz-latest-headlines" />
+      <outline type="rss" text="israelhayom.com - feed" title="israelhayom.com - feed" xmlUrl="https://www.israelhayom.com/feed/" />
+      <outline type="rss" text="israelnationalnews.com - Rss" title="israelnationalnews.com - Rss" xmlUrl="https://www.israelnationalnews.com/Rss.aspx" />
+      <outline type="rss" text="jns.org - feed" title="jns.org - feed" xmlUrl="https://www.jns.org/feed/" />
+      <outline type="rss" text="jpost.com - RssFeedsFrontPage" title="jpost.com - RssFeedsFrontPage" xmlUrl="http://www.jpost.com/RSS/RssFeedsFrontPage.aspx" htmlUrl="http://jpost.com/" />
+      <outline type="rss" text="jpost.com - rssfeedsisraelnews" title="jpost.com - rssfeedsisraelnews" xmlUrl="https://www.jpost.com/rss/rssfeedsisraelnews.aspx" />
+      <outline type="rss" text="maariv.co.il" title="maariv.co.il" xmlUrl="https://www.maariv.co.il/Rss/RssChadashot" />
+      <outline type="rss" text="rcs.mako.co.il" title="rcs.mako.co.il" xmlUrl="http://rcs.mako.co.il/rss/MainSliderRss.xml" htmlUrl="http://mako.co.il/" />
+      <outline type="rss" text="rss.walla.co.il" title="rss.walla.co.il" xmlUrl="https://rss.walla.co.il/feed/1" />
+      <outline type="rss" text="timesofisrael.com - feed" title="timesofisrael.com - feed" xmlUrl="https://www.timesofisrael.com/feed/" />
+      <outline type="rss" text="ynet.co.il" title="ynet.co.il" xmlUrl="https://www.ynet.co.il/Integration/StoryRss2.xml" />
+    </outline>
+  </body>
+</opml>

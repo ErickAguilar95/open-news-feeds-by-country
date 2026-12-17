@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Denmark (DNK)</title>
+  </head>
+  <body>
+    <outline text="Denmark" title="Denmark">
+      <outline type="rss" text="altinget.dk - rss" title="altinget.dk - rss" xmlUrl="https://www.altinget.dk/rss" />
+      <outline type="rss" text="berlingske.dk - rss" title="berlingske.dk - rss" xmlUrl="https://www.berlingske.dk/content/rss" />
+      <outline type="rss" text="borsen.dk - rss - http" title="borsen.dk - rss - http" xmlUrl="http://borsen.dk/rss/" htmlUrl="http://borsen.dk/" />
+      <outline type="rss" text="borsen.dk - rss - https" title="borsen.dk - rss - https" xmlUrl="https://borsen.dk/rss" />
+      <outline type="rss" text="dr.dk - allenyheder" title="dr.dk - allenyheder" xmlUrl="https://www.dr.dk/nyheder/service/feeds/allenyheder" />
+      <outline type="rss" text="dr.dk - indland" title="dr.dk - indland" xmlUrl="https://www.dr.dk/nyheder/service/feeds/indland" />
+      <outline type="rss" text="dr.dk - penge" title="dr.dk - penge" xmlUrl="https://www.dr.dk/nyheder/service/feeds/penge" />
+      <outline type="rss" text="dr.dk - sporten" title="dr.dk - sporten" xmlUrl="https://www.dr.dk/nyheder/service/feeds/sporten" />
+      <outline type="rss" text="dr.dk - udland" title="dr.dk - udland" xmlUrl="https://www.dr.dk/nyheder/service/feeds/udland" />
+      <outline type="rss" text="feeds.jp.dk" title="feeds.jp.dk" xmlUrl="https://feeds.jp.dk/jp/seneste" />
+      <outline type="rss" text="feeds.thelocal.com" title="feeds.thelocal.com" xmlUrl="https://feeds.thelocal.com/rss/builder/dk" />
+      <outline type="rss" text="information.dk - feed" title="information.dk - feed" xmlUrl="https://www.information.dk/feed" />
+      <outline type="rss" text="politiken.dk" title="politiken.dk" xmlUrl="https://politiken.dk/rss/senestenyt.rss" />
+    </outline>
+  </body>
+</opml>

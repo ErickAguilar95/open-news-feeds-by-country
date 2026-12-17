@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Zambia (ZMB)</title>
+  </head>
+  <body>
+    <outline text="Zambia" title="Zambia">
+      <outline type="rss" text="diggers.news - feed" title="diggers.news - feed" xmlUrl="https://diggers.news/feed" />
+      <outline type="rss" text="lusakatimes.com - feed" title="lusakatimes.com - feed" xmlUrl="https://www.lusakatimes.com/feed/" />
+      <outline type="rss" text="mwebantu.com - feed" title="mwebantu.com - feed" xmlUrl="https://www.mwebantu.com/feed/" />
+      <outline type="rss" text="nypost.com - feed" title="nypost.com - feed" xmlUrl="http://nypost.com/feed/" htmlUrl="http://postzambia.com/" />
+      <outline type="rss" text="tumfweko.com - feed" title="tumfweko.com - feed" xmlUrl="http://tumfweko.com/feed/" htmlUrl="http://tumfweko.com/" />
+      <outline type="rss" text="zambiamonitor.com - feed" title="zambiamonitor.com - feed" xmlUrl="https://www.zambiamonitor.com/feed/" />
+      <outline type="rss" text="zambianbusinesstimes.com - feed" title="zambianbusinesstimes.com - feed" xmlUrl="https://zambianbusinesstimes.com/feed/" />
+      <outline type="rss" text="zambianeye.com - feed" title="zambianeye.com - feed" xmlUrl="https://zambianeye.com/feed/" />
+      <outline type="rss" text="zambianobserver.com - feed" title="zambianobserver.com - feed" xmlUrl="https://zambianobserver.com/feed/" />
+    </outline>
+  </body>
+</opml>

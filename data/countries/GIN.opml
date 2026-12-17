@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Guinea (GIN)</title>
+  </head>
+  <body>
+    <outline text="Guinea" title="Guinea">
+      <outline type="rss" text="guinee114.com - feed" title="guinee114.com - feed" xmlUrl="https://guinee114.com/feed/" />
+      <outline type="rss" text="guinee360.com - feed" title="guinee360.com - feed" xmlUrl="https://www.guinee360.com/feed/" />
+      <outline type="rss" text="guinee7.com - feed" title="guinee7.com - feed" xmlUrl="https://www.guinee7.com/feed/" />
+      <outline type="rss" text="guineematin.com - feed - https" title="guineematin.com - feed - https" xmlUrl="https://guineematin.com/feed/" />
+      <outline type="rss" text="guineematin.com - feed - kankan" title="guineematin.com - feed - kankan" xmlUrl="http://guineematin.com/category/ma-region/haute-guinee/kankan/feed/" htmlUrl="http://www.radio-kankan.com/" />
+      <outline type="rss" text="guineenews.org - feed - http" title="guineenews.org - feed - http" xmlUrl="http://guineenews.org/feed/" htmlUrl="http://guineenews.org/" />
+      <outline type="rss" text="guineenews.org - feed - https" title="guineenews.org - feed - https" xmlUrl="https://guineenews.org/feed/" />
+      <outline type="rss" text="mediaguinee.com - feed" title="mediaguinee.com - feed" xmlUrl="https://mediaguinee.com/feed" />
+      <outline type="rss" text="mosaiqueguinee.com - feed" title="mosaiqueguinee.com - feed" xmlUrl="https://mosaiqueguinee.com/feed/" />
+      <outline type="rss" text="rss.wn.com" title="rss.wn.com" xmlUrl="http://rss.wn.com/French/related-articles/2014/12/08/les_personnes_seules_sont_les_plus_touchees/" htmlUrl="http://www.nostalgieguinee.net/" />
+      <outline type="rss" text="visionguinee.info - feed" title="visionguinee.info - feed" xmlUrl="https://www.visionguinee.info/feed/" />
+    </outline>
+  </body>
+</opml>

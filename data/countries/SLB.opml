@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Solomon Islands (SLB)</title>
+  </head>
+  <body>
+    <outline text="Solomon Islands" title="Solomon Islands">
+      <outline type="rss" text="indepthsolomons.com.sb - feed" title="indepthsolomons.com.sb - feed" xmlUrl="https://indepthsolomons.com.sb/feed/" />
+      <outline type="rss" text="sibconline.com.sb - feed" title="sibconline.com.sb - feed" xmlUrl="https://www.sibconline.com.sb/feed/" />
+      <outline type="rss" text="solomons.gov.sb - feed" title="solomons.gov.sb - feed" xmlUrl="https://solomons.gov.sb/feed/" />
+      <outline type="rss" text="solomontimes.com" title="solomontimes.com" xmlUrl="http://www.solomontimes.com/rss/latest-news.xml" htmlUrl="http://www.solomontimes.com/" />
+      <outline type="rss" text="theislandsun.com.sb - feed" title="theislandsun.com.sb - feed" xmlUrl="https://theislandsun.com.sb/feed/" />
+    </outline>
+  </body>
+</opml>

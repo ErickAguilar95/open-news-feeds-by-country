@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Greece (GRC)</title>
+  </head>
+  <body>
+    <outline text="Greece" title="Greece">
+      <outline type="rss" text="efsyn.gr - rss" title="efsyn.gr - rss" xmlUrl="https://www.efsyn.gr/rss.xml" />
+      <outline type="rss" text="ekathimerini.com" title="ekathimerini.com" xmlUrl="https://www.ekathimerini.com/infeeds/rss/nx-rss-feed.xml" />
+      <outline type="rss" text="ertnews.gr - feed" title="ertnews.gr - feed" xmlUrl="https://www.ertnews.gr/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/newsbombgr" htmlUrl="http://newsbomb.gr/" />
+      <outline type="rss" text="greekreporter.com - feed" title="greekreporter.com - feed" xmlUrl="https://greekreporter.com/feed/" />
+      <outline type="rss" text="iefimerida.gr - rss" title="iefimerida.gr - rss" xmlUrl="https://www.iefimerida.gr/rss.xml" />
+      <outline type="rss" text="in.gr - feed" title="in.gr - feed" xmlUrl="https://www.in.gr/feed/" />
+      <outline type="rss" text="kathimerini.gr" title="kathimerini.gr" xmlUrl="https://www.kathimerini.gr/infeeds/rss/nx-rss-feed.xml" />
+      <outline type="rss" text="keeptalkinggreece.com - feed" title="keeptalkinggreece.com - feed" xmlUrl="https://www.keeptalkinggreece.com/feed/" />
+      <outline type="rss" text="megatv.com - rss" title="megatv.com - rss" xmlUrl="http://www.megatv.com/rss.asp?catid=13480&amp;subid=20120" htmlUrl="http://megatv.com/" />
+      <outline type="rss" text="naftemporiki.gr - feed" title="naftemporiki.gr - feed" xmlUrl="https://www.naftemporiki.gr/feed/" />
+      <outline type="rss" text="newsit.gr" title="newsit.gr" xmlUrl="http://www.newsit.gr/rss/artrss.php" htmlUrl="http://newsit.gr/" />
+      <outline type="rss" text="protothema.gr - general" title="protothema.gr - general" xmlUrl="http://www.protothema.gr/rss/news/general/" htmlUrl="http://protothema.gr/" />
+      <outline type="rss" text="protothema.gr - rss" title="protothema.gr - rss" xmlUrl="https://www.protothema.gr/rss/" />
+      <outline type="rss" text="rss.in.gr" title="rss.in.gr" xmlUrl="http://rss.in.gr/Netvolution.Site.Engine.PageHandler.axd?rid=2&amp;pid=250&amp;la=1&amp;si=1" htmlUrl="http://in.gr/" />
+      <outline type="rss" text="skai.gr" title="skai.gr" xmlUrl="http://www.skai.gr/rss/top.aspx" htmlUrl="http://skai.gr/" />
+      <outline type="rss" text="tanea.gr - feed" title="tanea.gr - feed" xmlUrl="https://www.tanea.gr/feed/" />
+      <outline type="rss" text="tovima.gr - feed" title="tovima.gr - feed" xmlUrl="https://www.tovima.gr/feed/" />
+      <outline type="rss" text="tovima.gr - politics" title="tovima.gr - politics" xmlUrl="http://www.tovima.gr/feed/politics/" htmlUrl="http://tovima.gr/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Ethiopia (ETH)</title>
+  </head>
+  <body>
+    <outline text="Ethiopia" title="Ethiopia">
+      <outline type="rss" text="addisfortune.news - feed" title="addisfortune.news - feed" xmlUrl="https://addisfortune.news/feed/" />
+      <outline type="rss" text="amharic.voanews.com" title="amharic.voanews.com" xmlUrl="http://amharic.voanews.com/podcast/" htmlUrl="http://amharic.voanews.com/" />
+      <outline type="rss" text="capitalethiopia.com - feed" title="capitalethiopia.com - feed" xmlUrl="https://www.capitalethiopia.com/feed/" />
+      <outline type="rss" text="ethiopia-insight.com - feed" title="ethiopia-insight.com - feed" xmlUrl="https://www.ethiopia-insight.com/feed/" />
+      <outline type="rss" text="ethiopiaobserver.com - feed" title="ethiopiaobserver.com - feed" xmlUrl="https://www.ethiopiaobserver.com/feed/" />
+      <outline type="rss" text="fanabc.com - feed - english" title="fanabc.com - feed - english" xmlUrl="https://www.fanabc.com/english/feed/" />
+      <outline type="rss" text="fanabc.com - feed - https" title="fanabc.com - feed - https" xmlUrl="https://www.fanabc.com/feed/" />
+      <outline type="rss" text="wazemaradio.com - feed" title="wazemaradio.com - feed" xmlUrl="https://wazemaradio.com/feed/" />
+    </outline>
+  </body>
+</opml>

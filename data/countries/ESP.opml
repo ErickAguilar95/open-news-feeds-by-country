@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Spain (ESP)</title>
+  </head>
+  <body>
+    <outline text="Spain" title="Spain">
+      <outline type="rss" text="20minutos.es - rss" title="20minutos.es - rss" xmlUrl="https://www.20minutos.es/rss/" />
+      <outline type="rss" text="abc.es - deportes" title="abc.es - deportes" xmlUrl="https://www.abc.es/rss/2.0/deportes/" />
+      <outline type="rss" text="abc.es - economia" title="abc.es - economia" xmlUrl="https://www.abc.es/rss/2.0/economia/" />
+      <outline type="rss" text="abc.es - espana" title="abc.es - espana" xmlUrl="https://www.abc.es/rss/2.0/espana/" />
+      <outline type="rss" text="abc.es - internacional" title="abc.es - internacional" xmlUrl="https://www.abc.es/rss/2.0/internacional/" />
+      <outline type="rss" text="abc.es - portada - 2.0" title="abc.es - portada - 2.0" xmlUrl="https://www.abc.es/rss/2.0/portada/" />
+      <outline type="rss" text="abc.es - portada - atom" title="abc.es - portada - atom" xmlUrl="https://www.abc.es/rss/atom/portada/" htmlUrl="https://abc.es/" />
+      <outline type="rss" text="antena3.com" title="antena3.com" xmlUrl="https://www.antena3.com/noticias/rss/4013050.xml" htmlUrl="https://www.antena3.com/" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - cultura" title="e00-elmundo.uecdn.es - cultura" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/cultura.xml" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - economia" title="e00-elmundo.uecdn.es - economia" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/economia.xml" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - espana" title="e00-elmundo.uecdn.es - espana" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - internacional" title="e00-elmundo.uecdn.es - internacional" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - portada - rss - elmundo" title="e00-elmundo.uecdn.es - portada - rss - elmundo" xmlUrl="https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml" />
+      <outline type="rss" text="e00-elmundo.uecdn.es - portada - rss - https" title="e00-elmundo.uecdn.es - portada - rss - https" xmlUrl="https://e00-elmundo.uecdn.es/rss/portada.xml" htmlUrl="https://elmundo.es/" />
+      <outline type="rss" text="e00-expansion.uecdn.es" title="e00-expansion.uecdn.es" xmlUrl="https://e00-expansion.uecdn.es/rss/portada.xml" description="Portada // expansion" htmlUrl="https://expansion.com/" />
+      <outline type="rss" text="e00-marca.uecdn.es" title="e00-marca.uecdn.es" xmlUrl="https://e00-marca.uecdn.es/rss/portada.xml" htmlUrl="https://www.marca.com/" />
+      <outline type="rss" text="efe.com - rss" title="efe.com - rss" xmlUrl="https://www.efe.com/efe/english/4/rss" description="Breaking news from Agencia Efe. Reliable, trustworthy and easy. Information with EFE" />
+      <outline type="rss" text="elcorreo.com" title="elcorreo.com" xmlUrl="https://www.elcorreo.com/rss/atom/portada/" htmlUrl="https://elcorreo.com/" />
+      <outline type="rss" text="eldebate.com" title="eldebate.com" xmlUrl="https://www.eldebate.com/rss/home.xml" htmlUrl="https://www.eldebate.com/" />
+      <outline type="rss" text="eldiario.es - rss - https - https://www.eldiario.es/rss" title="eldiario.es - rss - https - https://www.eldiario.es/rss" xmlUrl="https://www.eldiario.es/rss" htmlUrl="https://www.eldiario.es/" />
+      <outline type="rss" text="eldiario.es - rss - https - https://www.eldiario.es/rss/" title="eldiario.es - rss - https - https://www.eldiario.es/rss/" xmlUrl="https://www.eldiario.es/rss/" description="ElDiario.es - ElDiario.es" />
+      <outline type="rss" text="eleconomista.es" title="eleconomista.es" xmlUrl="https://www.eleconomista.es/rss/rss-seleccion-ee.php" htmlUrl="https://eleconomista.es/" />
+      <outline type="rss" text="elindependiente.com - feed" title="elindependiente.com - feed" xmlUrl="https://www.elindependiente.com/feed/" htmlUrl="https://www.elindependiente.com/" />
+      <outline type="rss" text="elnortedecastilla.es" title="elnortedecastilla.es" xmlUrl="https://www.elnortedecastilla.es/rss/atom/portada/" htmlUrl="https://www.elnortedecastilla.es/" />
+      <outline type="rss" text="elperiodico.com" title="elperiodico.com" xmlUrl="https://www.elperiodico.com/es/rss/rss_portada.xml" description="El Periódico - Todas las noticias de la portada" htmlUrl="https://www.elperiodico.com/" />
+      <outline type="rss" text="epe.es" title="epe.es" xmlUrl="https://www.epe.es/es/rss/rss_portada.xml" htmlUrl="https://www.epe.es/es/rss/listado-rss.shtml" />
+      <outline type="rss" text="europapress.es - rss" title="europapress.es - rss" xmlUrl="https://www.europapress.es/rss/rss.aspx" htmlUrl="https://europapress.es/" />
+      <outline type="rss" text="euroweeklynews.com - feed" title="euroweeklynews.com - feed" xmlUrl="https://www.euroweeklynews.com/feed/" description="Spain News" htmlUrl="https://www.euroweeklynews.com/" />
+      <outline type="rss" text="feeds.elpais.com - portada - cultura" title="feeds.elpais.com - portada - cultura" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/cultura/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - deportes" title="feeds.elpais.com - portada - deportes" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/deportes/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - economia" title="feeds.elpais.com - portada - economia" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - elpais.com" title="feeds.elpais.com - portada - elpais.com" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada" description="Noticias de última hora sobre la actualidad en España y el mundo: política, economía, deportes, cultura, sociedad, tecnología, gente, opinión, viajes, moda, televisión, los blogs y las firmas de EL PAÍS. Además especiales, vídeos, fotos, audios, gráficos, entrevistas, promociones y todos los servicios de EL PAÍS." htmlUrl="https://elpais.com/" />
+      <outline type="rss" text="feeds.elpais.com - portada - english.elpais.com" title="feeds.elpais.com - portada - english.elpais.com" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/english.elpais.com/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - espana" title="feeds.elpais.com - portada - espana" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - internacional" title="feeds.elpais.com - portada - internacional" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - tecnologia" title="feeds.elpais.com - portada - tecnologia" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada" />
+      <outline type="rss" text="feeds.elpais.com - portada - ultimas-noticias" title="feeds.elpais.com - portada - ultimas-noticias" xmlUrl="https://feeds.elpais.com/mrss-s/pages/ep/site/cincodias.elpais.com/section/ultimas-noticias/portada" htmlUrl="https://cincodias.elpais.com/" />
+      <outline type="rss" text="feeds.thelocal.com" title="feeds.thelocal.com" xmlUrl="https://feeds.thelocal.com/rss/es" description="Europe's news in English" htmlUrl="https://feeds.thelocal.com/" />
+      <outline type="rss" text="huffingtonpost.es" title="huffingtonpost.es" xmlUrl="https://www.huffingtonpost.es/feeds/index.xml" htmlUrl="https://www.huffingtonpost.es/" />
+      <outline type="rss" text="laregion.es - rss" title="laregion.es - rss" xmlUrl="https://www.laregion.es/rss/" htmlUrl="https://www.laregion.es/" />
+      <outline type="rss" text="lavanguardia.com - deportes" title="lavanguardia.com - deportes" xmlUrl="https://www.lavanguardia.com/rss/deportes.xml" />
+      <outline type="rss" text="lavanguardia.com - economia" title="lavanguardia.com - economia" xmlUrl="https://www.lavanguardia.com/rss/economia.xml" />
+      <outline type="rss" text="lavanguardia.com - home" title="lavanguardia.com - home" xmlUrl="https://www.lavanguardia.com/rss/home.xml" htmlUrl="https://lavanguardia.com/" />
+      <outline type="rss" text="lavanguardia.com - internacional" title="lavanguardia.com - internacional" xmlUrl="https://www.lavanguardia.com/rss/internacional.xml" />
+      <outline type="rss" text="lavanguardia.com - politica" title="lavanguardia.com - politica" xmlUrl="https://www.lavanguardia.com/rss/politica.xml" />
+      <outline type="rss" text="lavozdegalicia.es" title="lavozdegalicia.es" xmlUrl="https://www.lavozdegalicia.es/index.xml" htmlUrl="https://lavozdegalicia.es/" />
+      <outline type="rss" text="okdiario.com - feed" title="okdiario.com - feed" xmlUrl="https://okdiario.com/feed" htmlUrl="https://okdiario.com/" />
+      <outline type="rss" text="rss.elconfidencial.com" title="rss.elconfidencial.com" xmlUrl="https://rss.elconfidencial.com/espana/" description="España" htmlUrl="https://elconfidencial.com/" />
+    </outline>
+  </body>
+</opml>

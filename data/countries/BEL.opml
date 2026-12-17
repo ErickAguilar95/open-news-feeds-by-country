@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Belgium (BEL)</title>
+  </head>
+  <body>
+    <outline text="Belgium" title="Belgium">
+      <outline type="rss" text="7sur7.be - rss" title="7sur7.be - rss" xmlUrl="https://www.7sur7.be/home/rss.xml" htmlUrl="https://www.7sur7.be/home/rss.xml" />
+      <outline type="rss" text="demorgen.be - rss - in-het-nieuws - https - https://demorgen.be/in-het-nieuws/rss.xml" title="demorgen.be - rss - in-het-nieuws - https - https://demorgen.be/in-het-nieuws/rss.xml" xmlUrl="https://demorgen.be/in-het-nieuws/rss.xml" htmlUrl="https://demorgen.be/" />
+      <outline type="rss" text="demorgen.be - rss - in-het-nieuws - https - https://www.demorgen.be/in-het-nieuws/rss.xml" title="demorgen.be - rss - in-het-nieuws - https - https://www.demorgen.be/in-het-nieuws/rss.xml" xmlUrl="https://www.demorgen.be/in-het-nieuws/rss.xml" />
+      <outline type="rss" text="dhnet.be - rss" title="dhnet.be - rss" xmlUrl="https://www.dhnet.be/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://www.dhnet.be/" />
+      <outline type="rss" text="euractiv.com - feed" title="euractiv.com - feed" xmlUrl="https://www.euractiv.com/feed/" />
+      <outline type="rss" text="hln.be - rss" title="hln.be - rss" xmlUrl="https://www.hln.be/home/rss.xml" htmlUrl="https://www.hln.be/" />
+      <outline type="rss" text="lalibre.be - rss - https" title="lalibre.be - rss - https" xmlUrl="https://www.lalibre.be/rss" htmlUrl="https://www.lalibre.be/" />
+      <outline type="rss" text="lalibre.be - rss - outboundfeeds" title="lalibre.be - rss - outboundfeeds" xmlUrl="https://www.lalibre.be/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="lesoir.be" title="lesoir.be" xmlUrl="https://www.lesoir.be/rss2/2/cible_principale" />
+      <outline type="rss" text="politico.eu - feed" title="politico.eu - feed" xmlUrl="https://www.politico.eu/feed/" />
+      <outline type="rss" text="rss.rtbf.be - highlight_rtbf_info" title="rss.rtbf.be - highlight_rtbf_info" xmlUrl="https://rss.rtbf.be/article/rss/highlight_rtbf_info.xml?source=internal" htmlUrl="https://www.rtbf.be/" />
+      <outline type="rss" text="rss.rtbf.be - highlight_rtbfinfo_info" title="rss.rtbf.be - highlight_rtbfinfo_info" xmlUrl="https://rss.rtbf.be/article/rss/highlight_rtbfinfo_info.xml?source=internal" />
+      <outline type="rss" text="standaard.be - rss" title="standaard.be - rss" xmlUrl="https://www.standaard.be/rss" htmlUrl="https://www.standaard.be/" />
+      <outline type="rss" text="vrt.be - en.rss.articles" title="vrt.be - en.rss.articles" xmlUrl="https://www.vrt.be/vrtnieuws/en.rss.articles.xml" />
+      <outline type="rss" text="vrt.be - nl.rss.articles" title="vrt.be - nl.rss.articles" xmlUrl="https://www.vrt.be/vrtnws/nl.rss.articles.xml" />
+    </outline>
+  </body>
+</opml>

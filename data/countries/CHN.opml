@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: China (CHN)</title>
+  </head>
+  <body>
+    <outline text="China" title="China">
+      <outline type="rss" text="cgtn.com - business" title="cgtn.com - business" xmlUrl="https://www.cgtn.com/subscribe/rss/section/business.xml" />
+      <outline type="rss" text="cgtn.com - china" title="cgtn.com - china" xmlUrl="https://www.cgtn.com/subscribe/rss/section/china.xml" />
+      <outline type="rss" text="cgtn.com - culture" title="cgtn.com - culture" xmlUrl="https://www.cgtn.com/subscribe/rss/section/culture.xml" />
+      <outline type="rss" text="cgtn.com - sports" title="cgtn.com - sports" xmlUrl="https://www.cgtn.com/subscribe/rss/section/sports.xml" />
+      <outline type="rss" text="cgtn.com - world" title="cgtn.com - world" xmlUrl="https://www.cgtn.com/subscribe/rss/section/world.xml" />
+      <outline type="rss" text="ecns.cn - rss" title="ecns.cn - rss" xmlUrl="http://www.ecns.cn/rss/rss.xml" htmlUrl="http://www.ecns.cn/" />
+      <outline type="rss" text="globaltimes.cn" title="globaltimes.cn" xmlUrl="https://www.globaltimes.cn/rss/outbrain.xml" />
+      <outline type="rss" text="pandaily.com - feed" title="pandaily.com - feed" xmlUrl="https://pandaily.com/feed/" />
+      <outline type="rss" text="radii.co - feed" title="radii.co - feed" xmlUrl="https://radii.co/feed" />
+      <outline type="rss" text="scmp.com - feed" title="scmp.com - feed" xmlUrl="https://www.scmp.com/rss/4/feed" htmlUrl="https://www.scmp.com/" />
+      <outline type="rss" text="sixthtone.com - rss" title="sixthtone.com - rss" xmlUrl="https://www.sixthtone.com/rss" />
+      <outline type="rss" text="technode.com - feed" title="technode.com - feed" xmlUrl="https://technode.com/feed/" />
+      <outline type="rss" text="xinhuanet.com - businessrss" title="xinhuanet.com - businessrss" xmlUrl="http://www.xinhuanet.com/english/rss/businessrss.xml" htmlUrl="https://english.news.cn/" />
+      <outline type="rss" text="xinhuanet.com - chinarss" title="xinhuanet.com - chinarss" xmlUrl="http://www.xinhuanet.com/english/rss/chinarss.xml" htmlUrl="https://english.news.cn/" />
+      <outline type="rss" text="xinhuanet.com - scirss" title="xinhuanet.com - scirss" xmlUrl="http://www.xinhuanet.com/english/rss/scirss.xml" htmlUrl="https://english.news.cn/" />
+      <outline type="rss" text="xinhuanet.com - worldrss" title="xinhuanet.com - worldrss" xmlUrl="http://www.xinhuanet.com/english/rss/worldrss.xml" htmlUrl="https://english.news.cn/" />
+    </outline>
+  </body>
+</opml>

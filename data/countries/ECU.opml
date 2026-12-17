@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Ecuador (ECU)</title>
+  </head>
+  <body>
+    <outline text="Ecuador" title="Ecuador">
+      <outline type="rss" text="cronica.com.ec - feed" title="cronica.com.ec - feed" xmlUrl="https://cronica.com.ec/feed/" htmlUrl="https://cronica.com.ec/" />
+      <outline type="rss" text="diariolosandes.com.ec - feed" title="diariolosandes.com.ec - feed" xmlUrl="https://www.diariolosandes.com.ec/feed/" htmlUrl="https://www.diariolosandes.com.ec/" />
+      <outline type="rss" text="ecoamazonico.com - feed" title="ecoamazonico.com - feed" xmlUrl="https://ecoamazonico.com/feed/" htmlUrl="https://ecoamazonico.com/" />
+      <outline type="rss" text="ecuadorchequea.com - feed" title="ecuadorchequea.com - feed" xmlUrl="https://ecuadorchequea.com/feed/" />
+      <outline type="rss" text="ecuadorenvivo.com - feed" title="ecuadorenvivo.com - feed" xmlUrl="https://ecuadorenvivo.com/feed/" htmlUrl="https://ecuadorenvivo.com/" />
+      <outline type="rss" text="ecuavisa.com" title="ecuavisa.com" xmlUrl="https://www.ecuavisa.com/rss/noticias" htmlUrl="https://ecuavisa.com/" />
+      <outline type="rss" text="elamazonico.com - feed" title="elamazonico.com - feed" xmlUrl="https://www.elamazonico.com/portal/feed/" htmlUrl="https://www.elamazonico.com/portal/" />
+      <outline type="rss" text="elcomercio.com - feed" title="elcomercio.com - feed" xmlUrl="https://www.elcomercio.com/feed/" htmlUrl="https://elcomercio.pe/" />
+      <outline type="rss" text="eldiario.ec - feed" title="eldiario.ec - feed" xmlUrl="https://www.eldiario.ec/feed/" />
+      <outline type="rss" text="elheraldo.com.ec - feed" title="elheraldo.com.ec - feed" xmlUrl="https://www.elheraldo.com.ec/feed/" htmlUrl="https://www.elheraldo.com.ec/" />
+      <outline type="rss" text="elmercurio.com.ec - feed" title="elmercurio.com.ec - feed" xmlUrl="https://elmercurio.com.ec/feed/" htmlUrl="https://elmercurio.com.ec/" />
+      <outline type="rss" text="elnorte.ec - feed" title="elnorte.ec - feed" xmlUrl="https://elnorte.ec/feed/" htmlUrl="https://elnorte.ec/" />
+      <outline type="rss" text="eluniverso.com - ecuador" title="eluniverso.com - ecuador" xmlUrl="https://www.eluniverso.com/arc/outboundfeeds/rss-subsection/noticias/ecuador?outputType=xml" htmlUrl="https://eluniverso.com/" />
+      <outline type="rss" text="eluniverso.com - rss" title="eluniverso.com - rss" xmlUrl="https://www.eluniverso.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="futbolecuador.com - rss" title="futbolecuador.com - rss" xmlUrl="https://www.futbolecuador.com/stories/rss" htmlUrl="https://futbolecuador.com/" />
+      <outline type="rss" text="gk.city - feed" title="gk.city - feed" xmlUrl="https://gk.city/feed/" htmlUrl="https://gk.city/" />
+      <outline type="rss" text="lagaceta.com.ec - feed" title="lagaceta.com.ec - feed" xmlUrl="https://lagaceta.com.ec/feed/" htmlUrl="https://lagaceta.com.ec/" />
+      <outline type="rss" text="lanacion.com.ec - feed" title="lanacion.com.ec - feed" xmlUrl="https://lanacion.com.ec/feed/" htmlUrl="https://lanacion.com.ec/" />
+      <outline type="rss" text="laprensa.com.ec - feed" title="laprensa.com.ec - feed" xmlUrl="https://www.laprensa.com.ec/feed/" htmlUrl="https://www.laprensa.com.ec/" />
+      <outline type="rss" text="larepublica.ec - feed" title="larepublica.ec - feed" xmlUrl="https://www.larepublica.ec/feed/" htmlUrl="https://larepublica.ec/" />
+      <outline type="rss" text="manabinoticias.com - feed" title="manabinoticias.com - feed" xmlUrl="https://manabinoticias.com/feed/" htmlUrl="https://manabinoticias.com/" />
+      <outline type="rss" text="notiamazonia.com - feed" title="notiamazonia.com - feed" xmlUrl="https://www.notiamazonia.com/feed/" htmlUrl="https://www.notiamazonia.com/" />
+      <outline type="rss" text="quenoticias.com - feed" title="quenoticias.com - feed" xmlUrl="https://quenoticias.com/feed/" htmlUrl="https://quenoticias.com/" />
+      <outline type="rss" text="studiofutbol.com.ec - feed" title="studiofutbol.com.ec - feed" xmlUrl="https://studiofutbol.com.ec/feed/" htmlUrl="https://studiofutbol.com.ec/" />
+    </outline>
+  </body>
+</opml>

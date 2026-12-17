@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Benin (BEN)</title>
+  </head>
+  <body>
+    <outline text="Benin" title="Benin">
+      <outline type="rss" text="24haubenin.info" title="24haubenin.info" xmlUrl="https://www.24haubenin.info/spip.php?page=backend" />
+      <outline type="rss" text="beninintelligent.com - feed" title="beninintelligent.com - feed" xmlUrl="https://beninintelligent.com/feed" />
+      <outline type="rss" text="beninwebtv.com - feed" title="beninwebtv.com - feed" xmlUrl="https://beninwebtv.com/feed/" />
+      <outline type="rss" text="fraternitebj.info - feed" title="fraternitebj.info - feed" xmlUrl="https://fraternitebj.info/feed" />
+      <outline type="rss" text="lanouvelletribune.info - feed" title="lanouvelletribune.info - feed" xmlUrl="https://lanouvelletribune.info/feed/" />
+      <outline type="rss" text="matinlibre.com - feed" title="matinlibre.com - feed" xmlUrl="https://www.matinlibre.com/feed" />
+      <outline type="rss" text="mediaf.org" title="mediaf.org" xmlUrl="http://mediaf.org/?feed=rss2&amp;tag=charles-honvoh-adjinakou" htmlUrl="http://www.journal-adjinakou-benin.info/" />
+    </outline>
+  </body>
+</opml>

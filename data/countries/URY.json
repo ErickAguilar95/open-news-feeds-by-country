@@ -1,0 +1,453 @@
+{
+  "country": {
+    "code": "URY",
+    "name": "Uruguay"
+  },
+  "feed_count": 12,
+  "feeds": [
+    {
+      "id": "https://brecha.com.uy/feed/",
+      "feed_url": "https://brecha.com.uy/feed/",
+      "title": "brecha.com.uy - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.elobservador.com.uy/rss/pages/ultimo-momento.xml",
+      "feed_url": "https://www.elobservador.com.uy/rss/pages/ultimo-momento.xml",
+      "title": "elobservador.com.uy",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "spa",
+          "name": "Spanish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.elpais.com.uy/rss",
+      "feed_url": "https://www.elpais.com.uy/rss",
+      "title": "elpais.com.uy - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/advertisingTypeMultiple",
+        "item/advertisingTypeMultiple/item",
+        "item/articleSlug",
+        "item/author",
+        "item/category",
+        "item/categorySlug",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/imageCaption",
+        "item/link",
+        "item/parentCategorySlug",
+        "item/paywallType",
+        "item/pubDate",
+        "item/shareToRrss",
+        "item/slashComments",
+        "item/subTitle",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://elpopular.uy/feed/",
+      "feed_url": "https://elpopular.uy/feed/",
+      "title": "elpopular.uy - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "es",
+          "name": "Spanish"
+        }
+      ]
+    },
+    {
+      "id": "https://en.mercopress.com/rss/",
+      "feed_url": "https://en.mercopress.com/rss/",
+      "title": "en.mercopress.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://ladiaria.com.uy/feeds/articulos",
+      "feed_url": "https://ladiaria.com.uy/feeds/articulos",
+      "title": "ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/image:image",
+        "item/image:image/image:loc",
+        "item/image:image/image:title",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "es",
+          "name": "Spanish"
+        }
+      ]
+    },
+    {
+      "id": "https://ladiaria.com.uy/feeds/articulos/",
+      "feed_url": "https://ladiaria.com.uy/feeds/articulos/",
+      "title": "ladiaria.com.uy - articulos - feeds - https - https://ladiaria.com.uy/feeds/articulos/",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/image:image",
+        "item/image:image/image:loc",
+        "item/image:image/image:title",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.montevideo.com.uy/anxml.aspx?58",
+      "feed_url": "https://www.montevideo.com.uy/anxml.aspx?58",
+      "title": "montevideo.com.uy - anxml - ?58",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.montevideo.com.uy/anxml.aspx?59",
+      "feed_url": "https://www.montevideo.com.uy/anxml.aspx?59",
+      "title": "montevideo.com.uy - anxml - ?59",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.subrayado.com.uy/rss/pages/home.xml",
+      "feed_url": "https://www.subrayado.com.uy/rss/pages/home.xml",
+      "title": "subrayado.com.uy",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "spa",
+          "name": "Spanish"
+        }
+      ]
+    },
+    {
+      "id": "https://www.teledoce.com/feed/",
+      "feed_url": "https://www.teledoce.com/feed/",
+      "title": "teledoce.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.xn--lamaana-7za.uy/feed/",
+      "feed_url": "https://www.xn--lamaana-7za.uy/feed/",
+      "title": "xn--lamaana-7za.uy - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "es",
+          "name": "Spanish"
+        }
+      ]
+    }
+  ]
+}

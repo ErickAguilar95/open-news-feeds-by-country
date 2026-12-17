@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Sudan (SDN)</title>
+  </head>
+  <body>
+    <outline text="Sudan" title="Sudan">
+      <outline type="rss" text="3ayin.com - feed" title="3ayin.com - feed" xmlUrl="https://3ayin.com/en/feed/" />
+      <outline type="rss" text="bajnews.net - feed" title="bajnews.net - feed" xmlUrl="https://www.bajnews.net/feed" />
+      <outline type="rss" text="dabangasudan.org - feed - ar" title="dabangasudan.org - feed - ar" xmlUrl="https://www.dabangasudan.org/ar/feed" />
+      <outline type="rss" text="dabangasudan.org - feed - en" title="dabangasudan.org - feed - en" xmlUrl="https://www.dabangasudan.org/en/feed" />
+      <outline type="rss" text="sudanile.com - feed" title="sudanile.com - feed" xmlUrl="https://sudanile.com/feed/" />
+      <outline type="rss" text="sudantribune.net - feed" title="sudantribune.net - feed" xmlUrl="https://sudantribune.net/feed/" />
+    </outline>
+  </body>
+</opml>

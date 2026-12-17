@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Eswatini (SWZ)</title>
+  </head>
+  <body>
+    <outline text="Eswatini" title="Eswatini">
+      <outline type="rss" text="eswatinipositivenews.online - feed" title="eswatinipositivenews.online - feed" xmlUrl="https://eswatinipositivenews.online/feed/" />
+      <outline type="rss" text="times.co.sz - rss" title="times.co.sz - rss" xmlUrl="http://www.times.co.sz/rss" />
+    </outline>
+  </body>
+</opml>

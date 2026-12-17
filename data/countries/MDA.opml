@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Moldova (MDA)</title>
+  </head>
+  <body>
+    <outline text="Moldova" title="Moldova">
+      <outline type="rss" text="moldova.org - feed" title="moldova.org - feed" xmlUrl="https://www.moldova.org/feed/" />
+      <outline type="rss" text="moldova1.md - rss" title="moldova1.md - rss" xmlUrl="https://moldova1.md/rss" htmlUrl="https://moldova1.md/" />
+      <outline type="rss" text="newsmaker.md - feed" title="newsmaker.md - feed" xmlUrl="https://newsmaker.md/feed/" />
+      <outline type="rss" text="noi.md - feed" title="noi.md - feed" xmlUrl="http://www.noi.md/ru/feed" htmlUrl="http://noi.md/" />
+      <outline type="rss" text="point.md" title="point.md" xmlUrl="http://point.md/ru/rss/novosti/" htmlUrl="http://point.md/" />
+      <outline type="rss" text="radiomoldova.md - rss" title="radiomoldova.md - rss" xmlUrl="https://radiomoldova.md/rss" />
+      <outline type="rss" text="realitatea.md - feed" title="realitatea.md - feed" xmlUrl="https://realitatea.md/feed/" />
+      <outline type="rss" text="timpul.md - rss" title="timpul.md - rss" xmlUrl="http://www.timpul.md/rss" htmlUrl="http://timpul.md/" />
+      <outline type="rss" text="tv8.md - feed" title="tv8.md - feed" xmlUrl="https://tv8.md/feed" />
+      <outline type="rss" text="zdg.md - atom" title="zdg.md - atom" xmlUrl="https://www.zdg.md/feed/atom/" htmlUrl="https://www.zdg.md/" />
+      <outline type="rss" text="zdg.md - feed" title="zdg.md - feed" xmlUrl="https://www.zdg.md/feed/" />
+    </outline>
+  </body>
+</opml>

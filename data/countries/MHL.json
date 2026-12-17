@@ -1,0 +1,42 @@
+{
+  "country": {
+    "code": "MHL",
+    "name": "Marshall Islands"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "https://marshallislandsjournal.com/feed/",
+      "feed_url": "https://marshallislandsjournal.com/feed/",
+      "title": "marshallislandsjournal.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title",
+        "item/{com-wordpress:feed-additions:1}post-id"
+      ],
+      "languages": []
+    }
+  ]
+}

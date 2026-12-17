@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: French Guiana (GUF)</title>
+  </head>
+  <body>
+    <outline text="French Guiana" title="French Guiana">
+      <outline type="rss" text="guyaweb.com" title="guyaweb.com" xmlUrl="http://www.guyaweb.com/flux-agenda/" htmlUrl="http://www.guyaweb.com/" />
+    </outline>
+  </body>
+</opml>

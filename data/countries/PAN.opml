@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Panama (PAN)</title>
+  </head>
+  <body>
+    <outline text="Panama" title="Panama">
+      <outline type="rss" text="critica.com.pa - rss" title="critica.com.pa - rss" xmlUrl="https://www.critica.com.pa/rss.xml" />
+      <outline type="rss" text="destinopanama.com.pa - feed" title="destinopanama.com.pa - feed" xmlUrl="https://www.destinopanama.com.pa/feed" />
+      <outline type="rss" text="odditysoftware.com" title="odditysoftware.com" xmlUrl="http://www.odditysoftware.com/database_feed_Central+America+Geocode+Data.htm" htmlUrl="http://centralamericadata.com/" />
+      <outline type="rss" text="panamaamerica.com.pa - rss" title="panamaamerica.com.pa - rss" xmlUrl="https://www.panamaamerica.com.pa/rss.xml" />
+      <outline type="rss" text="prensa.com - rss" title="prensa.com - rss" xmlUrl="https://www.prensa.com/arc/outboundfeeds/rss/?outputType=xml" />
+    </outline>
+  </body>
+</opml>

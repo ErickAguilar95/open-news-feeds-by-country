@@ -1,0 +1,22 @@
+{
+  "country": {
+    "code": "VIR",
+    "name": "U.S. Virgin Islands"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://bvinews.com/new/feed/",
+      "feed_url": "http://bvinews.com/new/feed/",
+      "title": "bvinews.com - feed",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    }
+  ]
+}

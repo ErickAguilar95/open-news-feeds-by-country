@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Iraq (IRQ)</title>
+  </head>
+  <body>
+    <outline text="Iraq" title="Iraq">
+      <outline type="rss" text="ahewar.org" title="ahewar.org" xmlUrl="http://www.ahewar.org/rss/default.asp?lt=7" htmlUrl="http://ahewar.org/" />
+      <outline type="rss" text="almadapaper.net - rss" title="almadapaper.net - rss" xmlUrl="https://almadapaper.net/rss" />
+      <outline type="rss" text="baghdadtoday.news - rss" title="baghdadtoday.news - rss" xmlUrl="https://baghdadtoday.news/rss" />
+      <outline type="rss" text="iraq-businessnews.com - feed" title="iraq-businessnews.com - feed" xmlUrl="https://www.iraq-businessnews.com/feed/" />
+      <outline type="rss" text="iraqinews.com - feed" title="iraqinews.com - feed" xmlUrl="https://www.iraqinews.com/feed/" />
+      <outline type="rss" text="kurdistan24.net - rss" title="kurdistan24.net - rss" xmlUrl="https://www.kurdistan24.net/en/rss.xml" />
+      <outline type="rss" text="ultrairaq.ultrasawt.com - rss" title="ultrairaq.ultrasawt.com - rss" xmlUrl="https://ultrairaq.ultrasawt.com/rss" />
+    </outline>
+  </body>
+</opml>

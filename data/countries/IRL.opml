@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Ireland (IRL)</title>
+  </head>
+  <body>
+    <outline text="Ireland" title="Ireland">
+      <outline type="rss" text="donegaldaily.com - feed" title="donegaldaily.com - feed" xmlUrl="http://www.donegaldaily.com/feed/" htmlUrl="http://donegaldaily.com/" />
+      <outline type="rss" text="feeds.breakingnews.ie - bnbusiness" title="feeds.breakingnews.ie - bnbusiness" xmlUrl="https://feeds.breakingnews.ie/bnbusiness" />
+      <outline type="rss" text="feeds.breakingnews.ie - bndiscover" title="feeds.breakingnews.ie - bndiscover" xmlUrl="http://feeds.breakingnews.ie/bndiscover" />
+      <outline type="rss" text="feeds.breakingnews.ie - bnireland - ?format=xml" title="feeds.breakingnews.ie - bnireland - ?format=xml" xmlUrl="http://feeds.breakingnews.ie/bnireland?format=xml" htmlUrl="http://breakingnews.ie/" />
+      <outline type="rss" text="feeds.breakingnews.ie - bnireland - http" title="feeds.breakingnews.ie - bnireland - http" xmlUrl="http://feeds.breakingnews.ie/bnireland" />
+      <outline type="rss" text="feeds.breakingnews.ie - bntopstories" title="feeds.breakingnews.ie - bntopstories" xmlUrl="https://feeds.breakingnews.ie/bntopstories" description="Ireland's premier breaking news website providing up to the minute news and sports reports. With e-mail news releases following breaking stories throughout the day." htmlUrl="https://feeds.breakingnews.ie/" />
+      <outline type="rss" text="feeds.breakingnews.ie - bnworld" title="feeds.breakingnews.ie - bnworld" xmlUrl="http://feeds.breakingnews.ie/bnworld" />
+      <outline type="rss" text="feeds.feedburner.com - ietopstories" title="feeds.feedburner.com - ietopstories" xmlUrl="https://feeds.feedburner.com/ietopstories" description="Ireland's premier breaking news website providing up to the minute news and sports reports. With e-mail news releases following breaking stories throughout the day." htmlUrl="https://www.irishexaminer.com/" />
+      <outline type="rss" text="feeds.feedburner.com - IrishCentral" title="feeds.feedburner.com - IrishCentral" xmlUrl="https://feeds.feedburner.com/IrishCentral" description="Whether you are looking for Irish news, Irish entertainment, Irish sport, Irish culture or Irish celebrities - IrishCentral.com is the best daily source for everything Irish." />
+      <outline type="rss" text="highlandradio.com - feed" title="highlandradio.com - feed" xmlUrl="http://www.highlandradio.com/feed/" htmlUrl="http://highlandradio.com/" />
+      <outline type="rss" text="independent.ie - rss - https" title="independent.ie - rss - https" xmlUrl="https://www.independent.ie/rss" />
+      <outline type="rss" text="independent.ie - rss - irish-news" title="independent.ie - rss - irish-news" xmlUrl="http://www.independent.ie/irish-news/rss" htmlUrl="http://independent.ie/" />
+      <outline type="rss" text="irishcentral.com" title="irishcentral.com" xmlUrl="http://www.irishcentral.com/templates/section_feed_content_abstract.rss?section=/news/politics" htmlUrl="http://irishcentral.com/" />
+      <outline type="rss" text="irishexaminer.com" title="irishexaminer.com" xmlUrl="https://www.irishexaminer.com/feed/35-top_news.xml" />
+      <outline type="rss" text="irishmirror.ie" title="irishmirror.ie" xmlUrl="https://www.irishmirror.ie/?service=rss" description="Rss feed from Irish Mirror" htmlUrl="https://www.irishmirror.ie/" />
+      <outline type="rss" text="rte.ie - rss - feeds - ?index=/entertainment/" title="rte.ie - rss - feeds - ?index=/entertainment/" xmlUrl="https://www.rte.ie/feeds/rss/?index=/entertainment/" />
+      <outline type="rss" text="rte.ie - rss - feeds - ?index=/news/" title="rte.ie - rss - feeds - ?index=/news/" xmlUrl="https://www.rte.ie/feeds/rss/?index=/news/" />
+      <outline type="rss" text="rte.ie - rss - feeds - ?index=/news/business/" title="rte.ie - rss - feeds - ?index=/news/business/" xmlUrl="https://www.rte.ie/feeds/rss/?index=/news/business/" />
+      <outline type="rss" text="rte.ie - rss - feeds - ?index=/sport/" title="rte.ie - rss - feeds - ?index=/sport/" xmlUrl="https://www.rte.ie/feeds/rss/?index=/sport/" />
+      <outline type="rss" text="the42.ie - feed" title="the42.ie - feed" xmlUrl="https://www.the42.ie/feed/" description="Ireland's Internet Newspaper" htmlUrl="https://www.the42.ie/" />
+      <outline type="rss" text="thejournal.ie - feed - http" title="thejournal.ie - feed - http" xmlUrl="http://www.thejournal.ie/feed/" htmlUrl="http://thejournal.ie/" />
+      <outline type="rss" text="thejournal.ie - feed - https" title="thejournal.ie - feed - https" xmlUrl="https://www.thejournal.ie/feed/" description="Ireland's Internet Newspaper" htmlUrl="https://www.thejournal.ie/" />
+    </outline>
+  </body>
+</opml>

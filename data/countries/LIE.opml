@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Liechtenstein (LIE)</title>
+  </head>
+  <body>
+    <outline text="Liechtenstein" title="Liechtenstein">
+      <outline type="rss" text="lie-zeit.li - feed" title="lie-zeit.li - feed" xmlUrl="https://www.lie-zeit.li/feed/" />
+    </outline>
+  </body>
+</opml>

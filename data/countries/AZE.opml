@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Azerbaijan (AZE)</title>
+  </head>
+  <body>
+    <outline text="Azerbaijan" title="Azerbaijan">
+      <outline type="rss" text="apa.az - rss" title="apa.az - rss" xmlUrl="https://apa.az/rss" />
+      <outline type="rss" text="azadliq.org" title="azadliq.org" xmlUrl="http://www.azadliq.org/api/aororegtor" htmlUrl="http://azadliq.org/" />
+      <outline type="rss" text="caliber.az - rss" title="caliber.az - rss" xmlUrl="https://caliber.az/rss.xml" />
+      <outline type="rss" text="en.trend.az - index - feeds - http" title="en.trend.az - index - feeds - http" xmlUrl="http://en.trend.az/feeds/index.rss" htmlUrl="http://trend.az/" />
+      <outline type="rss" text="en.trend.az - index - feeds - https" title="en.trend.az - index - feeds - https" xmlUrl="https://en.trend.az/feeds/index.rss" />
+      <outline type="rss" text="haqqin.az - rss" title="haqqin.az - rss" xmlUrl="https://haqqin.az/rss" />
+      <outline type="rss" text="minval.az - rss" title="minval.az - rss" xmlUrl="https://minval.az/rss" />
+      <outline type="rss" text="modern.az - rss" title="modern.az - rss" xmlUrl="https://modern.az/rss" />
+      <outline type="rss" text="news.az - rss" title="news.az - rss" xmlUrl="https://news.az/rss.xml" />
+      <outline type="rss" text="news.day.az - all - rss - http" title="news.day.az - all - rss - http" xmlUrl="http://news.day.az/rss/all.rss" htmlUrl="http://day.az/" />
+      <outline type="rss" text="news.day.az - all - rss - https" title="news.day.az - all - rss - https" xmlUrl="https://news.day.az/rss/all.rss" />
+      <outline type="rss" text="news.milli.az - rss" title="news.milli.az - rss" xmlUrl="http://news.milli.az/rss/" htmlUrl="http://milli.az/" />
+      <outline type="rss" text="qafqazinfo.az - rss" title="qafqazinfo.az - rss" xmlUrl="https://qafqazinfo.az/rss" />
+      <outline type="rss" text="report.az - rss - en" title="report.az - rss - en" xmlUrl="https://report.az/en/rss/" />
+      <outline type="rss" text="report.az - rss - https" title="report.az - rss - https" xmlUrl="https://report.az/rss/" />
+      <outline type="rss" text="vesti.az - rss" title="vesti.az - rss" xmlUrl="https://vesti.az/rss" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Morocco (MAR)</title>
+  </head>
+  <body>
+    <outline text="Morocco" title="Morocco">
+      <outline type="rss" text="barlamane.com - feed" title="barlamane.com - feed" xmlUrl="https://www.barlamane.com/feed/" />
+      <outline type="rss" text="challenge.ma - feed" title="challenge.ma - feed" xmlUrl="https://www.challenge.ma/feed/" />
+      <outline type="rss" text="elbotola.com" title="elbotola.com" xmlUrl="http://www.elbotola.com/feeds/" htmlUrl="http://www.elbotola.com/" />
+      <outline type="rss" text="en.hespress.com - feed" title="en.hespress.com - feed" xmlUrl="https://en.hespress.com/feed" />
+      <outline type="rss" text="fr.hespress.com - feed" title="fr.hespress.com - feed" xmlUrl="https://fr.hespress.com/feed" />
+      <outline type="rss" text="fr.le360.ma - rss" title="fr.le360.ma - rss" xmlUrl="https://fr.le360.ma/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="hespress.com - feed" title="hespress.com - feed" xmlUrl="https://www.hespress.com/feed" />
+      <outline type="rss" text="hespress.com - index" title="hespress.com - index" xmlUrl="http://www.hespress.com/feed/index.rss" htmlUrl="http://www.hespress.com/" />
+      <outline type="rss" text="hihi2.com - feed" title="hihi2.com - feed" xmlUrl="http://hihi2.com/feed" htmlUrl="http://www.hihi2.com/" />
+      <outline type="rss" text="ledesk.ma - feed" title="ledesk.ma - feed" xmlUrl="https://ledesk.ma/feed/" />
+      <outline type="rss" text="lesiteinfo.com - feed" title="lesiteinfo.com - feed" xmlUrl="https://www.lesiteinfo.com/feed/" />
+      <outline type="rss" text="medias24.com - feed" title="medias24.com - feed" xmlUrl="https://medias24.com/feed/" />
+      <outline type="rss" text="telquel.ma - feed" title="telquel.ma - feed" xmlUrl="https://telquel.ma/feed" />
+      <outline type="rss" text="yabiladi.com - rss - ?url=rubrik/" title="yabiladi.com - rss - ?url=rubrik/" xmlUrl="http://www.yabiladi.com/rss/?url=rubrik/" htmlUrl="http://www.yabiladi.com/" />
+      <outline type="rss" text="yabiladi.com - rss - https" title="yabiladi.com - rss - https" xmlUrl="https://www.yabiladi.com/rss" />
+    </outline>
+  </body>
+</opml>

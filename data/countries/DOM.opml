@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Dominican Republic (DOM)</title>
+  </head>
+  <body>
+    <outline text="Dominican Republic" title="Dominican Republic">
+      <outline type="rss" text="acento.com - feed" title="acento.com - feed" xmlUrl="http://acento.com/feed/" htmlUrl="http://acento.com.do/" />
+      <outline type="rss" text="almomento.net - feed" title="almomento.net - feed" xmlUrl="http://almomento.net/feed/" htmlUrl="http://almomento.net/" />
+      <outline type="rss" text="cdn.com.do - feed" title="cdn.com.do - feed" xmlUrl="https://cdn.com.do/feed/" />
+      <outline type="rss" text="diariolibre.com" title="diariolibre.com" xmlUrl="https://www.diariolibre.com/rss/portada.xml" />
+      <outline type="rss" text="dominicantoday.com - feed" title="dominicantoday.com - feed" xmlUrl="https://dominicantoday.com/feed/" />
+      <outline type="rss" text="eldia.com.do - feed" title="eldia.com.do - feed" xmlUrl="https://eldia.com.do/feed/" />
+      <outline type="rss" text="eldinero.com.do - feed" title="eldinero.com.do - feed" xmlUrl="https://eldinero.com.do/feed/" />
+      <outline type="rss" text="elnuevodiario.com.do - feed" title="elnuevodiario.com.do - feed" xmlUrl="https://elnuevodiario.com.do/feed/" />
+      <outline type="rss" text="gentetuya.com - feed" title="gentetuya.com - feed" xmlUrl="http://www.gentetuya.com/feed/" htmlUrl="http://gentetuya.com/" />
+      <outline type="rss" text="n.com.do - feed" title="n.com.do - feed" xmlUrl="https://n.com.do/feed/" />
+      <outline type="rss" text="noticiassin.com - feed" title="noticiassin.com - feed" xmlUrl="https://noticiassin.com/feed/" />
+      <outline type="rss" text="remolacha.net - feed" title="remolacha.net - feed" xmlUrl="http://remolacha.net/feed/" htmlUrl="http://remolacha.net/" />
+    </outline>
+  </body>
+</opml>

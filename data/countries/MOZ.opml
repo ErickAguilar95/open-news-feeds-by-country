@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mozambique (MOZ)</title>
+  </head>
+  <body>
+    <outline text="Mozambique" title="Mozambique">
+      <outline type="rss" text="canal.co.mz - feed" title="canal.co.mz - feed" xmlUrl="https://canal.co.mz/feed" />
+      <outline type="rss" text="cartamz.com - feed" title="cartamz.com - feed" xmlUrl="https://cartamz.com/feed" />
+      <outline type="rss" text="clubofmozambique.com - feed" title="clubofmozambique.com - feed" xmlUrl="https://clubofmozambique.com/feed/" />
+      <outline type="rss" text="evidencias.co.mz - feed" title="evidencias.co.mz - feed" xmlUrl="https://evidencias.co.mz/feed/" />
+      <outline type="rss" text="ikweli.co.mz - feed" title="ikweli.co.mz - feed" xmlUrl="https://ikweli.co.mz/feed" />
+      <outline type="rss" text="jornalnoticias.co.mz - feed" title="jornalnoticias.co.mz - feed" xmlUrl="https://www.jornalnoticias.co.mz/feed/" />
+      <outline type="rss" text="opais.co.mz - feed" title="opais.co.mz - feed" xmlUrl="https://opais.co.mz/feed/" />
+      <outline type="rss" text="zitamar.com - feed" title="zitamar.com - feed" xmlUrl="https://www.zitamar.com/feed/" />
+    </outline>
+  </body>
+</opml>

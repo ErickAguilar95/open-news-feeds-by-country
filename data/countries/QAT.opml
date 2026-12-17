@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Qatar (QAT)</title>
+  </head>
+  <body>
+    <outline text="Qatar" title="Qatar">
+      <outline type="rss" text="al-sharq.com" title="al-sharq.com" xmlUrl="https://al-sharq.com/rss/latestNews" />
+      <outline type="rss" text="alarab.qa" title="alarab.qa" xmlUrl="https://alarab.qa/rss/latestNews" />
+      <outline type="rss" text="aljazeera.com" title="aljazeera.com" xmlUrl="http://www.aljazeera.com/xml/rss/all.xml" />
+      <outline type="rss" text="aljazeera.net" title="aljazeera.net" xmlUrl="https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9" />
+      <outline type="rss" text="dohanews.co - feed" title="dohanews.co - feed" xmlUrl="https://dohanews.co/feed/" />
+      <outline type="rss" text="gulf-times.com - 2" title="gulf-times.com - 2" xmlUrl="https://www.gulf-times.com/rssFeed/2" />
+      <outline type="rss" text="gulf-times.com - 3" title="gulf-times.com - 3" xmlUrl="https://www.gulf-times.com/rssFeed/3" />
+      <outline type="rss" text="gulf-times.com - 6" title="gulf-times.com - 6" xmlUrl="https://www.gulf-times.com/rssFeed/6" />
+      <outline type="rss" text="gulf-times.com - 8" title="gulf-times.com - 8" xmlUrl="https://www.gulf-times.com/rssFeed/8" />
+      <outline type="rss" text="gulf-times.com - 9" title="gulf-times.com - 9" xmlUrl="https://www.gulf-times.com/rssFeed/9" />
+      <outline type="rss" text="lusailnews.net" title="lusailnews.net" xmlUrl="https://www.lusailnews.net/rss/latestNews" />
+      <outline type="rss" text="qatar-tribune.com - 0" title="qatar-tribune.com - 0" xmlUrl="https://www.qatar-tribune.com/rssFeed/0" />
+      <outline type="rss" text="qatar-tribune.com - 63" title="qatar-tribune.com - 63" xmlUrl="https://www.qatar-tribune.com/rssFeed/63" />
+    </outline>
+  </body>
+</opml>

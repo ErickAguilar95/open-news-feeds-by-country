@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Belize (BLZ)</title>
+  </head>
+  <body>
+    <outline text="Belize" title="Belize">
+      <outline type="rss" text="amandala.com.bz - feed - news - http" title="amandala.com.bz - feed - news - http" xmlUrl="http://amandala.com.bz/news/feed/" htmlUrl="http://amandala.com.bz/" />
+      <outline type="rss" text="amandala.com.bz - feed - news - https" title="amandala.com.bz - feed - news - https" xmlUrl="https://amandala.com.bz/news/feed/" />
+      <outline type="rss" text="ambergristoday.com - feed" title="ambergristoday.com - feed" xmlUrl="https://www.ambergristoday.com/feed" />
+      <outline type="rss" text="breakingbelizenews.com - feed" title="breakingbelizenews.com - feed" xmlUrl="https://www.breakingbelizenews.com/feed/" />
+      <outline type="rss" text="edition.channel5belize.com" title="edition.channel5belize.com" xmlUrl="http://edition.channel5belize.com/OYE/?feed=rss2&amp;tag=love" htmlUrl="http://channel5belize.com/" />
+      <outline type="rss" text="hollywoodreporter.com - feed" title="hollywoodreporter.com - feed" xmlUrl="http://www.hollywoodreporter.com/taxonomy/term/59/0/feed" htmlUrl="http://www.reporter.bz/" />
+      <outline type="rss" text="lovefm.com - feed" title="lovefm.com - feed" xmlUrl="https://lovefm.com/feed/" />
+      <outline type="rss" text="sanpedrosun.com - feed" title="sanpedrosun.com - feed" xmlUrl="https://www.sanpedrosun.com/feed/" />
+    </outline>
+  </body>
+</opml>

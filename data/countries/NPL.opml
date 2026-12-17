@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Nepal (NPL)</title>
+  </head>
+  <body>
+    <outline text="Nepal" title="Nepal">
+      <outline type="rss" text="english.khabarhub.com - feed" title="english.khabarhub.com - feed" xmlUrl="https://english.khabarhub.com/feed/" />
+      <outline type="rss" text="english.onlinekhabar.com - feed" title="english.onlinekhabar.com - feed" xmlUrl="https://english.onlinekhabar.com/feed" />
+      <outline type="rss" text="himalkhabar.com - feed" title="himalkhabar.com - feed" xmlUrl="https://www.himalkhabar.com/feed" />
+      <outline type="rss" text="nepalitimes.com - feed" title="nepalitimes.com - feed" xmlUrl="https://nepalitimes.com/feed" />
+      <outline type="rss" text="newsofnepal.com - feed" title="newsofnepal.com - feed" xmlUrl="http://www.newsofnepal.com/new/feed" htmlUrl="http://newsofnepal.com/" />
+      <outline type="rss" text="onlinekhabar.com - feed - http" title="onlinekhabar.com - feed - http" xmlUrl="http://www.onlinekhabar.com/feed/" htmlUrl="http://onlinekhabar.com/" />
+      <outline type="rss" text="onlinekhabar.com - feed - https" title="onlinekhabar.com - feed - https" xmlUrl="https://www.onlinekhabar.com/feed" />
+      <outline type="rss" text="ratopati.com - feed" title="ratopati.com - feed" xmlUrl="https://ratopati.com/feed" />
+      <outline type="rss" text="risingnepaldaily.com - rss" title="risingnepaldaily.com - rss" xmlUrl="https://risingnepaldaily.com/rss" />
+      <outline type="rss" text="setopati.com - feed" title="setopati.com - feed" xmlUrl="https://www.setopati.com/feed" />
+    </outline>
+  </body>
+</opml>

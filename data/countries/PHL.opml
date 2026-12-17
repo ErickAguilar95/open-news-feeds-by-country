@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Philippines (PHL)</title>
+  </head>
+  <body>
+    <outline text="Philippines" title="Philippines">
+      <outline type="rss" text="bicolstandard.com" title="bicolstandard.com" xmlUrl="http://www.bicolstandard.com/feeds/posts/default?alt=rss" description="Bicol newspaper published and edited in Naga City, Philippines | We publish advertisements, announcements, and legal and judicial notices." />
+      <outline type="rss" text="business.inquirer.net - feed" title="business.inquirer.net - feed" xmlUrl="https://business.inquirer.net/feed" />
+      <outline type="rss" text="businessmirror.com.ph - feed" title="businessmirror.com.ph - feed" xmlUrl="https://businessmirror.com.ph/feed/" description="A broader look at today’s business" />
+      <outline type="rss" text="bworldonline.com - feed" title="bworldonline.com - feed" xmlUrl="https://www.bworldonline.com/feed/" description="The most trusted source of Philippine business news and analysis" />
+      <outline type="rss" text="currentph.com - feed" title="currentph.com - feed" xmlUrl="https://currentph.com/feed/" description="Latest Philippine Breaking News and Stories" />
+      <outline type="rss" text="data.gmanetwork.com - feed" title="data.gmanetwork.com - feed" xmlUrl="https://data.gmanetwork.com/gno/rss/news/feed.xml" />
+      <outline type="rss" text="data.gmanews.tv - feed" title="data.gmanews.tv - feed" xmlUrl="https://data.gmanews.tv/gno/rss/news/feed.xml" description="GMA News Online RSS Feed - News Section" htmlUrl="https://data.gmanews.tv/" />
+      <outline type="rss" text="eaglenews.ph - feed" title="eaglenews.ph - feed" xmlUrl="https://www.eaglenews.ph/feed/" description="Breaking News, Latest Philippines Headlines, World, Entertainment, Politics, Weather &amp; Video News" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/Techpinas" description="Sharing Specs and Beyond to Help Build a Tech-Informed, Tech-Empowered Nation. TechPinas is a Proudly-Filipino Technology Blog created and led by Mark Milan Macanas." />
+      <outline type="rss" text="inquirer.net - fullfeed - http" title="inquirer.net - fullfeed - http" xmlUrl="http://www.inquirer.net/fullfeed" htmlUrl="http://inquirer.net/" />
+      <outline type="rss" text="inquirer.net - fullfeed - https" title="inquirer.net - fullfeed - https" xmlUrl="https://www.inquirer.net/fullfeed" description="Philippine News for Filipinos" htmlUrl="https://www.inquirer.net/" />
+      <outline type="rss" text="interaksyon.com - feed" title="interaksyon.com - feed" xmlUrl="https://www.interaksyon.com/feed/" description="Philippines news features and explanatory reports." htmlUrl="https://www.interaksyon.com/" />
+      <outline type="rss" text="interaksyon.com - rss" title="interaksyon.com - rss" xmlUrl="http://www.interaksyon.com/rss" htmlUrl="http://interaksyon.com/" />
+      <outline type="rss" text="manilastandard.net" title="manilastandard.net" xmlUrl="https://manilastandard.net/feed/all" description="Manila Standard | Defining The News" />
+      <outline type="rss" text="manilatimes.net - feed" title="manilatimes.net - feed" xmlUrl="https://www.manilatimes.net/news/feed/" />
+      <outline type="rss" text="newsinfo.inquirer.net - feed" title="newsinfo.inquirer.net - feed" xmlUrl="https://newsinfo.inquirer.net/feed" />
+      <outline type="rss" text="philnews.xyz" title="philnews.xyz" xmlUrl="https://www.philnews.xyz/feeds/posts/default?alt=rss" description="Voice Against Biased Media" />
+      <outline type="rss" text="philstar.com - business" title="philstar.com - business" xmlUrl="https://www.philstar.com/rss/business" />
+      <outline type="rss" text="philstar.com - entertainment" title="philstar.com - entertainment" xmlUrl="http://www.philstar.com/rss/entertainment" htmlUrl="http://philstar.com/" />
+      <outline type="rss" text="philstar.com - headlines" title="philstar.com - headlines" xmlUrl="https://www.philstar.com/rss/headlines" description="Philippine News for the Filipino Global Community" htmlUrl="https://www.philstar.com/" />
+      <outline type="rss" text="pia.gov.ph - feed" title="pia.gov.ph - feed" xmlUrl="https://pia.gov.ph/news/feed.rss" description="Latest news and updates from Philippine Information Agency." />
+      <outline type="rss" text="rappler.com - feed" title="rappler.com - feed" xmlUrl="https://www.rappler.com/feed/" />
+      <outline type="rss" text="tempo.com.ph - feed" title="tempo.com.ph - feed" xmlUrl="http://tempo.com.ph/feed/" description="Tempo - News in a Flash" />
+      <outline type="rss" text="tonite.abante.com.ph - feed" title="tonite.abante.com.ph - feed" xmlUrl="https://tonite.abante.com.ph/feed/" description="Mabilis sa Balita" htmlUrl="https://tonite.abante.com.ph/" />
+      <outline type="rss" text="topgear.com.ph" title="topgear.com.ph" xmlUrl="https://www.topgear.com.ph/feed/rss1" description="The Philippines best online source of info on cars and the automotive industry." htmlUrl="https://www.topgear.com.ph/" />
+      <outline type="rss" text="unbox.ph - feed" title="unbox.ph - feed" xmlUrl="https://www.unbox.ph/feed/" description="Taking Awesome Out of the Box" htmlUrl="https://www.unbox.ph/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Australia (AUS)</title>
+  </head>
+  <body>
+    <outline text="Australia" title="Australia">
+      <outline type="rss" text="abc.net.au - rss - 1948" title="abc.net.au - rss - 1948" xmlUrl="https://www.abc.net.au/news/feed/1948/rss.xml" htmlUrl="https://www.abc.net.au/" />
+      <outline type="rss" text="abc.net.au - rss - 46182" title="abc.net.au - rss - 46182" xmlUrl="http://www.abc.net.au/news/feed/46182/rss.xml" htmlUrl="http://abc.net.au/" />
+      <outline type="rss" text="brisbanetimes.com.au - feed" title="brisbanetimes.com.au - feed" xmlUrl="https://www.brisbanetimes.com.au/rss/feed.xml" description="The top News headlines from The Brisbane Times. For all the news, visit https://www.brisbanetimes.com.au/" htmlUrl="https://www.brisbanetimes.com.au/" />
+      <outline type="rss" text="brisbanetimes.com.au - top" title="brisbanetimes.com.au - top" xmlUrl="http://www.brisbanetimes.com.au/rssheadlines/top.xml" htmlUrl="http://brisbanetimes.com.au/" />
+      <outline type="rss" text="businessnews.com.au" title="businessnews.com.au" xmlUrl="https://www.businessnews.com.au/rssfeed/latest.rss" description="Latest news headlines from Business News." htmlUrl="https://www.businessnews.com.au/" />
+      <outline type="rss" text="canberratimes.com.au - rss" title="canberratimes.com.au - rss" xmlUrl="https://www.canberratimes.com.au/rss.xml" description="Latest Canberra news, sport, football and business news from The Canberra Times." htmlUrl="https://www.canberratimes.com.au/" />
+      <outline type="rss" text="couriermail.com.au - rss" title="couriermail.com.au - rss" xmlUrl="https://www.couriermail.com.au/rss" description="Breaking News Headlines for Brisbane and Queensland | Courier Mail" />
+      <outline type="rss" text="dailytelegraph.com.au - rss" title="dailytelegraph.com.au - rss" xmlUrl="https://www.dailytelegraph.com.au/news/breaking-news/rss" description="We're for Sydney" />
+      <outline type="rss" text="feeds.feedburner.com - IndependentAustralia" title="feeds.feedburner.com - IndependentAustralia" xmlUrl="http://feeds.feedburner.com/IndependentAustralia" description="Independent Australia News" />
+      <outline type="rss" text="feeds.feedburner.com - rCTl" title="feeds.feedburner.com - rCTl" xmlUrl="https://feeds.feedburner.com/com/rCTl" description="On politics, media, business, the environment and life" />
+      <outline type="rss" text="heraldsun.com.au - rss" title="heraldsun.com.au - rss" xmlUrl="https://www.heraldsun.com.au/news/breaking-news/rss" description="Breaking News from Melbourne and Victoria | Herald Sun" />
+      <outline type="rss" text="indaily.com.au - feed" title="indaily.com.au - feed" xmlUrl="https://indaily.com.au/feed/" />
+      <outline type="rss" text="michaelwest.com.au - feed" title="michaelwest.com.au - feed" xmlUrl="https://www.michaelwest.com.au/feed/" description="Investigative Journalism" htmlUrl="https://www.michaelwest.com.au/" />
+      <outline type="rss" text="perthnow.com.au - feed" title="perthnow.com.au - feed" xmlUrl="https://www.perthnow.com.au/news/feed" description="PerthNow news" htmlUrl="https://www.perthnow.com.au/" />
+      <outline type="rss" text="rssfeeds.9news.com" title="rssfeeds.9news.com" xmlUrl="http://rssfeeds.9news.com/kusa/home&amp;x=1" description="KUSA Rss Feed" />
+      <outline type="rss" text="smh.com.au - afl" title="smh.com.au - afl" xmlUrl="https://www.smh.com.au/rss/sport/afl.xml" />
+      <outline type="rss" text="smh.com.au - business" title="smh.com.au - business" xmlUrl="https://www.smh.com.au/rss/business.xml" />
+      <outline type="rss" text="smh.com.au - environment" title="smh.com.au - environment" xmlUrl="https://www.smh.com.au/rss/environment.xml" />
+      <outline type="rss" text="smh.com.au - federal" title="smh.com.au - federal" xmlUrl="https://www.smh.com.au/rss/politics/federal.xml" />
+      <outline type="rss" text="smh.com.au - feed" title="smh.com.au - feed" xmlUrl="https://www.smh.com.au/rss/feed.xml" description="The top News headlines from The Sydney Morning Herald. For all the news, visit https://www.smh.com.au" htmlUrl="https://www.smh.com.au/" />
+      <outline type="rss" text="smh.com.au - lifestyle" title="smh.com.au - lifestyle" xmlUrl="https://www.smh.com.au/rss/lifestyle.xml" />
+      <outline type="rss" text="smh.com.au - national" title="smh.com.au - national" xmlUrl="https://www.smh.com.au/rss/national.xml" />
+      <outline type="rss" text="smh.com.au - nrl" title="smh.com.au - nrl" xmlUrl="https://www.smh.com.au/rss/sport/nrl.xml" />
+      <outline type="rss" text="smh.com.au - nsw" title="smh.com.au - nsw" xmlUrl="https://www.smh.com.au/rss/national/nsw.xml" />
+      <outline type="rss" text="smh.com.au - rugby-union" title="smh.com.au - rugby-union" xmlUrl="https://www.smh.com.au/rss/sport/rugby-union.xml" />
+      <outline type="rss" text="smh.com.au - sport" title="smh.com.au - sport" xmlUrl="https://www.smh.com.au/rss/sport.xml" />
+      <outline type="rss" text="smh.com.au - technology" title="smh.com.au - technology" xmlUrl="https://www.smh.com.au/rss/technology.xml" />
+      <outline type="rss" text="smh.com.au - world" title="smh.com.au - world" xmlUrl="https://www.smh.com.au/rss/world.xml" />
+      <outline type="rss" text="theage.com.au - feed" title="theage.com.au - feed" xmlUrl="https://www.theage.com.au/rss/feed.xml" description="The top News headlines from The Age. For all the news, visit https://www.theage.com.au/" htmlUrl="https://www.theage.com.au/" />
+      <outline type="rss" text="theage.com.au - top" title="theage.com.au - top" xmlUrl="http://www.theage.com.au/rssheadlines/top.xml" htmlUrl="http://theage.com.au/" />
+      <outline type="rss" text="themercury.com.au - rss" title="themercury.com.au - rss" xmlUrl="https://www.themercury.com.au/rss" description="Latest Hobart and Tasmania News | The Mercury" />
+    </outline>
+  </body>
+</opml>

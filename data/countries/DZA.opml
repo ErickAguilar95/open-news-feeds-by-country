@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Algeria (DZA)</title>
+  </head>
+  <body>
+    <outline text="Algeria" title="Algeria">
+      <outline type="rss" text="algerie-eco.com - feed" title="algerie-eco.com - feed" xmlUrl="https://www.algerie-eco.com/feed/" />
+      <outline type="rss" text="algerie360.com - feed - http" title="algerie360.com - feed - http" xmlUrl="http://www.algerie360.com/feed/" htmlUrl="http://www.algerie360.com/" />
+      <outline type="rss" text="algerie360.com - feed - https" title="algerie360.com - feed - https" xmlUrl="https://www.algerie360.com/feed/" />
+      <outline type="rss" text="algeriepatriotique.com - feed" title="algeriepatriotique.com - feed" xmlUrl="https://www.algeriepatriotique.com/feed/" />
+      <outline type="rss" text="djelfa.info" title="djelfa.info" xmlUrl="http://www.djelfa.info/vb/external.php?type=RSS2" htmlUrl="http://www.djelfa.info/" />
+      <outline type="rss" text="dzfoot.com - feed" title="dzfoot.com - feed" xmlUrl="http://www.dzfoot.com/feed" htmlUrl="http://www.dzfoot.com/" />
+      <outline type="rss" text="echoroukonline.com - feed" title="echoroukonline.com - feed" xmlUrl="https://www.echoroukonline.com/feed" />
+      <outline type="rss" text="elkhadra.com - feed" title="elkhadra.com - feed" xmlUrl="http://elkhadra.com/fr/feed/" htmlUrl="http://www.elkhadra.com/" />
+      <outline type="rss" text="ennaharonline.com - feed" title="ennaharonline.com - feed" xmlUrl="https://www.ennaharonline.com/feed/" />
+      <outline type="rss" text="lematindalgerie.com - feed" title="lematindalgerie.com - feed" xmlUrl="https://www.lematindalgerie.com/feed/" />
+      <outline type="rss" text="observalgerie.com - feed" title="observalgerie.com - feed" xmlUrl="https://www.observalgerie.com/feed/" />
+      <outline type="rss" text="tsa-algerie.com - feed - http" title="tsa-algerie.com - feed - http" xmlUrl="http://www.tsa-algerie.com/feed/" htmlUrl="http://www.tsa-algerie.com/" />
+      <outline type="rss" text="tsa-algerie.com - feed - https" title="tsa-algerie.com - feed - https" xmlUrl="https://www.tsa-algerie.com/feed/" />
+    </outline>
+  </body>
+</opml>

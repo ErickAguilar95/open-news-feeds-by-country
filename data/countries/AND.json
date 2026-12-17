@@ -1,0 +1,119 @@
+{
+  "country": {
+    "code": "AND",
+    "name": "Andorra"
+  },
+  "feed_count": 3,
+  "feeds": [
+    {
+      "id": "http://www.bondia.ad/rss.xml",
+      "feed_url": "http://www.bondia.ad/rss.xml",
+      "title": "bondia.ad - rss - http",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "ca",
+          "name": "Catalan"
+        }
+      ]
+    },
+    {
+      "id": "https://www.bondia.ad/rss.xml",
+      "feed_url": "https://www.bondia.ad/rss.xml",
+      "title": "bondia.ad - rss - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.fotomac.com.tr/rss/anasayfa.xml",
+      "feed_url": "http://www.fotomac.com.tr/rss/anasayfa.xml",
+      "title": "fotomac.com.tr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "tr",
+          "name": "Turkish"
+        }
+      ]
+    }
+  ]
+}

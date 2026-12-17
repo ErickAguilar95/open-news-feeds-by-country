@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: South Africa (ZAF)</title>
+  </head>
+  <body>
+    <outline text="South Africa" title="South Africa">
+      <outline type="rss" text="api.axios.com - feed" title="api.axios.com - feed" xmlUrl="https://api.axios.com/feed/" description="Axios" htmlUrl="https://api.axios.com/" />
+      <outline type="rss" text="channel24.pk - feed" title="channel24.pk - feed" xmlUrl="http://www.channel24.pk/feed/" htmlUrl="http://www.channel24.co.za/" />
+      <outline type="rss" text="citizen.co.za - feed - https - https://citizen.co.za/feed/" title="citizen.co.za - feed - https - https://citizen.co.za/feed/" xmlUrl="https://citizen.co.za/feed/" description="More News Your Way" htmlUrl="https://citizen.co.za/" />
+      <outline type="rss" text="citizen.co.za - feed - https - https://www.citizen.co.za/feed/" title="citizen.co.za - feed - https - https://www.citizen.co.za/feed/" xmlUrl="https://www.citizen.co.za/feed/" />
+      <outline type="rss" text="dailymaverick.co.za" title="dailymaverick.co.za" xmlUrl="https://www.dailymaverick.co.za/dmrss/" description="Defend Truth" htmlUrl="https://www.dailymaverick.co.za/" />
+      <outline type="rss" text="feeds.news24.com - rss" title="feeds.news24.com - rss" xmlUrl="http://feeds.news24.com/articles/news24/TopStories/rss" />
+      <outline type="rss" text="iol.co.za - rss" title="iol.co.za - rss" xmlUrl="https://www.iol.co.za/rss" />
+      <outline type="rss" text="maroelamedia.co.za - feed" title="maroelamedia.co.za - feed" xmlUrl="https://maroelamedia.co.za/feed/" />
+      <outline type="rss" text="moneyweb.co.za - feed" title="moneyweb.co.za - feed" xmlUrl="https://www.moneyweb.co.za/feed/" description="Business, Financial and Investment news and tools" htmlUrl="https://www.moneyweb.co.za/" />
+      <outline type="rss" text="rss.iol.io" title="rss.iol.io" xmlUrl="http://rss.iol.io/iol/news" description="IOL Section Feed from Independent Media (South Africa)." htmlUrl="http://rss.iol.io/" />
+      <outline type="rss" text="rss.nytimes.com" title="rss.nytimes.com" xmlUrl="http://rss.nytimes.com/services/xml/rss/nyt/Business.xml" htmlUrl="http://www.bdlive.co.za/" />
+      <outline type="rss" text="techcentral.co.za - feed - https - https://techcentral.co.za/feed" title="techcentral.co.za - feed - https - https://techcentral.co.za/feed" xmlUrl="https://techcentral.co.za/feed" description="South Africa's best technology journalism" htmlUrl="https://techcentral.co.za/" />
+      <outline type="rss" text="techcentral.co.za - feed - https - https://techcentral.co.za/feed/" title="techcentral.co.za - feed - https - https://techcentral.co.za/feed/" xmlUrl="https://techcentral.co.za/feed/" />
+      <outline type="rss" text="thesouthafrican.com - feed" title="thesouthafrican.com - feed" xmlUrl="https://www.thesouthafrican.com/feed/" description="South Africa News" htmlUrl="https://www.thesouthafrican.com/" />
+    </outline>
+  </body>
+</opml>

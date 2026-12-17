@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Madagascar (MDG)</title>
+  </head>
+  <body>
+    <outline text="Madagascar" title="Madagascar">
+      <outline type="rss" text="2424.mg - feed" title="2424.mg - feed" xmlUrl="https://www.2424.mg/feed/" />
+      <outline type="rss" text="madagascar-tribune.com - spip - ?page=backend - http" title="madagascar-tribune.com - spip - ?page=backend - http" xmlUrl="http://www.madagascar-tribune.com/spip.php?page=backend" htmlUrl="http://madagascar-tribune.com/" />
+      <outline type="rss" text="madagascar-tribune.com - spip - ?page=backend - https" title="madagascar-tribune.com - spip - ?page=backend - https" xmlUrl="https://www.madagascar-tribune.com/spip.php?page=backend" />
+      <outline type="rss" text="midi-madagasikara.mg - feed" title="midi-madagasikara.mg - feed" xmlUrl="https://midi-madagasikara.mg/feed/" />
+      <outline type="rss" text="newsmada.com - feed - actualites" title="newsmada.com - feed - actualites" xmlUrl="http://www.newsmada.com/rubriques/actualites/feed/" htmlUrl="http://newsmada.com/" />
+      <outline type="rss" text="newsmada.com - feed - https" title="newsmada.com - feed - https" xmlUrl="https://newsmada.com/feed/" />
+      <outline type="rss" text="newsmada.com - feed - les-nouvelles" title="newsmada.com - feed - les-nouvelles" xmlUrl="https://www.newsmada.com/category/les-nouvelles/feed/" />
+    </outline>
+  </body>
+</opml>

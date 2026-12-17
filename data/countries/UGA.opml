@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Uganda (UGA)</title>
+  </head>
+  <body>
+    <outline text="Uganda" title="Uganda">
+      <outline type="rss" text="ceo.co.ug - feed" title="ceo.co.ug - feed" xmlUrl="https://www.ceo.co.ug/feed/" />
+      <outline type="rss" text="eagle.co.ug - feed" title="eagle.co.ug - feed" xmlUrl="https://eagle.co.ug/feed" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/Bigeyeug" htmlUrl="http://www.bigeye.ug/" />
+      <outline type="rss" text="independent.co.ug - feed" title="independent.co.ug - feed" xmlUrl="https://www.independent.co.ug/feed/" />
+      <outline type="rss" text="nilepost.co.ug - feed" title="nilepost.co.ug - feed" xmlUrl="https://nilepost.co.ug/feed/" />
+      <outline type="rss" text="observer.ug - feed" title="observer.ug - feed" xmlUrl="https://observer.ug/feed" />
+      <outline type="rss" text="redpepper.co.ug - feed" title="redpepper.co.ug - feed" xmlUrl="https://redpepper.co.ug/feed/" />
+      <outline type="rss" text="softpower.ug - feed" title="softpower.ug - feed" xmlUrl="https://www.softpower.ug/feed/" />
+      <outline type="rss" text="watchdoguganda.com - feed" title="watchdoguganda.com - feed" xmlUrl="https://www.watchdoguganda.com/feed/" />
+    </outline>
+  </body>
+</opml>

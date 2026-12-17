@@ -1,0 +1,2224 @@
+{
+  "country": {
+    "code": "DEU",
+    "name": "Germany"
+  },
+  "feed_count": 63,
+  "feeds": [
+    {
+      "id": "http://www.abendblatt.de/?service=Rss",
+      "feed_url": "http://www.abendblatt.de/?service=Rss",
+      "title": "abendblatt.de",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dcterms:accessRights",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "http://www.faz.net/rss/aktuell/",
+      "feed_url": "http://www.faz.net/rss/aktuell/",
+      "title": "faz.net - aktuell - rss - http",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/",
+      "feed_url": "https://www.faz.net/rss/aktuell/",
+      "title": "faz.net - aktuell - rss - https",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/feuilleton/",
+      "feed_url": "https://www.faz.net/rss/aktuell/feuilleton/",
+      "title": "faz.net - feuilleton",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/politik/",
+      "feed_url": "https://www.faz.net/rss/aktuell/politik/",
+      "title": "faz.net - politik",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/sport/",
+      "feed_url": "https://www.faz.net/rss/aktuell/sport/",
+      "title": "faz.net - sport",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/wirtschaft/",
+      "feed_url": "https://www.faz.net/rss/aktuell/wirtschaft/",
+      "title": "faz.net - wirtschaft",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.faz.net/rss/aktuell/wissen/",
+      "feed_url": "https://www.faz.net/rss/aktuell/wissen/",
+      "title": "faz.net - wissen",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+      "feed_url": "http://www.handelsblatt.com/contentexport/feed/schlagzeilen",
+      "title": "handelsblatt.com - schlagzeilen",
+      "article_fields": {
+        "categories": [
+          "item/category",
+          "item/media:category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:category",
+        "item/media:credit",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.handelsblatt.com/contentexport/feed/top-themen",
+      "feed_url": "https://www.handelsblatt.com/contentexport/feed/top-themen",
+      "title": "handelsblatt.com - top-themen",
+      "article_fields": {
+        "categories": [
+          "item/media:category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:category",
+        "item/media:credit",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.heise.de/rss/heise-atom.xml",
+      "feed_url": "https://www.heise.de/rss/heise-atom.xml",
+      "title": "heise.de - heise-atom",
+      "article_fields": {
+        "content": [
+          "entry/{http://www.w3.org/2005/Atom}content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}content",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.heise.de/rss/heise-top-atom.xml",
+      "feed_url": "https://www.heise.de/rss/heise-top-atom.xml",
+      "title": "heise.de - heise-top-atom",
+      "article_fields": {
+        "content": [
+          "entry/{http://www.w3.org/2005/Atom}content"
+        ],
+        "published_date": [
+          "entry/{http://www.w3.org/2005/Atom}published"
+        ],
+        "summary": [
+          "entry/{http://www.w3.org/2005/Atom}summary"
+        ],
+        "title": [
+          "entry/{http://www.w3.org/2005/Atom}title"
+        ],
+        "updated_date": [
+          "entry/{http://www.w3.org/2005/Atom}updated"
+        ],
+        "url": [
+          "entry/{http://www.w3.org/2005/Atom}link/@href"
+        ]
+      },
+      "article_nodes": [
+        "entry/{http://www.w3.org/2005/Atom}author",
+        "entry/{http://www.w3.org/2005/Atom}author/{http://www.w3.org/2005/Atom}name",
+        "entry/{http://www.w3.org/2005/Atom}content",
+        "entry/{http://www.w3.org/2005/Atom}id",
+        "entry/{http://www.w3.org/2005/Atom}link",
+        "entry/{http://www.w3.org/2005/Atom}published",
+        "entry/{http://www.w3.org/2005/Atom}summary",
+        "entry/{http://www.w3.org/2005/Atom}title",
+        "entry/{http://www.w3.org/2005/Atom}updated"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.n-tv.de/rss",
+      "feed_url": "https://www.n-tv.de/rss",
+      "title": "n-tv.de - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://newsfeed.zeit.de/digital/index",
+      "feed_url": "https://newsfeed.zeit.de/digital/index",
+      "title": "newsfeed.zeit.de - index - digital",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://newsfeed.zeit.de/gesellschaft/index",
+      "feed_url": "https://newsfeed.zeit.de/gesellschaft/index",
+      "title": "newsfeed.zeit.de - index - gesellschaft",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://newsfeed.zeit.de/index",
+      "feed_url": "http://newsfeed.zeit.de/index",
+      "title": "newsfeed.zeit.de - index - http",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://newsfeed.zeit.de/index",
+      "feed_url": "https://newsfeed.zeit.de/index",
+      "title": "newsfeed.zeit.de - index - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://newsfeed.zeit.de/politik/index",
+      "feed_url": "https://newsfeed.zeit.de/politik/index",
+      "title": "newsfeed.zeit.de - index - politik",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://newsfeed.zeit.de/sport/index",
+      "feed_url": "https://newsfeed.zeit.de/sport/index",
+      "title": "newsfeed.zeit.de - index - sport",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://newsfeed.zeit.de/wirtschaft/index",
+      "feed_url": "https://newsfeed.zeit.de/wirtschaft/index",
+      "title": "newsfeed.zeit.de - index - wirtschaft",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.rp-online.de/feed.rss",
+      "feed_url": "http://www.rp-online.de/feed.rss",
+      "title": "rp-online.de - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/gera:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/gera:description",
+        "item/gera:imageAlt",
+        "item/gera:imageUrl",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-de-all",
+      "feed_url": "https://rss.dw.com/rdf/rss-de-all",
+      "title": "rss.dw.com - rss-de-all",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:additionalImage",
+        "item/dwsyn:additionalImage/dwsyn:imageDesc",
+        "item/dwsyn:additionalImage/dwsyn:imageHeight",
+        "item/dwsyn:additionalImage/dwsyn:imageURL",
+        "item/dwsyn:additionalImage/dwsyn:imageWidth",
+        "item/dwsyn:additionalImages",
+        "item/dwsyn:additionalImages/rdf:Seq",
+        "item/dwsyn:additionalImages/rdf:Seq/rdf:li",
+        "item/dwsyn:contentID",
+        "item/dwsyn:image",
+        "item/dwsyn:image/dwsyn:imageDesc",
+        "item/dwsyn:image/dwsyn:imageHeight",
+        "item/dwsyn:image/dwsyn:imageURL",
+        "item/dwsyn:image/dwsyn:imageWidth",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-all",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-all",
+      "title": "rss.dw.com - rss-en-all",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-bus",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-bus",
+      "title": "rss.dw.com - rss-en-bus",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-cul",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-cul",
+      "title": "rss.dw.com - rss-en-cul",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-eu",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-eu",
+      "title": "rss.dw.com - rss-en-eu",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-ger",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-ger",
+      "title": "rss.dw.com - rss-en-ger",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-sports",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-sports",
+      "title": "rss.dw.com - rss-en-sports",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-top",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-top",
+      "title": "rss.dw.com - rss-en-top",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.dw.com/rdf/rss-en-world",
+      "feed_url": "https://rss.dw.com/rdf/rss-en-world",
+      "title": "rss.dw.com - rss-en-world",
+      "article_fields": {
+        "summary": [
+          "item/{http://purl.org/rss/1.0/}description"
+        ],
+        "title": [
+          "item/{http://purl.org/rss/1.0/}title"
+        ],
+        "url": [
+          "item/{http://purl.org/rss/1.0/}link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:date",
+        "item/dc:language",
+        "item/dc:subject",
+        "item/dwsyn:contentID",
+        "item/{http://purl.org/rss/1.0/}description",
+        "item/{http://purl.org/rss/1.0/}link",
+        "item/{http://purl.org/rss/1.0/}title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.sueddeutsche.de/rss/Kultur",
+      "feed_url": "https://rss.sueddeutsche.de/rss/Kultur",
+      "title": "rss.sueddeutsche.de - Kultur",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.sueddeutsche.de/rss/Politik",
+      "feed_url": "https://rss.sueddeutsche.de/rss/Politik",
+      "title": "rss.sueddeutsche.de - Politik",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.sueddeutsche.de/rss/Sport",
+      "feed_url": "https://rss.sueddeutsche.de/rss/Sport",
+      "title": "rss.sueddeutsche.de - Sport",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.sueddeutsche.de/rss/Topthemen",
+      "feed_url": "https://rss.sueddeutsche.de/rss/Topthemen",
+      "title": "rss.sueddeutsche.de - Topthemen",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://rss.sueddeutsche.de/rss/Wirtschaft",
+      "feed_url": "http://rss.sueddeutsche.de/rss/Wirtschaft",
+      "title": "rss.sueddeutsche.de - Wirtschaft - rss - http",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://rss.sueddeutsche.de/rss/Wirtschaft",
+      "feed_url": "https://rss.sueddeutsche.de/rss/Wirtschaft",
+      "title": "rss.sueddeutsche.de - Wirtschaft - rss - https",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:publisher",
+        "item/dcterms:abstract",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/ausland/index.rss",
+      "feed_url": "https://www.spiegel.de/ausland/index.rss",
+      "title": "spiegel.de - index - ausland",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.spiegel.de/international/business/index.rss",
+      "feed_url": "http://www.spiegel.de/international/business/index.rss",
+      "title": "spiegel.de - index - business",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.spiegel.de/international/europe/index.rss",
+      "feed_url": "http://www.spiegel.de/international/europe/index.rss",
+      "title": "spiegel.de - index - europe",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.spiegel.de/international/germany/index.rss",
+      "feed_url": "http://www.spiegel.de/international/germany/index.rss",
+      "title": "spiegel.de - index - germany",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/international/index.rss",
+      "feed_url": "https://www.spiegel.de/international/index.rss",
+      "title": "spiegel.de - index - international",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/kultur/index.rss",
+      "feed_url": "https://www.spiegel.de/kultur/index.rss",
+      "title": "spiegel.de - index - kultur",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/netzwelt/index.rss",
+      "feed_url": "https://www.spiegel.de/netzwelt/index.rss",
+      "title": "spiegel.de - index - netzwelt",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/panorama/index.rss",
+      "feed_url": "https://www.spiegel.de/panorama/index.rss",
+      "title": "spiegel.de - index - panorama",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/politik/index.rss",
+      "feed_url": "https://www.spiegel.de/politik/index.rss",
+      "title": "spiegel.de - index - politik",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/sport/index.rss",
+      "feed_url": "https://www.spiegel.de/sport/index.rss",
+      "title": "spiegel.de - index - sport",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/wirtschaft/index.rss",
+      "feed_url": "https://www.spiegel.de/wirtschaft/index.rss",
+      "title": "spiegel.de - index - wirtschaft",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.spiegel.de/wissenschaft/index.rss",
+      "feed_url": "https://www.spiegel.de/wissenschaft/index.rss",
+      "title": "spiegel.de - index - wissenschaft",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.spiegel.de/international/world/index.rss",
+      "feed_url": "http://www.spiegel.de/international/world/index.rss",
+      "title": "spiegel.de - index - world",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.spiegel.de/international/zeitgeist/index.rss",
+      "feed_url": "http://www.spiegel.de/international/zeitgeist/index.rss",
+      "title": "spiegel.de - index - zeitgeist",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.stern.de/feed/standard/all/",
+      "feed_url": "http://www.stern.de/feed/standard/all/",
+      "title": "stern.de",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "updated_date": [
+          "item/atom:updated"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/atom:updated",
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.tagesschau.de/ausland/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/ausland/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - ausland",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tagesschau.de/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - https",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/inland/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - inland",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tagesschau.de/investigativ/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/investigativ/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - investigativ",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/wirtschaft/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - wirtschaft",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.tagesschau.de/wissen/index~rss2.xml",
+      "feed_url": "https://www.tagesschau.de/wissen/index~rss2.xml",
+      "title": "tagesschau.de - index~rss2 - wissen",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://www.tagesschau.de/xml/rss2",
+      "feed_url": "http://www.tagesschau.de/xml/rss2",
+      "title": "tagesschau.de - rss2",
+      "article_fields": {
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "http://www.welt.de/?service=Rss",
+      "feed_url": "http://www.welt.de/?service=Rss",
+      "title": "welt.de - ?service=Rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:source",
+        "item/dcterms:lastModified",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/media:keywords",
+        "item/pubDate",
+        "item/title",
+        "item/welt:commercialOptions",
+        "item/welt:premium",
+        "item/welt:subType",
+        "item/welt:topic"
+      ],
+      "languages": [
+        {
+          "code": "de",
+          "name": "German"
+        }
+      ]
+    },
+    {
+      "id": "https://www.welt.de/feeds/section/politik.rss",
+      "feed_url": "https://www.welt.de/feeds/section/politik.rss",
+      "title": "welt.de - politik",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:source",
+        "item/dcterms:lastModified",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/media:keywords",
+        "item/pubDate",
+        "item/title",
+        "item/welt:commercialOptions",
+        "item/welt:premium",
+        "item/welt:subType",
+        "item/welt:topic"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.welt.de/feeds/section/sport.rss",
+      "feed_url": "https://www.welt.de/feeds/section/sport.rss",
+      "title": "welt.de - sport",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:source",
+        "item/dcterms:lastModified",
+        "item/dcterms:valid",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/media:keywords",
+        "item/pubDate",
+        "item/title",
+        "item/welt:commercialOptions",
+        "item/welt:premium",
+        "item/welt:subType",
+        "item/welt:topic"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.welt.de/feeds/topnews.rss",
+      "feed_url": "https://www.welt.de/feeds/topnews.rss",
+      "title": "welt.de - topnews",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:source",
+        "item/dcterms:lastModified",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:thumbnail",
+        "item/media:keywords",
+        "item/pubDate",
+        "item/title",
+        "item/welt:commercialOptions",
+        "item/welt:premium",
+        "item/welt:subType",
+        "item/welt:topic"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.welt.de/feeds/section/wirtschaft.rss",
+      "feed_url": "https://www.welt.de/feeds/section/wirtschaft.rss",
+      "title": "welt.de - wirtschaft",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:source",
+        "item/dcterms:lastModified",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:rating",
+        "item/media:content/media:thumbnail",
+        "item/media:group",
+        "item/media:group/media:content",
+        "item/media:keywords",
+        "item/pubDate",
+        "item/title",
+        "item/welt:commercialOptions",
+        "item/welt:premium",
+        "item/welt:subType",
+        "item/welt:topic"
+      ],
+      "languages": []
+    }
+  ]
+}

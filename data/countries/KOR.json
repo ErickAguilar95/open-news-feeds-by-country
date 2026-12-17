@@ -1,0 +1,388 @@
+{
+  "country": {
+    "code": "KOR",
+    "name": "South Korea"
+  },
+  "feed_count": 11,
+  "feeds": [
+    {
+      "id": "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+      "feed_url": "https://www.chosun.com/arc/outboundfeeds/rss/?outputType=xml",
+      "title": "chosun.com - rss",
+      "article_fields": {
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://en.yna.co.kr/RSS/news.xml",
+      "feed_url": "https://en.yna.co.kr/RSS/news.xml",
+      "title": "en.yna.co.kr",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://feed.koreatimes.co.kr/k/allnews.xml",
+      "feed_url": "https://feed.koreatimes.co.kr/k/allnews.xml",
+      "title": "feed.koreatimes.co.kr",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description",
+          "item/media:description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:description",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.khan.co.kr/rss/rssdata/total_news.xml",
+      "feed_url": "https://www.khan.co.kr/rss/rssdata/total_news.xml",
+      "title": "khan.co.kr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/dc:date",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.koreaherald.com/rss/newsAll",
+      "feed_url": "https://www.koreaherald.com/rss/newsAll",
+      "title": "koreaherald.com",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.mk.co.kr/rss/30000001/",
+      "feed_url": "https://www.mk.co.kr/rss/30000001/",
+      "title": "mk.co.kr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/link",
+        "item/media:content",
+        "item/no",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01",
+      "feed_url": "https://news.sbs.co.kr/news/SectionRssFeed.do?sectionId=01",
+      "title": "news.sbs.co.kr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded",
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/content:encoded",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:content/media:credit",
+        "item/media:content/media:description",
+        "item/media:content/media:title",
+        "item/media:player",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "http://rss.donga.com/sports.xml",
+      "feed_url": "http://rss.donga.com/sports.xml",
+      "title": "rss.donga.com - sports",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/copyright",
+        "item/description",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/subtitle",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://rss.donga.com/total.xml",
+      "feed_url": "https://rss.donga.com/total.xml",
+      "title": "rss.donga.com - total",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/copyright",
+        "item/description",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/subtitle",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://world.kbs.co.kr/rss/rss_news.htm?lang=e",
+      "feed_url": "https://world.kbs.co.kr/rss/rss_news.htm?lang=e",
+      "title": "world.kbs.co.kr",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/image",
+        "item/image/link",
+        "item/image/title",
+        "item/image/url",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.yna.co.kr/rss/news.xml",
+      "feed_url": "https://www.yna.co.kr/rss/news.xml",
+      "title": "yna.co.kr",
+      "article_fields": {
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

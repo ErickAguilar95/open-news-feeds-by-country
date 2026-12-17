@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Botswana (BWA)</title>
+  </head>
+  <body>
+    <outline text="Botswana" title="Botswana">
+      <outline type="rss" text="businessweekly.co.bw - feed" title="businessweekly.co.bw - feed" xmlUrl="https://businessweekly.co.bw/feed" />
+      <outline type="rss" text="news.thevoicebw.com - feed" title="news.thevoicebw.com - feed" xmlUrl="https://news.thevoicebw.com/feed/" />
+      <outline type="rss" text="thegazette.news - feed" title="thegazette.news - feed" xmlUrl="https://www.thegazette.news/feed/" />
+      <outline type="rss" text="weekendpost.co.bw - feed" title="weekendpost.co.bw - feed" xmlUrl="https://www.weekendpost.co.bw/feed" />
+    </outline>
+  </body>
+</opml>

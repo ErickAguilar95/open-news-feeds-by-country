@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Georgia (GEO)</title>
+  </head>
+  <body>
+    <outline text="Georgia" title="Georgia">
+      <outline type="rss" text="civil.ge - feed - https" title="civil.ge - feed - https" xmlUrl="https://civil.ge/feed" />
+      <outline type="rss" text="civil.ge - feed - ka" title="civil.ge - feed - ka" xmlUrl="https://civil.ge/ka/feed" />
+      <outline type="rss" text="jam-news.net - feed" title="jam-news.net - feed" xmlUrl="https://jam-news.net/feed/" />
+      <outline type="rss" text="netgazeti.ge - feed" title="netgazeti.ge - feed" xmlUrl="https://netgazeti.ge/feed/" />
+      <outline type="rss" text="oc-media.org - feed" title="oc-media.org - feed" xmlUrl="https://oc-media.org/feed/" />
+      <outline type="rss" text="publika.ge - feed" title="publika.ge - feed" xmlUrl="https://publika.ge/feed/" />
+    </outline>
+  </body>
+</opml>

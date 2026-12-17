@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Zimbabwe (ZWE)</title>
+  </head>
+  <body>
+    <outline text="Zimbabwe" title="Zimbabwe">
+      <outline type="rss" text="allafrica.com" title="allafrica.com" xmlUrl="http://allafrica.com/tools/headlines/rdf/zimbabwe/headlines.rdf" htmlUrl="http://www.theindependent.co.zw/" />
+      <outline type="rss" text="bulawayo24.com - rss" title="bulawayo24.com - rss" xmlUrl="https://bulawayo24.com/rss" />
+      <outline type="rss" text="cite.org.zw - feed" title="cite.org.zw - feed" xmlUrl="https://cite.org.zw/feed/" />
+      <outline type="rss" text="herald.co.zw - feed - http" title="herald.co.zw - feed - http" xmlUrl="http://www.herald.co.zw/feed/" htmlUrl="http://www.herald.co.zw/" />
+      <outline type="rss" text="herald.co.zw - feed - https" title="herald.co.zw - feed - https" xmlUrl="https://www.herald.co.zw/feed/" />
+      <outline type="rss" text="nehandaradio.com - feed" title="nehandaradio.com - feed" xmlUrl="https://nehandaradio.com/feed/" />
+      <outline type="rss" text="news.pindula.co.zw - feed" title="news.pindula.co.zw - feed" xmlUrl="https://news.pindula.co.zw/feed/" />
+      <outline type="rss" text="newsday.co.zw - feed" title="newsday.co.zw - feed" xmlUrl="https://www.newsday.co.zw/feed" />
+      <outline type="rss" text="newzimbabwe.com - feed" title="newzimbabwe.com - feed" xmlUrl="https://www.newzimbabwe.com/feed/" />
+      <outline type="rss" text="theindependent.co.zw - feed" title="theindependent.co.zw - feed" xmlUrl="https://www.theindependent.co.zw/feed" />
+      <outline type="rss" text="thenewshawks.com - feed" title="thenewshawks.com - feed" xmlUrl="https://thenewshawks.com/feed/" />
+      <outline type="rss" text="thestandard.org.nz - feed" title="thestandard.org.nz - feed" xmlUrl="http://thestandard.org.nz/feed/" htmlUrl="http://www.thestandard.co.zw/" />
+      <outline type="rss" text="zimeye.net - feed" title="zimeye.net - feed" xmlUrl="https://www.zimeye.net/feed/" />
+      <outline type="rss" text="zimeye.org - feed" title="zimeye.org - feed" xmlUrl="http://www.zimeye.org/feed/" htmlUrl="http://www.zimeye.org/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,45 @@
+{
+  "country": {
+    "code": "TTO",
+    "name": "Trinidad and Tobago"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "https://www.cnc3.co.tt/feed/",
+      "feed_url": "https://www.cnc3.co.tt/feed/",
+      "title": "cnc3.co.tt - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Kenya (KEN)</title>
+  </head>
+  <body>
+    <outline text="Kenya" title="Kenya">
+      <outline type="rss" text="capitalfm.co.ke - feed" title="capitalfm.co.ke - feed" xmlUrl="https://www.capitalfm.co.ke/news/feed/" />
+      <outline type="rss" text="kbc.co.ke - feed" title="kbc.co.ke - feed" xmlUrl="https://www.kbc.co.ke/feed/" />
+      <outline type="rss" text="kenyans.co.ke" title="kenyans.co.ke" xmlUrl="https://www.kenyans.co.ke/feeds/news" />
+      <outline type="rss" text="nairobiwire.com - feed" title="nairobiwire.com - feed" xmlUrl="http://nairobiwire.com/feed" htmlUrl="http://www.nairobiwire.com/" />
+      <outline type="rss" text="nation.africa - rss" title="nation.africa - rss" xmlUrl="https://nation.africa/kenya/rss.xml" />
+      <outline type="rss" text="peopledaily.digital - feed" title="peopledaily.digital - feed" xmlUrl="https://peopledaily.digital/feed" />
+      <outline type="rss" text="standardmedia.co.ke - business" title="standardmedia.co.ke - business" xmlUrl="http://www.standardmedia.co.ke/rss/business.php" htmlUrl="http://www.standardmedia.co.ke/" />
+      <outline type="rss" text="standardmedia.co.ke - headlines" title="standardmedia.co.ke - headlines" xmlUrl="https://www.standardmedia.co.ke/rss/headlines.php" />
+      <outline type="rss" text="standardmedia.co.ke - kenya" title="standardmedia.co.ke - kenya" xmlUrl="https://www.standardmedia.co.ke/rss/kenya.php" />
+      <outline type="rss" text="theelephant.info - feed" title="theelephant.info - feed" xmlUrl="https://www.theelephant.info/feed/" />
+      <outline type="rss" text="tuko.co.ke" title="tuko.co.ke" xmlUrl="https://www.tuko.co.ke/rss/all.rss" />
+    </outline>
+  </body>
+</opml>

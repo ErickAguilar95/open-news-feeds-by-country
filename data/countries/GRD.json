@@ -1,0 +1,44 @@
+{
+  "country": {
+    "code": "GRD",
+    "name": "Grenada"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "https://www.nowgrenada.com/feed/",
+      "feed_url": "https://www.nowgrenada.com/feed/",
+      "title": "nowgrenada.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": []
+    }
+  ]
+}

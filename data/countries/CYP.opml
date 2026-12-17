@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Cyprus (CYP)</title>
+  </head>
+  <body>
+    <outline text="Cyprus" title="Cyprus">
+      <outline type="rss" text="alphanews.live - feed" title="alphanews.live - feed" xmlUrl="https://www.alphanews.live/feed" />
+      <outline type="rss" text="cyprus-mail.com - feed - http" title="cyprus-mail.com - feed - http" xmlUrl="http://cyprus-mail.com/feed/" htmlUrl="http://cyprus-mail.com/" />
+      <outline type="rss" text="cyprus-mail.com - feed - https" title="cyprus-mail.com - feed - https" xmlUrl="https://cyprus-mail.com/feed/" />
+      <outline type="rss" text="cyprustimes.com - feed" title="cyprustimes.com - feed" xmlUrl="https://cyprustimes.com/feed/" />
+      <outline type="rss" text="financialmirror.com - feed" title="financialmirror.com - feed" xmlUrl="https://www.financialmirror.com/feed/" />
+      <outline type="rss" text="omegalive.com.cy - feed" title="omegalive.com.cy - feed" xmlUrl="https://www.omegalive.com.cy/feed/" />
+      <outline type="rss" text="philenews.com - feed" title="philenews.com - feed" xmlUrl="https://www.philenews.com/feed/" />
+      <outline type="rss" text="politis.com.cy - feed" title="politis.com.cy - feed" xmlUrl="https://politis.com.cy/feed/" />
+      <outline type="rss" text="sigmalive.com - rss - http" title="sigmalive.com - rss - http" xmlUrl="http://www.sigmalive.com/rss" htmlUrl="http://sigmalive.com/" />
+      <outline type="rss" text="sigmalive.com - rss - https" title="sigmalive.com - rss - https" xmlUrl="https://www.sigmalive.com/rss" />
+      <outline type="rss" text="typos.com.cy - rss" title="typos.com.cy - rss" xmlUrl="http://www.typos.com.cy/rss" htmlUrl="http://typos.com.cy/" />
+    </outline>
+  </body>
+</opml>

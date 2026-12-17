@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Central African Republic (CAF)</title>
+  </head>
+  <body>
+    <outline text="Central African Republic" title="Central African Republic">
+      <outline type="rss" text="corbeaunews-centrafrique.org - feed" title="corbeaunews-centrafrique.org - feed" xmlUrl="https://corbeaunews-centrafrique.org/feed/" />
+      <outline type="rss" text="journaldebangui.com - feed" title="journaldebangui.com - feed" xmlUrl="https://www.journaldebangui.com/feed" />
+      <outline type="rss" text="oubanguimedias.com - feed" title="oubanguimedias.com - feed" xmlUrl="https://oubanguimedias.com/feed/" />
+      <outline type="rss" text="radiondekeluka.org - feed" title="radiondekeluka.org - feed" xmlUrl="https://www.radiondekeluka.org/feed" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mongolia (MNG)</title>
+  </head>
+  <body>
+    <outline text="Mongolia" title="Mongolia">
+      <outline type="rss" text="dmowiki.com" title="dmowiki.com" xmlUrl="http://dmowiki.com/index.php?title=Mikemon&amp;feed=atom&amp;action=history" htmlUrl="http://wikimon.mn/" />
+      <outline type="rss" text="ikon.mn - rss" title="ikon.mn - rss" xmlUrl="https://ikon.mn/rss" />
+      <outline type="rss" text="sonin.mn - rss" title="sonin.mn - rss" xmlUrl="https://sonin.mn/rss" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Suriname (SUR)</title>
+  </head>
+  <body>
+    <outline text="Suriname" title="Suriname">
+      <outline type="rss" text="abcsuriname.com - feed" title="abcsuriname.com - feed" xmlUrl="https://abcsuriname.com/feed" />
+      <outline type="rss" text="culturu.com - feed" title="culturu.com - feed" xmlUrl="https://culturu.com/feed/" />
+      <outline type="rss" text="dbsuriname.com - feed" title="dbsuriname.com - feed" xmlUrl="https://www.dbsuriname.com/feed/" />
+      <outline type="rss" text="dwtonline.com - feed" title="dwtonline.com - feed" xmlUrl="https://dwtonline.com/feed/" />
+      <outline type="rss" text="gfcnieuws.com - ?feed=rss2" title="gfcnieuws.com - ?feed=rss2" xmlUrl="http://www.gfcnieuws.com/?feed=rss2" htmlUrl="http://gfcnieuws.com/" />
+      <outline type="rss" text="gfcnieuws.com - feed" title="gfcnieuws.com - feed" xmlUrl="https://www.gfcnieuws.com/feed/" />
+      <outline type="rss" text="srherald.com - feed" title="srherald.com - feed" xmlUrl="https://www.srherald.com/feed/" />
+      <outline type="rss" text="starnieuws.com - starnieuws - rss - http" title="starnieuws.com - starnieuws - rss - http" xmlUrl="http://www.starnieuws.com/rss/starnieuws.rss" htmlUrl="http://starnieuws.com/" />
+      <outline type="rss" text="starnieuws.com - starnieuws - rss - https" title="starnieuws.com - starnieuws - rss - https" xmlUrl="https://www.starnieuws.com/rss/starnieuws.rss" />
+      <outline type="rss" text="waterkant.net - feed - http" title="waterkant.net - feed - http" xmlUrl="http://www.waterkant.net/feed/" htmlUrl="http://waterkant.net/" />
+      <outline type="rss" text="waterkant.net - feed - https" title="waterkant.net - feed - https" xmlUrl="https://www.waterkant.net/feed/" />
+    </outline>
+  </body>
+</opml>

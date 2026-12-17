@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Malaysia (MYS)</title>
+  </head>
+  <body>
+    <outline text="Malaysia" title="Malaysia">
+      <outline type="rss" text="bharian.com.my - feed" title="bharian.com.my - feed" xmlUrl="https://www.bharian.com.my/feed" />
+      <outline type="rss" text="bharian.com.my - terkini" title="bharian.com.my - terkini" xmlUrl="http://www.bharian.com.my/terkini.xml" htmlUrl="http://www.bharian.com.my/" />
+      <outline type="rss" text="codeblue.galencentre.org - feed" title="codeblue.galencentre.org - feed" xmlUrl="https://codeblue.galencentre.org/feed/" />
+      <outline type="rss" text="hmetro.com.my" title="hmetro.com.my" xmlUrl="http://www.hmetro.com.my/utama.xml" htmlUrl="http://hmetro.com.my/" />
+      <outline type="rss" text="malaymail.com - malaysia" title="malaymail.com - malaysia" xmlUrl="https://www.malaymail.com/feed/rss/malaysia" />
+      <outline type="rss" text="malaymail.com - world" title="malaymail.com - world" xmlUrl="https://www.malaymail.com/feed/rss/world" />
+      <outline type="rss" text="malaysiakini.com" title="malaysiakini.com" xmlUrl="https://www.malaysiakini.com/rss/en/news.rss" />
+      <outline type="rss" text="malaysianow.com - feed" title="malaysianow.com - feed" xmlUrl="https://www.malaysianow.com/feed" />
+      <outline type="rss" text="nst.com.my - feed" title="nst.com.my - feed" xmlUrl="https://www.nst.com.my/feed" />
+      <outline type="rss" text="thebusinesstimes.com - feed" title="thebusinesstimes.com - feed" xmlUrl="http://thebusinesstimes.com/feed/" htmlUrl="http://btimes.com.my/" />
+      <outline type="rss" text="therakyatpost.com - feed" title="therakyatpost.com - feed" xmlUrl="https://www.therakyatpost.com/feed/" />
+      <outline type="rss" text="thevibes.com - rss" title="thevibes.com - rss" xmlUrl="https://www.thevibes.com/rss" />
+    </outline>
+  </body>
+</opml>

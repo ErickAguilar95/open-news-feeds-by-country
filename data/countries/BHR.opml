@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Bahrain (BHR)</title>
+  </head>
+  <body>
+    <outline text="Bahrain" title="Bahrain">
+      <outline type="rss" text="bahrainthisweek.com - feed" title="bahrainthisweek.com - feed" xmlUrl="https://www.bahrainthisweek.com/feed/" />
+      <outline type="rss" text="gulf-insider.com - feed" title="gulf-insider.com - feed" xmlUrl="https://www.gulf-insider.com/feed/" />
+      <outline type="rss" text="newsofbahrain.com - feed" title="newsofbahrain.com - feed" xmlUrl="https://www.newsofbahrain.com/feed" />
+    </outline>
+  </body>
+</opml>

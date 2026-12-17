@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Papua New Guinea (PNG)</title>
+  </head>
+  <body>
+    <outline text="Papua New Guinea" title="Papua New Guinea">
+      <outline type="rss" text="businessadvantagepng.com - feed" title="businessadvantagepng.com - feed" xmlUrl="https://www.businessadvantagepng.com/feed/" />
+      <outline type="rss" text="postcourier.com.pg - feed" title="postcourier.com.pg - feed" xmlUrl="https://www.postcourier.com.pg/feed/" />
+    </outline>
+  </body>
+</opml>

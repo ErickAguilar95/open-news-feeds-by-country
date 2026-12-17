@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Namibia (NAM)</title>
+  </head>
+  <body>
+    <outline text="Namibia" title="Namibia">
+      <outline type="rss" text="economist.com.na - feed" title="economist.com.na - feed" xmlUrl="https://economist.com.na/feed/" />
+      <outline type="rss" text="feeds.nbcnews.com" title="feeds.nbcnews.com" xmlUrl="http://feeds.nbcnews.com/feeds/topstories" htmlUrl="http://www.nbc.na/" />
+      <outline type="rss" text="namibian.com.na - feed" title="namibian.com.na - feed" xmlUrl="https://www.namibian.com.na/feed/" />
+      <outline type="rss" text="nbcnews.na - rss" title="nbcnews.na - rss" xmlUrl="https://nbcnews.na/rss.xml" />
+      <outline type="rss" text="neweralive.na - feed" title="neweralive.na - feed" xmlUrl="https://neweralive.na/feed" />
+      <outline type="rss" text="observer24.com.na - feed" title="observer24.com.na - feed" xmlUrl="https://www.observer24.com.na/feed/" />
+      <outline type="rss" text="thebrief.com.na - feed" title="thebrief.com.na - feed" xmlUrl="https://thebrief.com.na/feed/" />
+    </outline>
+  </body>
+</opml>

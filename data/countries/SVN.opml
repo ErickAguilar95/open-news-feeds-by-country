@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Slovenia (SVN)</title>
+  </head>
+  <body>
+    <outline text="Slovenia" title="Slovenia">
+      <outline type="rss" text="24ur.com - rss" title="24ur.com - rss" xmlUrl="https://www.24ur.com/rss" />
+      <outline type="rss" text="delo.si - rss - http" title="delo.si - rss - http" xmlUrl="http://www.delo.si/rss/" htmlUrl="http://delo.si/" />
+      <outline type="rss" text="delo.si - rss - https" title="delo.si - rss - https" xmlUrl="https://www.delo.si/rss" />
+      <outline type="rss" text="n1info.si - feed" title="n1info.si - feed" xmlUrl="https://n1info.si/feed/" />
+      <outline type="rss" text="nova24tv.si - feed" title="nova24tv.si - feed" xmlUrl="https://nova24tv.si/feed/" />
+      <outline type="rss" text="rtvslo.si - 00" title="rtvslo.si - 00" xmlUrl="https://www.rtvslo.si/feeds/00.xml" />
+      <outline type="rss" text="rtvslo.si - 01" title="rtvslo.si - 01" xmlUrl="http://www.rtvslo.si/feeds/01.xml" htmlUrl="http://rtvslo.si/" />
+      <outline type="rss" text="siol.net - latest" title="siol.net - latest" xmlUrl="https://siol.net/feeds/latest" />
+      <outline type="rss" text="siol.net - rss" title="siol.net - rss" xmlUrl="http://www.siol.net/rss.aspx?path=SiOL.Net" htmlUrl="http://siol.net/" />
+      <outline type="rss" text="sloveniatimes.com - feed" title="sloveniatimes.com - feed" xmlUrl="https://sloveniatimes.com/feed/" />
+      <outline type="rss" text="slovenskenovice.si - rss" title="slovenskenovice.si - rss" xmlUrl="http://www.slovenskenovice.si/rss" htmlUrl="http://slovenskenovice.si/" />
+      <outline type="rss" text="vecer.com - rss" title="vecer.com - rss" xmlUrl="https://vecer.com/rss" />
+      <outline type="rss" text="zurnal24.si" title="zurnal24.si" xmlUrl="https://www.zurnal24.si/feeds/latest" />
+    </outline>
+  </body>
+</opml>

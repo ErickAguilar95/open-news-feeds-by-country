@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Somalia (SOM)</title>
+  </head>
+  <body>
+    <outline text="Somalia" title="Somalia">
+      <outline type="rss" text="caasimada.net - feed" title="caasimada.net - feed" xmlUrl="https://www.caasimada.net/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/waagacusubmedia" htmlUrl="http://waagacusub.com/" />
+      <outline type="rss" text="hiiraan.com" title="hiiraan.com" xmlUrl="https://www.hiiraan.com/news.xml" />
+      <outline type="rss" text="horseedmedia.net - feed" title="horseedmedia.net - feed" xmlUrl="https://horseedmedia.net/feed/" />
+      <outline type="rss" text="jowhar.com" title="jowhar.com" xmlUrl="http://www.jowhar.com/?feed=rss2&amp;author=1" htmlUrl="http://jowhar.com/" />
+      <outline type="rss" text="puntlandpost.net - feed - https" title="puntlandpost.net - feed - https" xmlUrl="https://puntlandpost.net/feed/" />
+      <outline type="rss" text="puntlandpost.net - feed - request-for-proposals-for-supply-and-installation-of-solar-lighting-in-garowe-puntland-somalia" title="puntlandpost.net - feed - request-for-proposals-for-supply-and-installation-of-solar-lighting-in-garowe-puntland-somalia" xmlUrl="http://puntlandpost.net/request-for-proposals-for-supply-and-installation-of-solar-lighting-in-garowe-puntland-somalia/feed/" htmlUrl="http://www.puntlandpost.com/" />
+      <outline type="rss" text="somaliguardian.com - feed" title="somaliguardian.com - feed" xmlUrl="https://somaliguardian.com/feed/" />
+      <outline type="rss" text="somalilandstandard.com - feed" title="somalilandstandard.com - feed" xmlUrl="https://somalilandstandard.com/feed/" />
+      <outline type="rss" text="thesomalidigest.com - feed" title="thesomalidigest.com - feed" xmlUrl="https://thesomalidigest.com/feed/" />
+      <outline type="rss" text="voasomali.com" title="voasomali.com" xmlUrl="http://www.voasomali.com/api/" htmlUrl="http://www.voasomali.com/" />
+    </outline>
+  </body>
+</opml>

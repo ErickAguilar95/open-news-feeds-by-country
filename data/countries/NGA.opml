@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Nigeria (NGA)</title>
+  </head>
+  <body>
+    <outline text="Nigeria" title="Nigeria">
+      <outline type="rss" text="businessday.ng - feed" title="businessday.ng - feed" xmlUrl="https://businessday.ng/feed/" />
+      <outline type="rss" text="channelstv.com - feed" title="channelstv.com - feed" xmlUrl="https://www.channelstv.com/feed/" />
+      <outline type="rss" text="dailypost.ng - feed - https - https://dailypost.ng/feed" title="dailypost.ng - feed - https - https://dailypost.ng/feed" xmlUrl="https://dailypost.ng/feed" htmlUrl="https://dailypost.ng/" />
+      <outline type="rss" text="dailypost.ng - feed - https - https://dailypost.ng/feed/" title="dailypost.ng - feed - https - https://dailypost.ng/feed/" xmlUrl="https://dailypost.ng/feed/" />
+      <outline type="rss" text="dailytrust.com - feed" title="dailytrust.com - feed" xmlUrl="https://dailytrust.com/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/Nigerianeye" description="Latest News in Nigeria - NigerianEye is a Nigerian Online NewsPaper and Breaking News Source. NIGERIA NEWS ★ TOP NIGERIAN Newspapers ★ Top news headlines from Nigeria." htmlUrl="https://www.nigerianeye.com/" />
+      <outline type="rss" text="guardian.ng - feed" title="guardian.ng - feed" xmlUrl="https://guardian.ng/feed/" description="The Latest news in Nigeria and world news. The Guardian Nigeria Newspaper brings you the latest headlines, opinions, political news, business reports and international news." htmlUrl="https://guardian.ng/" />
+      <outline type="rss" text="informationng.com - feed - http" title="informationng.com - feed - http" xmlUrl="http://www.informationng.com/feed" htmlUrl="http://www.informationnigeria.org/" />
+      <outline type="rss" text="informationng.com - feed - https" title="informationng.com - feed - https" xmlUrl="https://www.informationng.com/feed" description="Nigeria's No.1 Information Portal" htmlUrl="https://www.informationng.com/" />
+      <outline type="rss" text="leadership.ng - feed" title="leadership.ng - feed" xmlUrl="https://leadership.ng/feed/" />
+      <outline type="rss" text="legit.ng" title="legit.ng" xmlUrl="https://www.legit.ng/rss/all.rss" description="Read now ➨ News in Nigeria Today &amp; BREAKING NEWS Headlines. Check out the latest Naija news and stay informed with LEGIT.NG — your trustful news provider" htmlUrl="https://www.legit.ng/" />
+      <outline type="rss" text="nairametrics.com - feed" title="nairametrics.com - feed" xmlUrl="https://nairametrics.com/feed/" />
+      <outline type="rss" text="nigerianbulletin.com" title="nigerianbulletin.com" xmlUrl="https://www.nigerianbulletin.com/forums/-/index.rss" description="Find the best Nigeria News links to trending News and articles from Nigeria, Africa and across the world. Get on Nigerian Bulletin today for top news and more" htmlUrl="https://www.nigerianbulletin.com/" />
+      <outline type="rss" text="premiumtimesng.com - feed" title="premiumtimesng.com - feed" xmlUrl="https://www.premiumtimesng.com/feed" description="Premium Times - Nigeria's leading online newspaper, delivering breaking news and deep investigative reports from Nigeria" htmlUrl="https://www.premiumtimesng.com/" />
+      <outline type="rss" text="punchng.com - feed - http" title="punchng.com - feed - http" xmlUrl="http://www.punchng.com/feed/" htmlUrl="http://www.punchng.com/" />
+      <outline type="rss" text="punchng.com - feed - https" title="punchng.com - feed - https" xmlUrl="https://punchng.com/feed/" />
+      <outline type="rss" text="saharareporters.com - feed" title="saharareporters.com - feed" xmlUrl="http://saharareporters.com/feeds/latest/feed" />
+      <outline type="rss" text="thenationonlineng.net - feed" title="thenationonlineng.net - feed" xmlUrl="https://thenationonlineng.net/feed/" description="A news breaking website. Truth in Defence of Freedom" htmlUrl="https://thenationonlineng.net/" />
+      <outline type="rss" text="thisdaylive.com - feed" title="thisdaylive.com - feed" xmlUrl="https://www.thisdaylive.com/feed/" />
+      <outline type="rss" text="tribuneonlineng.com - feed" title="tribuneonlineng.com - feed" xmlUrl="http://tribuneonlineng.com/feed/" description="Breaking News in Nigeria Today" />
+      <outline type="rss" text="vanguardngr.com - feed - https" title="vanguardngr.com - feed - https" xmlUrl="https://www.vanguardngr.com/feed/" />
+      <outline type="rss" text="vanguardngr.com - feed - politics" title="vanguardngr.com - feed - politics" xmlUrl="https://www.vanguardngr.com/category/politics/feed/" />
+      <outline type="rss" text="wikihow.com - feed" title="wikihow.com - feed" xmlUrl="http://www.wikihow.com/feed.rss" htmlUrl="http://www.thisdayonline.com/" />
+    </outline>
+  </body>
+</opml>

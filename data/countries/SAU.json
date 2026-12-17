@@ -1,0 +1,194 @@
+{
+  "country": {
+    "code": "SAU",
+    "name": "Saudi Arabia"
+  },
+  "feed_count": 5,
+  "feeds": [
+    {
+      "id": "https://aawsat.com/feed",
+      "feed_url": "https://aawsat.com/feed",
+      "title": "aawsat.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/categories",
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/hijridate",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://ajel.sa/feed",
+      "feed_url": "https://ajel.sa/feed",
+      "title": "ajel.sa - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/dc:creator",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/media:thumbnail",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://albiladdaily.com/feed/",
+      "feed_url": "https://albiladdaily.com/feed/",
+      "title": "albiladdaily.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/content:encoded"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/content:encoded",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://www.arabnews.com/rss.xml",
+      "feed_url": "https://www.arabnews.com/rss.xml",
+      "title": "arabnews.com - rss",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "content": [
+          "item/media:content"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/link",
+        "item/media:content",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://english.aawsat.com/feed",
+      "feed_url": "https://english.aawsat.com/feed",
+      "title": "english.aawsat.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/author",
+        "item/categories",
+        "item/category",
+        "item/comments",
+        "item/description",
+        "item/enclosure",
+        "item/guid",
+        "item/hijridate",
+        "item/link",
+        "item/pubDate",
+        "item/source",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

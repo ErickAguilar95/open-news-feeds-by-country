@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: El Salvador (SLV)</title>
+  </head>
+  <body>
+    <outline text="El Salvador" title="El Salvador">
+      <outline type="rss" text="contrapunto.com.sv - feed" title="contrapunto.com.sv - feed" xmlUrl="https://www.contrapunto.com.sv/feed/" />
+      <outline type="rss" text="diariocolatino.com - feed" title="diariocolatino.com - feed" xmlUrl="https://www.diariocolatino.com/feed/" />
+      <outline type="rss" text="focostv.com - feed" title="focostv.com - feed" xmlUrl="https://focostv.com/feed/" />
+      <outline type="rss" text="gatoencerrado.news - feed" title="gatoencerrado.news - feed" xmlUrl="https://gatoencerrado.news/feed/" />
+      <outline type="rss" text="revistafactum.com - feed" title="revistafactum.com - feed" xmlUrl="https://www.revistafactum.com/feed/" />
+    </outline>
+  </body>
+</opml>

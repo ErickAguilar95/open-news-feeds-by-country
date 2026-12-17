@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Yemen (YEM)</title>
+  </head>
+  <body>
+    <outline text="Yemen" title="Yemen">
+      <outline type="rss" text="al-tagheer.com - rss" title="al-tagheer.com - rss" xmlUrl="http://al-tagheer.com/rss.php" htmlUrl="http://al-tagheer.com/" />
+      <outline type="rss" text="almasdaronline.com - rss" title="almasdaronline.com - rss" xmlUrl="https://almasdaronline.com/rss" />
+      <outline type="rss" text="alsahwa-yemen.net - rss" title="alsahwa-yemen.net - rss" xmlUrl="https://alsahwa-yemen.net/rss" />
+      <outline type="rss" text="hshd.net - rss" title="hshd.net - rss" xmlUrl="http://hshd.net/rss.php" htmlUrl="http://hshd.net/" />
+      <outline type="rss" text="marebpress.net" title="marebpress.net" xmlUrl="https://marebpress.net/news_rss.php" htmlUrl="http://marebpress.net/" />
+      <outline type="rss" text="yemenmonitor.com - rss" title="yemenmonitor.com - rss" xmlUrl="https://www.yemenmonitor.com/en/rss" />
+      <outline type="rss" text="yemenonline.info - feed" title="yemenonline.info - feed" xmlUrl="https://www.yemenonline.info/feed" />
+      <outline type="rss" text="yemenshabab.net - rss" title="yemenshabab.net - rss" xmlUrl="https://www.yemenshabab.net/rss" />
+    </outline>
+  </body>
+</opml>

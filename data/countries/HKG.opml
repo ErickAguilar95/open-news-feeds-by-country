@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Hong Kong (HKG)</title>
+  </head>
+  <body>
+    <outline text="Hong Kong" title="Hong Kong">
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/123greetings-daily-rss" htmlUrl="http://orientaldaily.on.cc/" />
+      <outline type="rss" text="feeds.hongkongnews.net" title="feeds.hongkongnews.net" xmlUrl="http://feeds.hongkongnews.net/rss/b82693edf38ebff8" description="Provides the latest rss feeds for hongkongnews.net. For more headlines on Breaking, National, Business, Finance, Sports and World News, visit our home page" htmlUrl="http://feeds.hongkongnews.net/" />
+      <outline type="rss" text="hd.stheadline.com" title="hd.stheadline.com" xmlUrl="https://hd.stheadline.com/rss/news/daily/" description="頭條日報 Headline Daily - 頭條網" />
+      <outline type="rss" text="hket.com" title="hket.com" xmlUrl="https://www.hket.com/rss/hongkong" description="訂閱新聞RSS，獲取最新香港新聞, 時事 - RSS - 香港經濟日報 hket.com" htmlUrl="https://www.hket.com/" />
+      <outline type="rss" text="hongkongfp.com - feed" title="hongkongfp.com - feed" xmlUrl="https://www.hongkongfp.com/feed/" description="Hong Kong news - Independent &amp;, non-profit" htmlUrl="https://www.hongkongfp.com/" />
+      <outline type="rss" text="scmp.com - feed - 320663" title="scmp.com - feed - 320663" xmlUrl="https://www.scmp.com/rss/320663/feed" htmlUrl="https://www.scmp.com/" />
+      <outline type="rss" text="scmp.com - feed - 4" title="scmp.com - feed - 4" xmlUrl="https://www.scmp.com/rss/4/feed" htmlUrl="https://www.scmp.com/" />
+      <outline type="rss" text="scmp.com - feed - 92" title="scmp.com - feed - 92" xmlUrl="https://www.scmp.com/rss/92/feed" htmlUrl="https://www.scmp.com/" />
+      <outline type="rss" text="startupbeat.hkej.com" title="startupbeat.hkej.com" xmlUrl="http://startupbeat.hkej.com/?feed=rss2" htmlUrl="http://hkej.com/" />
+      <outline type="rss" text="thestandard.com.hk" title="thestandard.com.hk" xmlUrl="https://www.thestandard.com.hk/newsfeed/latest/news.xml" description="Latest headlines from The Standard" />
+    </outline>
+  </body>
+</opml>

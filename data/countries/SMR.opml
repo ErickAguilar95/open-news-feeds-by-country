@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: San Marino (SMR)</title>
+  </head>
+  <body>
+    <outline text="San Marino" title="San Marino">
+      <outline type="rss" text="giornalesm.com - feed - http" title="giornalesm.com - feed - http" xmlUrl="http://giornalesm.com/feed/" htmlUrl="http://www.giornale.sm/" />
+      <outline type="rss" text="giornalesm.com - feed - https" title="giornalesm.com - feed - https" xmlUrl="https://www.giornalesm.com/feed/" />
+      <outline type="rss" text="libertas.sm - feed" title="libertas.sm - feed" xmlUrl="https://www.libertas.sm/feed/" />
+      <outline type="rss" text="sanmarinortv.sm - rss" title="sanmarinortv.sm - rss" xmlUrl="https://www.sanmarinortv.sm/rss.xml" htmlUrl="https://www.sanmarinortv.sm" />
+    </outline>
+  </body>
+</opml>

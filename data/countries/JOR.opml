@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Jordan (JOR)</title>
+  </head>
+  <body>
+    <outline text="Jordan" title="Jordan">
+      <outline type="rss" text="7iber.com - feed" title="7iber.com - feed" xmlUrl="https://www.7iber.com/feed/" />
+      <outline type="rss" text="albawaba.com - all" title="albawaba.com - all" xmlUrl="https://www.albawaba.com/rss/all" />
+      <outline type="rss" text="albawaba.com - business" title="albawaba.com - business" xmlUrl="https://www.albawaba.com/rss/business" />
+      <outline type="rss" text="en.royanews.tv - rss" title="en.royanews.tv - rss" xmlUrl="https://en.royanews.tv/rss" />
+      <outline type="rss" text="hala.jo - feed" title="hala.jo - feed" xmlUrl="https://www.hala.jo/feed/" />
+      <outline type="rss" text="jordannews.jo - rss" title="jordannews.jo - rss" xmlUrl="https://www.jordannews.jo/rss" />
+      <outline type="rss" text="jordanzad.com - rss" title="jordanzad.com - rss" xmlUrl="http://www.jordanzad.com/rss.php?type=main" htmlUrl="http://jordanzad.com/" />
+      <outline type="rss" text="sawaleif.com - rss" title="sawaleif.com - rss" xmlUrl="https://www.sawaleif.com/rss" />
+    </outline>
+  </body>
+</opml>

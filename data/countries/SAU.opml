@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Saudi Arabia (SAU)</title>
+  </head>
+  <body>
+    <outline text="Saudi Arabia" title="Saudi Arabia">
+      <outline type="rss" text="aawsat.com - feed" title="aawsat.com - feed" xmlUrl="https://aawsat.com/feed" />
+      <outline type="rss" text="ajel.sa - feed" title="ajel.sa - feed" xmlUrl="https://ajel.sa/feed" />
+      <outline type="rss" text="albiladdaily.com - feed" title="albiladdaily.com - feed" xmlUrl="https://albiladdaily.com/feed/" />
+      <outline type="rss" text="arabnews.com - rss" title="arabnews.com - rss" xmlUrl="https://www.arabnews.com/rss.xml" />
+      <outline type="rss" text="english.aawsat.com - feed" title="english.aawsat.com - feed" xmlUrl="https://english.aawsat.com/feed" />
+    </outline>
+  </body>
+</opml>

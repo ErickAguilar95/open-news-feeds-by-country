@@ -1,0 +1,49 @@
+{
+  "country": {
+    "code": "BMU",
+    "name": "Bermuda"
+  },
+  "feed_count": 1,
+  "feeds": [
+    {
+      "id": "http://bernews.com/tag/rory-field/feed/",
+      "feed_url": "http://bernews.com/tag/rory-field/feed/",
+      "title": "bernews.com - feed",
+      "article_fields": {
+        "categories": [
+          "item/category"
+        ],
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/category",
+        "item/comments",
+        "item/dc:creator",
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/slash:comments",
+        "item/title",
+        "item/wfw:commentRss"
+      ],
+      "languages": [
+        {
+          "code": "en",
+          "name": "English"
+        }
+      ]
+    }
+  ]
+}

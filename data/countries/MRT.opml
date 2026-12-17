@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Mauritania (MRT)</title>
+  </head>
+  <body>
+    <outline text="Mauritania" title="Mauritania">
+      <outline type="rss" text="alakhbar.info - rss" title="alakhbar.info - rss" xmlUrl="https://alakhbar.info/rss" />
+      <outline type="rss" text="kassataya.com - feed" title="kassataya.com - feed" xmlUrl="https://kassataya.com/feed/" />
+      <outline type="rss" text="lecalame.info - rss" title="lecalame.info - rss" xmlUrl="https://lecalame.info/rss.xml" />
+      <outline type="rss" text="lequotidien.mr - feed" title="lequotidien.mr - feed" xmlUrl="https://lequotidien.mr/feed" />
+      <outline type="rss" text="rapideinfo.mr - feed" title="rapideinfo.mr - feed" xmlUrl="https://rapideinfo.mr/feed" />
+      <outline type="rss" text="saharamedias.net - feed" title="saharamedias.net - feed" xmlUrl="https://saharamedias.net/feed/" />
+    </outline>
+  </body>
+</opml>

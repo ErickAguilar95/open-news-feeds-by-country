@@ -1,0 +1,71 @@
+{
+  "country": {
+    "code": "MNG",
+    "name": "Mongolia"
+  },
+  "feed_count": 3,
+  "feeds": [
+    {
+      "id": "http://dmowiki.com/index.php?title=Mikemon&feed=atom&action=history",
+      "feed_url": "http://dmowiki.com/index.php?title=Mikemon&feed=atom&action=history",
+      "title": "dmowiki.com",
+      "article_fields": {},
+      "article_nodes": [],
+      "languages": []
+    },
+    {
+      "id": "https://ikon.mn/rss",
+      "feed_url": "https://ikon.mn/rss",
+      "title": "ikon.mn - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    },
+    {
+      "id": "https://sonin.mn/rss",
+      "feed_url": "https://sonin.mn/rss",
+      "title": "sonin.mn - rss",
+      "article_fields": {
+        "published_date": [
+          "item/pubDate"
+        ],
+        "summary": [
+          "item/description"
+        ],
+        "title": [
+          "item/title"
+        ],
+        "url": [
+          "item/link"
+        ]
+      },
+      "article_nodes": [
+        "item/description",
+        "item/guid",
+        "item/link",
+        "item/pubDate",
+        "item/title"
+      ],
+      "languages": []
+    }
+  ]
+}

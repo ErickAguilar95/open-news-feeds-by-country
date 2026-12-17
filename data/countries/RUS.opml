@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Russia (RUS)</title>
+  </head>
+  <body>
+    <outline text="Russia" title="Russia">
+      <outline type="rss" text="gazeta.ru" title="gazeta.ru" xmlUrl="https://www.gazeta.ru/export/rss/first.xml" description="Первая полоса одной из самых популярных российских интернет-газет. Российские и зарубежные новости в режиме он-лайн; важнейшие политические и экономические события в их развитии. Оригинальный взгляд, глубокий анализ и точный прогноз." />
+      <outline type="rss" text="infox.ru - rss" title="infox.ru - rss" xmlUrl="http://www.infox.ru/rss.xml" htmlUrl="http://infox.ru/" />
+      <outline type="rss" text="interfax.ru - rss" title="interfax.ru - rss" xmlUrl="http://www.interfax.ru/rss.asp" htmlUrl="http://interfax.ru/" />
+      <outline type="rss" text="kommersant.ru - main" title="kommersant.ru - main" xmlUrl="https://www.kommersant.ru/RSS/main.xml" description="Ежедневная иллюстрированная общенациональная деловая газета" />
+      <outline type="rss" text="kommersant.ru - news" title="kommersant.ru - news" xmlUrl="https://www.kommersant.ru/RSS/news.xml" />
+      <outline type="rss" text="kommersant.ru - section-economics" title="kommersant.ru - section-economics" xmlUrl="https://www.kommersant.ru/RSS/section-economics.xml" />
+      <outline type="rss" text="kommersant.ru - section-world" title="kommersant.ru - section-world" xmlUrl="https://www.kommersant.ru/RSS/section-world.xml" />
+      <outline type="rss" text="lenta.ru - rss - http" title="lenta.ru - rss - http" xmlUrl="http://lenta.ru/rss/" htmlUrl="http://lenta.ru/" />
+      <outline type="rss" text="lenta.ru - rss - https" title="lenta.ru - rss - https" xmlUrl="https://lenta.ru/rss" description="Новости, статьи, фотографии, видео. Семь дней в неделю, 24 часа в сутки." htmlUrl="https://lenta.ru/" />
+      <outline type="rss" text="meduza.io" title="meduza.io" xmlUrl="https://meduza.io/rss/all" description="Мы выбираем для вас самые важные новости и готовим лучшие тексты о том, что происходит в России и мире." htmlUrl="https://meduza.io/" />
+      <outline type="rss" text="mk.ru" title="mk.ru" xmlUrl="https://www.mk.ru/rss/index.xml" description="Московский Комсомолец" htmlUrl="https://www.mk.ru/" />
+      <outline type="rss" text="pravdareport.com" title="pravdareport.com" xmlUrl="https://www.pravdareport.com/export.xml" description="PravdaReport: Russian news and analysis" htmlUrl="https://www.pravdareport.com/" />
+      <outline type="rss" text="rg.ru - index - xml - http" title="rg.ru - index - xml - http" xmlUrl="http://www.rg.ru/xml/index.xml" htmlUrl="http://rg.ru/" />
+      <outline type="rss" text="rg.ru - index - xml - https" title="rg.ru - index - xml - https" xmlUrl="https://rg.ru/xml/index.xml" description="Российская газета" htmlUrl="https://rg.ru/" />
+      <outline type="rss" text="ria.ru" title="ria.ru" xmlUrl="https://ria.ru/export/rss2/index.xml" htmlUrl="http://ria.ru/" />
+      <outline type="rss" text="rss.newsru.com" title="rss.newsru.com" xmlUrl="https://rss.newsru.com/top/big/" description="Все новости России и мира от NEWSru.com." htmlUrl="https://rss.newsru.com/" />
+      <outline type="rss" text="rssexport.rbc.ru" title="rssexport.rbc.ru" xmlUrl="https://rssexport.rbc.ru/rbcnews/news/30/full.rss" />
+      <outline type="rss" text="rt.com - rss" title="rt.com - rss" xmlUrl="https://www.rt.com/rss/" description="RT : Today" htmlUrl="https://www.rt.com/" />
+      <outline type="rss" text="russia-insider.com - rss" title="russia-insider.com - rss" xmlUrl="https://russia-insider.com/en/all-content/rss" />
+      <outline type="rss" text="tass.com - v2 - rss - http" title="tass.com - v2 - rss - http" xmlUrl="http://tass.com/rss/v2.xml" description="TASS News Agency" htmlUrl="http://tass.com/" />
+      <outline type="rss" text="tass.com - v2 - rss - https" title="tass.com - v2 - rss - https" xmlUrl="https://tass.com/rss/v2.xml" />
+      <outline type="rss" text="tass.ru - all" title="tass.ru - all" xmlUrl="https://tass.ru/rss/all.xml" htmlUrl="https://tass.ru/" />
+      <outline type="rss" text="tass.ru - v2" title="tass.ru - v2" xmlUrl="https://tass.ru/rss/v2.xml" />
+      <outline type="rss" text="themoscowtimes.com" title="themoscowtimes.com" xmlUrl="https://www.themoscowtimes.com/rss/news" description="The Moscow Times offers everything you need to know about Russia: Breaking news, top stories, business, analysis, opinion, multimedia, upcoming cultural events" htmlUrl="https://www.themoscowtimes.com/" />
+      <outline type="rss" text="utro.ru" title="utro.ru" xmlUrl="http://www.utro.ru/export/rss2.xml" htmlUrl="http://utro.ru/" />
+      <outline type="rss" text="vedomosti.ru" title="vedomosti.ru" xmlUrl="https://www.vedomosti.ru/rss/news" />
+    </outline>
+  </body>
+</opml>

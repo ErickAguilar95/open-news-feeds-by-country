@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Malawi (MWI)</title>
+  </head>
+  <body>
+    <outline text="Malawi" title="Malawi">
+      <outline type="rss" text="malawi24.com - feed" title="malawi24.com - feed" xmlUrl="https://malawi24.com/feed/" />
+      <outline type="rss" text="malawivoice.com - feed - http" title="malawivoice.com - feed - http" xmlUrl="http://www.malawivoice.com/feed/" htmlUrl="http://www.malawivoice.com/" />
+      <outline type="rss" text="malawivoice.com - feed - https" title="malawivoice.com - feed - https" xmlUrl="https://www.malawivoice.com/feed/" />
+      <outline type="rss" text="maravipost.com - feed" title="maravipost.com - feed" xmlUrl="https://www.maravipost.com/feed/" />
+      <outline type="rss" text="mwnation.com - feed" title="mwnation.com - feed" xmlUrl="https://mwnation.com/feed/" />
+      <outline type="rss" text="nyasatimes.com - feed - http" title="nyasatimes.com - feed - http" xmlUrl="http://www.nyasatimes.com/feed/" htmlUrl="http://www.nyasatimes.com/" />
+      <outline type="rss" text="nyasatimes.com - feed - https" title="nyasatimes.com - feed - https" xmlUrl="https://www.nyasatimes.com/feed/" />
+      <outline type="rss" text="nyasatimes.com - feed - national" title="nyasatimes.com - feed - national" xmlUrl="http://www.nyasatimes.com/category/national/feed/" htmlUrl="http://mwnation.com/" />
+      <outline type="rss" text="times.mw - feed" title="times.mw - feed" xmlUrl="https://times.mw/feed/" />
+    </outline>
+  </body>
+</opml>

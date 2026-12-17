@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Chile (CHL)</title>
+  </head>
+  <body>
+    <outline text="Chile" title="Chile">
+      <outline type="rss" text="ciperchile.cl - feed" title="ciperchile.cl - feed" xmlUrl="https://www.ciperchile.cl/feed/" />
+      <outline type="rss" text="cooperativa.cl" title="cooperativa.cl" xmlUrl="https://www.cooperativa.cl/noticias/site/tax/port/all/rss_3___1.xml" />
+      <outline type="rss" text="df.cl - rss" title="df.cl - rss" xmlUrl="https://www.df.cl/noticias/site/list/port/rss.xml" htmlUrl="https://www.df.cl/" />
+      <outline type="rss" text="elciudadano.com - feed" title="elciudadano.com - feed" xmlUrl="https://www.elciudadano.com/feed/" />
+      <outline type="rss" text="elsiglo.cl - feed" title="elsiglo.cl - feed" xmlUrl="https://elsiglo.cl/feed/" htmlUrl="https://elsiglo.cl/" />
+      <outline type="rss" text="ex-ante.cl - feed" title="ex-ante.cl - feed" xmlUrl="https://www.ex-ante.cl/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="https://feeds.feedburner.com/radiobiobio/NNeJ" htmlUrl="https://biobiochile.cl/" />
+      <outline type="rss" text="lanacion.cl - feed" title="lanacion.cl - feed" xmlUrl="https://www.lanacion.cl/feed/" htmlUrl="https://lanacion.cl/" />
+      <outline type="rss" text="latercera.com - rss" title="latercera.com - rss" xmlUrl="https://www.latercera.com/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="publimetro.cl - rss" title="publimetro.cl - rss" xmlUrl="https://www.publimetro.cl/arc/outboundfeeds/rss/?outputType=xml" htmlUrl="https://publimetro.cl/" />
+      <outline type="rss" text="theclinic.cl - feed" title="theclinic.cl - feed" xmlUrl="https://www.theclinic.cl/feed/" htmlUrl="https://www.theclinic.cl/" />
+    </outline>
+  </body>
+</opml>

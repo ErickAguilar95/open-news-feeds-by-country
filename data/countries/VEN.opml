@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Venezuela (VEN)</title>
+  </head>
+  <body>
+    <outline text="Venezuela" title="Venezuela">
+      <outline type="rss" text="caracaschronicles.com - feed" title="caracaschronicles.com - feed" xmlUrl="https://www.caracaschronicles.com/feed/" />
+      <outline type="rss" text="contrapunto.com - feed" title="contrapunto.com - feed" xmlUrl="https://contrapunto.com/feed/" />
+      <outline type="rss" text="correodelcaroni.com - feed" title="correodelcaroni.com - feed" xmlUrl="https://correodelcaroni.com/feed/" />
+      <outline type="rss" text="cronica.uno - feed" title="cronica.uno - feed" xmlUrl="https://cronica.uno/feed/" />
+      <outline type="rss" text="el-nacional.com - rss" title="el-nacional.com - rss" xmlUrl="http://www.el-nacional.com/rss/" htmlUrl="http://el-nacional.com/" />
+      <outline type="rss" text="eldiario.com - feed" title="eldiario.com - feed" xmlUrl="https://eldiario.com/feed/" />
+      <outline type="rss" text="elestimulo.com - feed" title="elestimulo.com - feed" xmlUrl="https://elestimulo.com/feed/" />
+      <outline type="rss" text="elnacional.com - feed" title="elnacional.com - feed" xmlUrl="https://www.elnacional.com/feed/" />
+      <outline type="rss" text="elpitazo.net - feed" title="elpitazo.net - feed" xmlUrl="https://elpitazo.net/feed/" />
+      <outline type="rss" text="feeds.feedburner.com" title="feeds.feedburner.com" xmlUrl="http://feeds.feedburner.com/aporrea/noticias" htmlUrl="http://aporrea.org/" />
+      <outline type="rss" text="runrun.es - feed" title="runrun.es - feed" xmlUrl="https://runrun.es/feed/" />
+      <outline type="rss" text="talcualdigital.com - feed" title="talcualdigital.com - feed" xmlUrl="https://talcualdigital.com/feed/" />
+      <outline type="rss" text="ultimasnoticias.com.ve - feed" title="ultimasnoticias.com.ve - feed" xmlUrl="https://ultimasnoticias.com.ve/feed/" />
+      <outline type="rss" text="venezuelanalysis.com - feed" title="venezuelanalysis.com - feed" xmlUrl="https://venezuelanalysis.com/feed" />
+    </outline>
+  </body>
+</opml>

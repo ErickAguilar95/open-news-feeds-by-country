@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Kuwait (KWT)</title>
+  </head>
+  <body>
+    <outline text="Kuwait" title="Kuwait">
+      <outline type="rss" text="248am.com - feed" title="248am.com - feed" xmlUrl="https://248am.com/feed/" />
+      <outline type="rss" text="timeskuwait.com - feed" title="timeskuwait.com - feed" xmlUrl="https://timeskuwait.com/feed/" />
+    </outline>
+  </body>
+</opml>

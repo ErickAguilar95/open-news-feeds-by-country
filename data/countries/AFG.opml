@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Afghanistan (AFG)</title>
+  </head>
+  <body>
+    <outline text="Afghanistan" title="Afghanistan">
+      <outline type="rss" text="8am.media - feed" title="8am.media - feed" xmlUrl="https://8am.media/eng/feed/" />
+      <outline type="rss" text="amu.tv - feed" title="amu.tv - feed" xmlUrl="https://amu.tv/feed/" />
+      <outline type="rss" text="ariananews.af - feed" title="ariananews.af - feed" xmlUrl="https://www.ariananews.af/feed/" />
+      <outline type="rss" text="etilaatroz.com - feed" title="etilaatroz.com - feed" xmlUrl="https://www.etilaatroz.com/feed/" />
+      <outline type="rss" text="kabulnow.com - feed" title="kabulnow.com - feed" xmlUrl="https://kabulnow.com/feed/" />
+      <outline type="rss" text="khaama.com - feed" title="khaama.com - feed" xmlUrl="https://www.khaama.com/feed/" />
+      <outline type="rss" text="pa.azadiradio.org" title="pa.azadiradio.org" xmlUrl="http://pa.azadiradio.org/api/epiqq" htmlUrl="http://pa.azadiradio.org/" />
+      <outline type="rss" text="rukhshana.com - feed" title="rukhshana.com - feed" xmlUrl="https://rukhshana.com/en/feed/" />
+      <outline type="rss" text="shamshadnews.com - feed" title="shamshadnews.com - feed" xmlUrl="https://shamshadnews.com/feed" />
+      <outline type="rss" text="zantimes.com - feed" title="zantimes.com - feed" xmlUrl="https://zantimes.com/feed/" />
+    </outline>
+  </body>
+</opml>

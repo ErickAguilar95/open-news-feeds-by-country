@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Togo (TGO)</title>
+  </head>
+  <body>
+    <outline text="Togo" title="Togo">
+      <outline type="rss" text="27avril.com - feed" title="27avril.com - feed" xmlUrl="https://www.27avril.com/feed/" />
+      <outline type="rss" text="atop.tg - feed" title="atop.tg - feed" xmlUrl="https://www.atop.tg/feed" />
+      <outline type="rss" text="feeds2.feedburner.com" title="feeds2.feedburner.com" xmlUrl="http://feeds2.feedburner.com/Actualite_Togo" htmlUrl="http://www.jeuneafrique.com/pays/togo/togo.asp" />
+      <outline type="rss" text="icilome.com - feed" title="icilome.com - feed" xmlUrl="https://www.icilome.com/feed/" />
+      <outline type="rss" text="togoactualite.com - feed" title="togoactualite.com - feed" xmlUrl="https://www.togoactualite.com/feed/" />
+      <outline type="rss" text="togopresse.tg - feed" title="togopresse.tg - feed" xmlUrl="https://togopresse.tg/feed" />
+    </outline>
+  </body>
+</opml>

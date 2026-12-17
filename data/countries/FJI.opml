@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Fiji (FJI)</title>
+  </head>
+  <body>
+    <outline text="Fiji" title="Fiji">
+      <outline type="rss" text="fbcnews.com.fj - feed" title="fbcnews.com.fj - feed" xmlUrl="https://www.fbcnews.com.fj/feed/" />
+      <outline type="rss" text="islandsbusiness.com - feed" title="islandsbusiness.com - feed" xmlUrl="https://islandsbusiness.com/feed/" />
+    </outline>
+  </body>
+</opml>

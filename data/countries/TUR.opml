@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Türkiye (TUR)</title>
+  </head>
+  <body>
+    <outline text="Türkiye" title="Türkiye">
+      <outline type="rss" text="aa.com.tr - default - rss - en" title="aa.com.tr - default - rss - en" xmlUrl="https://www.aa.com.tr/en/rss/default?cat=guncel" />
+      <outline type="rss" text="aa.com.tr - default - rss - tr" title="aa.com.tr - default - rss - tr" xmlUrl="https://www.aa.com.tr/tr/rss/default?cat=guncel" />
+      <outline type="rss" text="aktifhaber.com - rss" title="aktifhaber.com - rss" xmlUrl="http://www.aktifhaber.com/rss/" htmlUrl="http://www.aktifhaber.com" />
+      <outline type="rss" text="bianet.org" title="bianet.org" xmlUrl="https://bianet.org/biamag.rss" />
+      <outline type="rss" text="cnnturk.com" title="cnnturk.com" xmlUrl="https://www.cnnturk.com/feed/rss/all/news" />
+      <outline type="rss" text="cumhuriyet.com.tr - son_dakika - rss - http" title="cumhuriyet.com.tr - son_dakika - rss - http" xmlUrl="http://www.cumhuriyet.com.tr/rss/son_dakika.xml" htmlUrl="http://www.cumhuriyet.com.tr" />
+      <outline type="rss" text="cumhuriyet.com.tr - son_dakika - rss - https" title="cumhuriyet.com.tr - son_dakika - rss - https" xmlUrl="https://www.cumhuriyet.com.tr/rss/son_dakika.xml" />
+      <outline type="rss" text="dailysabah.com" title="dailysabah.com" xmlUrl="https://www.dailysabah.com/rssFeed/turkey" />
+      <outline type="rss" text="ensonhaber.com - rss" title="ensonhaber.com - rss" xmlUrl="http://www.ensonhaber.com/rss.xml" htmlUrl="http://ensonhaber.com/" />
+      <outline type="rss" text="fotomac.com.tr" title="fotomac.com.tr" xmlUrl="http://www.fotomac.com.tr/rss/besiktas.xml" htmlUrl="http://fotomac.com.tr/" />
+      <outline type="rss" text="gazetevatan.com" title="gazetevatan.com" xmlUrl="http://www.gazetevatan.com/rss/gundem.xml" htmlUrl="http://gazetevatan.com/" />
+      <outline type="rss" text="haberturk.com - haberturk" title="haberturk.com - haberturk" xmlUrl="http://www.haberturk.com/haberturk.xml" htmlUrl="http://haberturk.com/" />
+      <outline type="rss" text="haberturk.com - rss" title="haberturk.com - rss" xmlUrl="https://www.haberturk.com/rss" />
+      <outline type="rss" text="hurriyet.com.tr" title="hurriyet.com.tr" xmlUrl="https://www.hurriyet.com.tr/rss/anasayfa" />
+      <outline type="rss" text="internethaber.com" title="internethaber.com" xmlUrl="http://www.internethaber.com/rss/last_min.xml" htmlUrl="http://internethaber.com/" />
+      <outline type="rss" text="milliyet.com.tr" title="milliyet.com.tr" xmlUrl="https://www.milliyet.com.tr/rss/rssNew/gundemRss.xml" />
+      <outline type="rss" text="mynet.com" title="mynet.com" xmlUrl="http://www.mynet.com/haber/rss/sondakika" htmlUrl="http://www.mynet.com/haber/" />
+      <outline type="rss" text="ntv.com.tr" title="ntv.com.tr" xmlUrl="https://www.ntv.com.tr/gundem.rss" />
+      <outline type="rss" text="rss.haberler.com" title="rss.haberler.com" xmlUrl="http://rss.haberler.com/rsskonu.asp?konu=guncel" htmlUrl="http://haberler.com/" />
+      <outline type="rss" text="sabah.com.tr - anasayfa" title="sabah.com.tr - anasayfa" xmlUrl="http://www.sabah.com.tr/rss/anasayfa.xml" htmlUrl="http://sabah.com.tr/" />
+      <outline type="rss" text="sabah.com.tr - gundem" title="sabah.com.tr - gundem" xmlUrl="https://www.sabah.com.tr/rss/gundem.xml" />
+      <outline type="rss" text="sondakika.haber7.com" title="sondakika.haber7.com" xmlUrl="http://sondakika.haber7.com/sondakika.rss" htmlUrl="http://haber7.com/" />
+      <outline type="rss" text="sozcu.com.tr" title="sozcu.com.tr" xmlUrl="https://www.sozcu.com.tr/feeds-rss-category-sozcu" />
+      <outline type="rss" text="sporx.com - rss" title="sporx.com - rss" xmlUrl="http://www.sporx.com/_xml/rss.php" htmlUrl="http://sporx.com/" />
+      <outline type="rss" text="star.com.tr - rss" title="star.com.tr - rss" xmlUrl="http://www.star.com.tr/rss/rss.asp" htmlUrl="http://www.stargazete.com" />
+      <outline type="rss" text="stargazete.com - rss" title="stargazete.com - rss" xmlUrl="http://www.stargazete.com/rss/rss.asp" htmlUrl="http://stargazete.com/" />
+      <outline type="rss" text="yenisafak.com.tr - rss" title="yenisafak.com.tr - rss" xmlUrl="http://www.yenisafak.com.tr/rss/" htmlUrl="http://www.yenisafak.com.tr" />
+    </outline>
+  </body>
+</opml>

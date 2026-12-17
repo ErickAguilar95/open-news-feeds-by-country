@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Kyrgyzstan (KGZ)</title>
+  </head>
+  <body>
+    <outline text="Kyrgyzstan" title="Kyrgyzstan">
+      <outline type="rss" text="24.kg - rss - english" title="24.kg - rss - english" xmlUrl="https://24.kg/english/rss/" />
+      <outline type="rss" text="24.kg - rss - https" title="24.kg - rss - https" xmlUrl="https://24.kg/rss/" />
+      <outline type="rss" text="akipress.com - en" title="akipress.com - en" xmlUrl="http://www.akipress.com/rss/en.rss" htmlUrl="http://www.akipress.com/" />
+      <outline type="rss" text="akipress.com - news" title="akipress.com - news" xmlUrl="https://akipress.com/rss/news.rss" />
+      <outline type="rss" text="en.kabar.kg - rss" title="en.kabar.kg - rss" xmlUrl="https://en.kabar.kg/rss" />
+      <outline type="rss" text="kabar.kg - rss" title="kabar.kg - rss" xmlUrl="https://kabar.kg/rss" />
+      <outline type="rss" text="kloop.kg - feed" title="kloop.kg - feed" xmlUrl="https://kloop.kg/feed/" />
+      <outline type="rss" text="knews.kg - feed" title="knews.kg - feed" xmlUrl="https://knews.kg/feed/" />
+      <outline type="rss" text="knews.kg - rss" title="knews.kg - rss" xmlUrl="http://www.knews.kg/pro_dengi/rss/" htmlUrl="http://knews.kg/" />
+      <outline type="rss" text="tazabek.kg" title="tazabek.kg" xmlUrl="http://www.tazabek.kg/rss/news.rss" htmlUrl="http://tazabek.kg/" />
+      <outline type="rss" text="uz.ca-news.org" title="uz.ca-news.org" xmlUrl="http://uz.ca-news.org/rss/main.rss" htmlUrl="http://ca-news.org/" />
+      <outline type="rss" text="vesti.kg" title="vesti.kg" xmlUrl="http://www.vesti.kg/index.php?option=com_k2&amp;view=itemlist&amp;format=feed" htmlUrl="http://vesti.kg/" />
+    </outline>
+  </body>
+</opml>

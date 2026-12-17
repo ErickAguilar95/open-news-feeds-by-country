@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Tanzania (TZA)</title>
+  </head>
+  <body>
+    <outline text="Tanzania" title="Tanzania">
+      <outline type="rss" text="dailynews.co.tz - feed" title="dailynews.co.tz - feed" xmlUrl="https://dailynews.co.tz/feed/" />
+      <outline type="rss" text="globalpublishers.co.tz - feed" title="globalpublishers.co.tz - feed" xmlUrl="https://globalpublishers.co.tz/feed/" />
+      <outline type="rss" text="habarileo.co.tz - feed" title="habarileo.co.tz - feed" xmlUrl="https://habarileo.co.tz/feed/" />
+      <outline type="rss" text="issamichuzi.blogspot.com" title="issamichuzi.blogspot.com" xmlUrl="https://issamichuzi.blogspot.com/feeds/posts/default" />
+      <outline type="rss" text="jamhurimedia.co.tz - feed" title="jamhurimedia.co.tz - feed" xmlUrl="https://www.jamhurimedia.co.tz/feed/" />
+      <outline type="rss" text="thechanzo.com - feed" title="thechanzo.com - feed" xmlUrl="https://thechanzo.com/feed/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Burundi (BDI)</title>
+  </head>
+  <body>
+    <outline text="Burundi" title="Burundi">
+      <outline type="rss" text="abpinfo.bi - feed" title="abpinfo.bi - feed" xmlUrl="https://www.abpinfo.bi/feed/" />
+      <outline type="rss" text="iwacu-burundi.org - feed - http" title="iwacu-burundi.org - feed - http" xmlUrl="http://www.iwacu-burundi.org/feed/" htmlUrl="http://iwacu-burundi.org/" />
+      <outline type="rss" text="iwacu-burundi.org - feed - https" title="iwacu-burundi.org - feed - https" xmlUrl="https://www.iwacu-burundi.org/feed/" />
+      <outline type="rss" text="iwacu-burundi.org - feed - presidence" title="iwacu-burundi.org - feed - presidence" xmlUrl="http://www.iwacu-burundi.org/tag/presidence/feed/" htmlUrl="http://www.rtnb.bi/" />
+      <outline type="rss" text="jimberemag.org - feed" title="jimberemag.org - feed" xmlUrl="https://www.jimberemag.org/feed/" />
+      <outline type="rss" text="sosmediasburundi.org - feed" title="sosmediasburundi.org - feed" xmlUrl="https://www.sosmediasburundi.org/feed/" />
+    </outline>
+  </body>
+</opml>

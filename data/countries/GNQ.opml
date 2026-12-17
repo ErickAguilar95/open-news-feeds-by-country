@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Equatorial Guinea (GNQ)</title>
+  </head>
+  <body>
+    <outline text="Equatorial Guinea" title="Equatorial Guinea">
+      <outline type="rss" text="diariorombe.es - feed" title="diariorombe.es - feed" xmlUrl="https://www.diariorombe.es/feed/" />
+      <outline type="rss" text="radiomacuto.net - feed" title="radiomacuto.net - feed" xmlUrl="https://www.radiomacuto.net/feed/" />
+      <outline type="rss" text="realequatorialguinea.com - feed" title="realequatorialguinea.com - feed" xmlUrl="https://realequatorialguinea.com/feed/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Latvia (LVA)</title>
+  </head>
+  <body>
+    <outline text="Latvia" title="Latvia">
+      <outline type="rss" text="apollo.lv - rss" title="apollo.lv - rss" xmlUrl="https://www.apollo.lv/rss" />
+      <outline type="rss" text="bnn-news.com - feed" title="bnn-news.com - feed" xmlUrl="https://bnn-news.com/feed" />
+      <outline type="rss" text="delfi.lv - rss" title="delfi.lv - rss" xmlUrl="http://www.delfi.lv/rss.php" htmlUrl="http://delfi.lv/" />
+      <outline type="rss" text="diena.lv - rss" title="diena.lv - rss" xmlUrl="https://www.diena.lv/rss" />
+      <outline type="rss" text="eng.lsm.lv - rss" title="eng.lsm.lv - rss" xmlUrl="https://eng.lsm.lv/rss/" />
+      <outline type="rss" text="gorod.lv" title="gorod.lv" xmlUrl="http://www.gorod.lv/rss-news.php" htmlUrl="http://gorod.lv/" />
+      <outline type="rss" text="jauns.lv - rss" title="jauns.lv - rss" xmlUrl="https://jauns.lv/rss" />
+      <outline type="rss" text="lsm.lv - rss" title="lsm.lv - rss" xmlUrl="https://www.lsm.lv/rss/" />
+      <outline type="rss" text="rebaltica.lv - feed" title="rebaltica.lv - feed" xmlUrl="https://rebaltica.lv/feed/" />
+      <outline type="rss" text="rus.lsm.lv - rss" title="rus.lsm.lv - rss" xmlUrl="https://rus.lsm.lv/rss/" />
+      <outline type="rss" text="tvnet.lv - rss" title="tvnet.lv - rss" xmlUrl="https://www.tvnet.lv/rss" />
+    </outline>
+  </body>
+</opml>

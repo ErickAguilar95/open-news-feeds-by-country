@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Dominica (DMA)</title>
+  </head>
+  <body>
+    <outline text="Dominica" title="Dominica">
+      <outline type="rss" text="dominicanewsonline.com - feed - news - http" title="dominicanewsonline.com - feed - news - http" xmlUrl="http://dominicanewsonline.com/news/feed/" htmlUrl="http://dominicanewsonline.com/" />
+      <outline type="rss" text="dominicanewsonline.com - feed - news - https" title="dominicanewsonline.com - feed - news - https" xmlUrl="https://dominicanewsonline.com/news/feed/" />
+      <outline type="rss" text="natureisle.news - feed" title="natureisle.news - feed" xmlUrl="https://natureisle.news/feed" />
+    </outline>
+  </body>
+</opml>

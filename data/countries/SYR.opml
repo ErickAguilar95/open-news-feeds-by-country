@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Syria (SYR)</title>
+  </head>
+  <body>
+    <outline text="Syria" title="Syria">
+      <outline type="rss" text="alwatan.sy - feed" title="alwatan.sy - feed" xmlUrl="https://alwatan.sy/feed" />
+      <outline type="rss" text="enabbaladi.net - feed" title="enabbaladi.net - feed" xmlUrl="https://www.enabbaladi.net/feed/" />
+      <outline type="rss" text="levant24.com - feed" title="levant24.com - feed" xmlUrl="https://levant24.com/feed/" />
+      <outline type="rss" text="npasyria.com - feed" title="npasyria.com - feed" xmlUrl="https://npasyria.com/en/feed/" />
+      <outline type="rss" text="sana.sy - ?feed=rss2" title="sana.sy - ?feed=rss2" xmlUrl="https://sana.sy/?feed=rss2" />
+      <outline type="rss" text="sana.sy - en" title="sana.sy - en" xmlUrl="https://sana.sy/en/?feed=rss2" />
+      <outline type="rss" text="sana.sy - tr" title="sana.sy - tr" xmlUrl="http://www.sana.sy/tr/?feed=rss2" htmlUrl="http://sana.sy/index_eng.html" />
+      <outline type="rss" text="syria-report.com - feed" title="syria-report.com - feed" xmlUrl="https://syria-report.com/feed/" />
+      <outline type="rss" text="syria.tv - rss" title="syria.tv - rss" xmlUrl="https://www.syria.tv/rss" />
+      <outline type="rss" text="syriadirect.org - feed" title="syriadirect.org - feed" xmlUrl="https://syriadirect.org/feed/" />
+      <outline type="rss" text="syrianobserver.com - feed" title="syrianobserver.com - feed" xmlUrl="https://syrianobserver.com/feed" />
+      <outline type="rss" text="zamanalwsl.net - rss" title="zamanalwsl.net - rss" xmlUrl="https://www.zamanalwsl.net/rss" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Croatia (HRV)</title>
+  </head>
+  <body>
+    <outline text="Croatia" title="Croatia">
+      <outline type="rss" text="24sata.hr - aktualno" title="24sata.hr - aktualno" xmlUrl="https://www.24sata.hr/feeds/aktualno.xml" />
+      <outline type="rss" text="24sata.hr - news" title="24sata.hr - news" xmlUrl="http://www.24sata.hr/feeds/news.xml" htmlUrl="http://24sata.hr/" />
+      <outline type="rss" text="dnevnik.hr" title="dnevnik.hr" xmlUrl="https://dnevnik.hr/assets/feed/articles/" />
+      <outline type="rss" text="index.hr - rss" title="index.hr - rss" xmlUrl="https://www.index.hr/rss" htmlUrl="https://www.index.hr/" />
+      <outline type="rss" text="jutarnji.hr - feed" title="jutarnji.hr - feed" xmlUrl="https://www.jutarnji.hr/feed" />
+      <outline type="rss" text="n1info.hr - feed" title="n1info.hr - feed" xmlUrl="https://n1info.hr/feed/" />
+      <outline type="rss" text="net.hr - feed" title="net.hr - feed" xmlUrl="https://net.hr/feed" />
+      <outline type="rss" text="novilist.hr - feed" title="novilist.hr - feed" xmlUrl="https://www.novilist.hr/feed/" />
+      <outline type="rss" text="poslovni.hr - feed" title="poslovni.hr - feed" xmlUrl="https://www.poslovni.hr/feed" />
+      <outline type="rss" text="rss.dnevnik.hr" title="rss.dnevnik.hr" xmlUrl="http://rss.dnevnik.hr/index.rss" htmlUrl="http://dnevnik.hr/" />
+      <outline type="rss" text="slobodnadalmacija.hr - feed" title="slobodnadalmacija.hr - feed" xmlUrl="https://slobodnadalmacija.hr/feed" />
+      <outline type="rss" text="telegram.hr - feed" title="telegram.hr - feed" xmlUrl="https://www.telegram.hr/feed/" />
+      <outline type="rss" text="total-croatia-news.com - feed" title="total-croatia-news.com - feed" xmlUrl="https://total-croatia-news.com/feed/" />
+      <outline type="rss" text="tportal.hr - naslovnicarss" title="tportal.hr - naslovnicarss" xmlUrl="http://www.tportal.hr/rss/naslovnicarss.xml" htmlUrl="http://tportal.hr/" />
+      <outline type="rss" text="tportal.hr - rss" title="tportal.hr - rss" xmlUrl="https://www.tportal.hr/rss" />
+      <outline type="rss" text="vecernji.hr" title="vecernji.hr" xmlUrl="https://www.vecernji.hr/feeds/latest" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Democratic Republic of the Congo (COD)</title>
+  </head>
+  <body>
+    <outline text="Democratic Republic of the Congo" title="Democratic Republic of the Congo">
+      <outline type="rss" text="actualite.cd - feed" title="actualite.cd - feed" xmlUrl="https://actualite.cd/feed" />
+      <outline type="rss" text="congoplanet.com" title="congoplanet.com" xmlUrl="http://www.congoplanet.com/feeds/rss_congo_africa.xml" htmlUrl="http://www.congoplanet.com" />
+      <outline type="rss" text="econewsrdc.com - feed" title="econewsrdc.com - feed" xmlUrl="https://econewsrdc.com/feed/" />
+      <outline type="rss" text="election-net.com - feed" title="election-net.com - feed" xmlUrl="https://election-net.com/feed" />
+      <outline type="rss" text="habarirdc.net - feed" title="habarirdc.net - feed" xmlUrl="https://habarirdc.net/feed/" />
+      <outline type="rss" text="infos27.cd - feed" title="infos27.cd - feed" xmlUrl="https://infos27.cd/feed/" />
+      <outline type="rss" text="kilalopress.net - feed" title="kilalopress.net - feed" xmlUrl="https://kilalopress.net/feed/" />
+      <outline type="rss" text="kivumorningpost.com - feed" title="kivumorningpost.com - feed" xmlUrl="https://kivumorningpost.com/feed" />
+      <outline type="rss" text="lepotentiel.cd - feed" title="lepotentiel.cd - feed" xmlUrl="https://lepotentiel.cd/feed/" />
+      <outline type="rss" text="politico.cd - feed" title="politico.cd - feed" xmlUrl="https://www.politico.cd/feed/" />
+      <outline type="rss" text="scooprdc.net - feed" title="scooprdc.net - feed" xmlUrl="https://scooprdc.net/feed/" />
+    </outline>
+  </body>
+</opml>

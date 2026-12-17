@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Gambia (GMB)</title>
+  </head>
+  <body>
+    <outline text="Gambia" title="Gambia">
+      <outline type="rss" text="alkambatimes.com - feed" title="alkambatimes.com - feed" xmlUrl="https://alkambatimes.com/feed" />
+      <outline type="rss" text="kerrfatou.com - feed" title="kerrfatou.com - feed" xmlUrl="https://kerrfatou.com/feed/" />
+      <outline type="rss" text="thepoint.gm" title="thepoint.gm" xmlUrl="http://thepoint.gm/posts/rss/xml" htmlUrl="http://thepoint.gm/" />
+    </outline>
+  </body>
+</opml>

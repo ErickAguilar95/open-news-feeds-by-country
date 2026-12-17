@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Guyana (GUY)</title>
+  </head>
+  <body>
+    <outline text="Guyana" title="Guyana">
+      <outline type="rss" text="demerarawaves.com - feed" title="demerarawaves.com - feed" xmlUrl="https://demerarawaves.com/feed/" />
+      <outline type="rss" text="dpi.gov.gy - feed" title="dpi.gov.gy - feed" xmlUrl="https://dpi.gov.gy/feed/" />
+      <outline type="rss" text="guyanachronicle.com - feed" title="guyanachronicle.com - feed" xmlUrl="https://guyanachronicle.com/feed/" />
+      <outline type="rss" text="guyanatimesgy.com - feed" title="guyanatimesgy.com - feed" xmlUrl="https://guyanatimesgy.com/feed/" />
+      <outline type="rss" text="inewsguyana.com - feed" title="inewsguyana.com - feed" xmlUrl="https://www.inewsguyana.com/feed/" />
+      <outline type="rss" text="kaieteurnewsonline.com - feed - http" title="kaieteurnewsonline.com - feed - http" xmlUrl="http://www.kaieteurnewsonline.com/feed/" htmlUrl="http://kaieteurnewsonline.com/" />
+      <outline type="rss" text="kaieteurnewsonline.com - feed - https" title="kaieteurnewsonline.com - feed - https" xmlUrl="https://www.kaieteurnewsonline.com/feed/" />
+      <outline type="rss" text="oilnow.gy - feed" title="oilnow.gy - feed" xmlUrl="https://oilnow.gy/feed/" />
+      <outline type="rss" text="villagevoicenews.com - feed" title="villagevoicenews.com - feed" xmlUrl="https://villagevoicenews.com/feed/" />
+    </outline>
+  </body>
+</opml>

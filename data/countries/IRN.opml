@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Iran (IRN)</title>
+  </head>
+  <body>
+    <outline text="Iran" title="Iran">
+      <outline type="rss" text="asriran.com - allnews - rss - fa - http" title="asriran.com - allnews - rss - fa - http" xmlUrl="http://www.asriran.com/fa/rss/allnews" htmlUrl="http://asriran.com/" />
+      <outline type="rss" text="asriran.com - allnews - rss - fa - https" title="asriran.com - allnews - rss - fa - https" xmlUrl="https://www.asriran.com/fa/rss/allnews" description="اخبار، قیمت طلا و ارز، قیمت خودرو، اخبار کرونا، فیلم و کلیپ های به روز و خواندی های جالب" htmlUrl="https://www.asriran.com/" />
+      <outline type="rss" text="donya-e-eqtesad.com" title="donya-e-eqtesad.com" xmlUrl="https://donya-e-eqtesad.com/fa/feeds/" />
+      <outline type="rss" text="en.irna.ir - rss" title="en.irna.ir - rss" xmlUrl="https://en.irna.ir/rss" />
+      <outline type="rss" text="en.isna.ir - rss" title="en.isna.ir - rss" xmlUrl="https://en.isna.ir/rss" />
+      <outline type="rss" text="en.mehrnews.com - rss" title="en.mehrnews.com - rss" xmlUrl="https://en.mehrnews.com/rss" />
+      <outline type="rss" text="hamshahrionline.ir - rss - http" title="hamshahrionline.ir - rss - http" xmlUrl="http://www.hamshahrionline.ir/rss" htmlUrl="http://hamshahrionline.ir/" />
+      <outline type="rss" text="hamshahrionline.ir - rss - https" title="hamshahrionline.ir - rss - https" xmlUrl="https://www.hamshahrionline.ir/rss" />
+      <outline type="rss" text="ir.voanews.com" title="ir.voanews.com" xmlUrl="http://ir.voanews.com/api/zkup_empmy" htmlUrl="http://ir.voanews.com/" />
+      <outline type="rss" text="irna.ir - rss" title="irna.ir - rss" xmlUrl="https://www.irna.ir/rss" />
+      <outline type="rss" text="isna.ir - rss" title="isna.ir - rss" xmlUrl="https://www.isna.ir/rss" description="جدیدترین اخبار دانشگاهی،علمی،فن آوری،ورزشی،اجتماعی،سیاسی،اقتصادی ایران و سایر مناطق جهان را در خبرگزاری ایسنا بخوانید | isna.ir, isna.news, isnanews.com, isnanews.ir, isnanews, isna.org.ir, isna news agency" />
+      <outline type="rss" text="khabaronline.ir - rss" title="khabaronline.ir - rss" xmlUrl="https://www.khabaronline.ir/rss" description="تازهترین اخبار و تحلیلها و درباره اخبار ورزشی، حوادث، سیاسی، اقتصادی، فرهنگی و گردشگری را در خبرآنلاین بخوانید" htmlUrl="https://www.khabaronline.ir/" />
+      <outline type="rss" text="mehrnews.com - rss - http" title="mehrnews.com - rss - http" xmlUrl="http://www.mehrnews.com/rss" htmlUrl="http://mehrnews.com/" />
+      <outline type="rss" text="mehrnews.com - rss - https" title="mehrnews.com - rss - https" xmlUrl="https://www.mehrnews.com/rss" description="خبرگزاری مهر آخرين اخبار ايران جهان سياست ورزش اقتصاد فرهنگ حوزه دانشگاه هنر فيلم عکس مجله مهر و استان ها | mehrnews.com, mehrnews, mehr news agency" htmlUrl="https://www.mehrnews.com/" />
+      <outline type="rss" text="radiofarda.com" title="radiofarda.com" xmlUrl="http://www.radiofarda.com/api/" htmlUrl="http://radiofarda.com/" />
+      <outline type="rss" text="rss.wn.com" title="rss.wn.com" xmlUrl="http://rss.wn.com/English/related-articles/2014/12/08/Major_Iranian_world_wire_industries_to_assemble_in_Tehran/" htmlUrl="http://www.dw.de/%D8%AF%D9%88%DB%8C%DA%86%D9%87-%D9%88%D9%84%D9%87-%D9%81%D8%A7%D8%B1%D8%B3%DB%8C/s-9993" />
+      <outline type="rss" text="tabnak.ir - allnews - rss - fa - http" title="tabnak.ir - allnews - rss - fa - http" xmlUrl="http://www.tabnak.ir/fa/rss/allnews" htmlUrl="http://tabnak.ir/" />
+      <outline type="rss" text="tabnak.ir - allnews - rss - fa - https" title="tabnak.ir - allnews - rss - fa - https" xmlUrl="https://www.tabnak.ir/fa/rss/allnews" description="سایت خبری تحلیلی تابناک | اخبار ایران و جهان | TABNAK" htmlUrl="https://www.tabnak.ir/" />
+      <outline type="rss" text="tasnimnews.com" title="tasnimnews.com" xmlUrl="https://www.tasnimnews.com/fa/rss/feed/0/8/0/%D9%85%D9%87%D9%85%D8%AA%D8%B1%DB%8C%D9%86-%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%AA%D8%B3%D9%86%DB%8C%D9%85" description="اخبار ایران و جهان را در خبرگزاری تسنیم بخوانید" htmlUrl="https://www.tasnimnews.com/" />
+      <outline type="rss" text="tehrantimes.com - rss" title="tehrantimes.com - rss" xmlUrl="https://www.tehrantimes.com/rss" />
+      <outline type="rss" text="yjc.ir" title="yjc.ir" xmlUrl="https://www.yjc.ir/fa/rss/allnews" description="www.Yjc.news" htmlUrl="https://www.yjc.ir/" />
+    </outline>
+  </body>
+</opml>

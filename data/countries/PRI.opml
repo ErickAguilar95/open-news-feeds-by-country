@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Puerto Rico (PRI)</title>
+  </head>
+  <body>
+    <outline text="Puerto Rico" title="Puerto Rico">
+      <outline type="rss" text="estrella51.blogspot.com" title="estrella51.blogspot.com" xmlUrl="http://estrella51.blogspot.com/feeds/posts/default?alt=rss" htmlUrl="http://notiuno.com/" />
+      <outline type="rss" text="noticel.com - feed" title="noticel.com - feed" xmlUrl="http://noticel.com/feed" htmlUrl="http://noticel.com/" />
+    </outline>
+  </body>
+</opml>

@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Senegal (SEN)</title>
+  </head>
+  <body>
+    <outline text="Senegal" title="Senegal">
+      <outline type="rss" text="dakaractu.com" title="dakaractu.com" xmlUrl="https://www.dakaractu.com/xml/syndication.rss" />
+      <outline type="rss" text="emedia.sn - feed" title="emedia.sn - feed" xmlUrl="https://emedia.sn/feed" />
+      <outline type="rss" text="lequotidien.sn - feed" title="lequotidien.sn - feed" xmlUrl="https://lequotidien.sn/feed/" />
+      <outline type="rss" text="leral.net - syndication - xml - http" title="leral.net - syndication - xml - http" xmlUrl="http://www.leral.net/xml/syndication.rss" htmlUrl="http://leral.net/" />
+      <outline type="rss" text="leral.net - syndication - xml - https" title="leral.net - syndication - xml - https" xmlUrl="https://www.leral.net/xml/syndication.rss" />
+      <outline type="rss" text="lesoleil.sn - feed" title="lesoleil.sn - feed" xmlUrl="https://www.lesoleil.sn/feed/" />
+      <outline type="rss" text="pressafrik.com" title="pressafrik.com" xmlUrl="https://www.pressafrik.com/xml/syndication.rss" />
+      <outline type="rss" text="rewmi.com - feed" title="rewmi.com - feed" xmlUrl="https://www.rewmi.com/feed" />
+      <outline type="rss" text="sanslimitesn.com - feed" title="sanslimitesn.com - feed" xmlUrl="http://www.sanslimitesn.com/tag/exclusivite-pressafrik-com/feed/" htmlUrl="http://www.pressafrik.com/" />
+      <outline type="rss" text="senego.com - feed - http" title="senego.com - feed - http" xmlUrl="http://senego.com/feed" htmlUrl="http://senego.net/" />
+      <outline type="rss" text="senego.com - feed - https" title="senego.com - feed - https" xmlUrl="https://senego.com/feed" />
+      <outline type="rss" text="senenews.com - feed" title="senenews.com - feed" xmlUrl="https://www.senenews.com/feed" />
+      <outline type="rss" text="wiwsport.com" title="wiwsport.com" xmlUrl="http://www.wiwsport.com/rss/fluxrss.xml" htmlUrl="http://wiwsport.com/" />
+      <outline type="rss" text="xalimasn.com - feed" title="xalimasn.com - feed" xmlUrl="http://xalimasn.com/une-refutation-des-theses-de-lanimateur-tekhe-gaye-et-autres-porte-propagandes-sur-les-supposes-60-milliards-de-aliou-sall/feed/" htmlUrl="http://xalimasn.com/" />
+    </outline>
+  </body>
+</opml>

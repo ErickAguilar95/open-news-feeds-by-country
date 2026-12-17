@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Cambodia (KHM)</title>
+  </head>
+  <body>
+    <outline text="Cambodia" title="Cambodia">
+      <outline type="rss" text="b2b-cambodia.com - feed" title="b2b-cambodia.com - feed" xmlUrl="https://www.b2b-cambodia.com/feed/" />
+      <outline type="rss" text="cambodiainvestmentreview.com - feed" title="cambodiainvestmentreview.com - feed" xmlUrl="https://cambodiainvestmentreview.com/feed/" />
+      <outline type="rss" text="cambojanews.com - feed" title="cambojanews.com - feed" xmlUrl="https://cambojanews.com/feed/" />
+      <outline type="rss" text="dap-news.com - feed" title="dap-news.com - feed" xmlUrl="https://www.dap-news.com/feed/" />
+      <outline type="rss" text="kampucheathmey.com - feed" title="kampucheathmey.com - feed" xmlUrl="https://www.kampucheathmey.com/feed/" />
+      <outline type="rss" text="khmer.rfi.fr - rss" title="khmer.rfi.fr - rss" xmlUrl="http://www.khmer.rfi.fr/cambodia/rss" htmlUrl="http://khmer.rfi.fr/" />
+      <outline type="rss" text="rss.wn.com" title="rss.wn.com" xmlUrl="http://rss.wn.com/English/related-articles/2014/12/16/CAMBODIA_PRESSGeneral_Electric_to_sign_power_deal_with_Cambo/" htmlUrl="http://phnompenhpost.com/" />
+    </outline>
+  </body>
+</opml>

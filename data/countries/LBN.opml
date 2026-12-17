@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Lebanon (LBN)</title>
+  </head>
+  <body>
+    <outline text="Lebanon" title="Lebanon">
+      <outline type="rss" text="annahar.com - rss" title="annahar.com - rss" xmlUrl="https://www.annahar.com/rss" />
+      <outline type="rss" text="beirut-today.com - feed" title="beirut-today.com - feed" xmlUrl="https://beirut-today.com/feed/" />
+      <outline type="rss" text="daraj.media - feed" title="daraj.media - feed" xmlUrl="https://daraj.media/feed/" />
+      <outline type="rss" text="executive-magazine.com - feed" title="executive-magazine.com - feed" xmlUrl="https://www.executive-magazine.com/feed" />
+      <outline type="rss" text="lbcgroup.tv" title="lbcgroup.tv" xmlUrl="https://www.lbcgroup.tv/Rss/latest-news/en" />
+      <outline type="rss" text="nna-leb.gov.lb - rss" title="nna-leb.gov.lb - rss" xmlUrl="https://www.nna-leb.gov.lb/en/rss" />
+      <outline type="rss" text="the961.com - feed" title="the961.com - feed" xmlUrl="https://www.the961.com/feed/" />
+    </outline>
+  </body>
+</opml>

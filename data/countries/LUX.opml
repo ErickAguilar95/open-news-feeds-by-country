@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Luxembourg (LUX)</title>
+  </head>
+  <body>
+    <outline text="Luxembourg" title="Luxembourg">
+      <outline type="rss" text="contacto.lu - rss" title="contacto.lu - rss" xmlUrl="https://www.contacto.lu/rss" />
+      <outline type="rss" text="land.lu - feed" title="land.lu - feed" xmlUrl="https://www.land.lu/feed/" />
+      <outline type="rss" text="luxtimes.lu - rss" title="luxtimes.lu - rss" xmlUrl="https://www.luxtimes.lu/rss" />
+      <outline type="rss" text="reporter.lu - feed" title="reporter.lu - feed" xmlUrl="https://www.reporter.lu/feed/" />
+      <outline type="rss" text="rtl.lu" title="rtl.lu" xmlUrl="http://rtl.lu/rss/headlines/" htmlUrl="http://rtl.lu/" />
+      <outline type="rss" text="virgule.lu - rss" title="virgule.lu - rss" xmlUrl="https://www.virgule.lu/rss" />
+      <outline type="rss" text="wort.lu - rss" title="wort.lu - rss" xmlUrl="https://www.wort.lu/rss" />
+      <outline type="rss" text="woxx.lu - feed" title="woxx.lu - feed" xmlUrl="https://www.woxx.lu/feed/" />
+    </outline>
+  </body>
+</opml>

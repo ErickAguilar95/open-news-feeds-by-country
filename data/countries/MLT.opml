@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Malta (MLT)</title>
+  </head>
+  <body>
+    <outline text="Malta" title="Malta">
+      <outline type="rss" text="businessnow.mt - feed" title="businessnow.mt - feed" xmlUrl="https://businessnow.mt/feed/" />
+      <outline type="rss" text="feed.gozonews.com" title="feed.gozonews.com" xmlUrl="http://feed.gozonews.com/GozoNews" htmlUrl="http://gozonews.com/" />
+      <outline type="rss" text="lovinmalta.com - feed" title="lovinmalta.com - feed" xmlUrl="https://lovinmalta.com/feed/" />
+      <outline type="rss" text="maltatoday.com.mt - rss" title="maltatoday.com.mt - rss" xmlUrl="http://www.maltatoday.com.mt/rss/" htmlUrl="http://maltatoday.com.mt/" />
+      <outline type="rss" text="newsbook.com.mt - feed - en" title="newsbook.com.mt - feed - en" xmlUrl="https://newsbook.com.mt/en/feed/" />
+      <outline type="rss" text="newsbook.com.mt - feed - https" title="newsbook.com.mt - feed - https" xmlUrl="https://newsbook.com.mt/feed/" />
+      <outline type="rss" text="theshiftnews.com - feed" title="theshiftnews.com - feed" xmlUrl="https://theshiftnews.com/feed/" />
+      <outline type="rss" text="timesofmalta.com - latest" title="timesofmalta.com - latest" xmlUrl="https://timesofmalta.com/rss/latest" />
+      <outline type="rss" text="timesofmalta.com - rss" title="timesofmalta.com - rss" xmlUrl="http://www.timesofmalta.com/rss" htmlUrl="http://timesofmalta.com/" />
+    </outline>
+  </body>
+</opml>

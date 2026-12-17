@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Laos (LAO)</title>
+  </head>
+  <body>
+    <outline text="Laos" title="Laos">
+      <outline type="rss" text="laoedaily.com.la - feed" title="laoedaily.com.la - feed" xmlUrl="https://laoedaily.com.la/feed/" />
+      <outline type="rss" text="laopost.com - feed" title="laopost.com - feed" xmlUrl="https://laopost.com/feed/" />
+      <outline type="rss" text="laotiantimes.com - feed" title="laotiantimes.com - feed" xmlUrl="https://laotiantimes.com/feed/" />
+    </outline>
+  </body>
+</opml>

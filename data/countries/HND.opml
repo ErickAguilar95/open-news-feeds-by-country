@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Honduras (HND)</title>
+  </head>
+  <body>
+    <outline text="Honduras" title="Honduras">
+      <outline type="rss" text="contracorriente.red - feed" title="contracorriente.red - feed" xmlUrl="https://contracorriente.red/feed/" />
+      <outline type="rss" text="criterio.hn - feed" title="criterio.hn - feed" xmlUrl="https://criterio.hn/feed/" />
+      <outline type="rss" text="elpulso.hn - feed" title="elpulso.hn - feed" xmlUrl="https://elpulso.hn/feed/" />
+      <outline type="rss" text="hch.tv - feed" title="hch.tv - feed" xmlUrl="https://hch.tv/feed/" />
+      <outline type="rss" text="hondudiario.com - feed" title="hondudiario.com - feed" xmlUrl="https://hondudiario.com/feed/" />
+      <outline type="rss" text="proceso.hn - feed" title="proceso.hn - feed" xmlUrl="https://proceso.hn/feed/" />
+    </outline>
+  </body>
+</opml>

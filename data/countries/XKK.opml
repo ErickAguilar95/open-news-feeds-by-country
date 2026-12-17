@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<opml version="2.0">
+  <head>
+    <title>RSS feeds: Kosovo (XKK)</title>
+  </head>
+  <body>
+    <outline text="Kosovo" title="Kosovo">
+      <outline type="rss" text="evropaelire.org" title="evropaelire.org" xmlUrl="http://www.evropaelire.org/api/ayiiyqveqjiyqv" htmlUrl="http://evropaelire.org/" />
+      <outline type="rss" text="rtklive.com - feed" title="rtklive.com - feed" xmlUrl="https://www.rtklive.com/sq/feed/" htmlUrl="http://rtklive.com/" />
+      <outline type="rss" text="zeri.info" title="zeri.info" xmlUrl="https://zeri.info/rss/zerat" htmlUrl="http://zeri.info/" />
+    </outline>
+  </body>
+</opml>
