@@ -297,8 +297,8 @@
       ]
     },
     {
-      "id": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
-      "feed_url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
+      "id": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/",
+      "feed_url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/",
       "title": "eluniversal.com.mx - rss",
       "article_fields": {
         "content": [

@@ -193668,8 +193668,8 @@
       }
     },
     {
-      "id": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
-      "feed_url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml",
+      "id": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/",
+      "feed_url": "https://www.eluniversal.com.mx/arc/outboundfeeds/rss/",
       "title": "Latest",
       "summary": null,
       "website_url": null,

@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f6f8">
   <title data-i18n="document_title">Editor de feeds por país</title>
-  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/styles.css?v=feed-code-1">
 </head>
 <body>
   <header class="topbar">
@@ -64,12 +64,13 @@
     </section>
 
     <section class="preview panel">
-      <div class="preview-head"><div><p class="eyebrow" data-i18n="preview">VISTA PREVIA</p><h2 data-i18n="feed_content">Contenido del feed</h2></div><a id="open-feed" class="text-link" target="_blank" rel="noreferrer" data-i18n="open_feed">Abrir feed ↗</a></div>
-      <div id="preview-empty" class="preview-empty"><span class="preview-icon">↗</span><div><strong data-i18n="choose_feed_preview">Elige un feed para previsualizarlo</strong><p data-i18n="iframe_note">Su contenido se abrirá aquí cuando el sitio permita mostrarlo en un iframe.</p></div></div>
+      <div class="preview-head"><div><p class="eyebrow" data-i18n="preview">VISTA PREVIA</p><h2 data-i18n="feed_content">Contenido del feed</h2></div><div class="preview-tools"><div class="preview-modes" role="group" aria-label="Vista previa"><button id="preview-code-button" class="preview-mode active" type="button" aria-pressed="true" data-i18n="preview_code">Código</button><button id="preview-site-button" class="preview-mode" type="button" aria-pressed="false" data-i18n="preview_site">Sitio web</button></div><a id="open-feed" class="text-link" target="_blank" rel="noreferrer" data-i18n="open_feed">Abrir feed ↗</a></div></div>
+      <div id="preview-empty" class="preview-empty"><span class="preview-icon">↗</span><div><strong data-i18n="choose_feed_preview">Elige un feed para previsualizarlo</strong><p data-i18n="iframe_note">El contenido del feed se mostrará aquí como código.</p></div></div>
+      <pre id="feed-code" class="feed-code" hidden><code id="feed-code-content"></code></pre>
       <iframe id="feed-frame" title="Vista previa del feed seleccionado" data-i18n-title="iframe_title" sandbox="allow-same-origin allow-scripts allow-popups" referrerpolicy="no-referrer" loading="lazy"></iframe>
     </section>
     <footer><span><span data-i18n="saved_files">Los cambios se escriben en</span> <code>data/countries/</code></span><span>OPML ↔ JSON</span></footer>
   </main>
-  <script src="/app.js?v=bilingual-layout-1" defer></script>
+  <script src="/app.js?v=feed-code-1" defer></script>
 </body>
 </html>

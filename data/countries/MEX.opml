@@ -14,7 +14,7 @@
       <outline type="rss" text="elfinanciero.com.mx - rss" title="elfinanciero.com.mx - rss" xmlUrl="https://www.elfinanciero.com.mx/arc/outboundfeeds/rss/?outputType=xml" description="El Financiero News Feed" htmlUrl="https://www.elfinanciero.com.mx/" />
       <outline type="rss" text="elnorte.com" title="elnorte.com" xmlUrl="https://www.elnorte.com/rss/portada.xml" description="Las �ltimas noticias publicadas m�s relevantes" />
       <outline type="rss" text="elsiglodetorreon.com.mx" title="elsiglodetorreon.com.mx" xmlUrl="https://www.elsiglodetorreon.com.mx/index.xml" description="El Siglo de Torreón en Línea - Defensor de la Comunidad (Portada)" htmlUrl="https://www.elsiglodetorreon.com.mx/" />
-      <outline type="rss" text="eluniversal.com.mx - rss" title="eluniversal.com.mx - rss" xmlUrl="https://www.eluniversal.com.mx/arc/outboundfeeds/rss/?outputType=xml" />
+      <outline type="rss" text="eluniversal.com.mx - rss" title="eluniversal.com.mx - rss" xmlUrl="https://www.eluniversal.com.mx/arc/outboundfeeds/rss/" />
       <outline type="rss" text="excelsior.com.mx" title="excelsior.com.mx" xmlUrl="https://www.excelsior.com.mx/rss/nacional" />
       <outline type="rss" text="expansion.mx - economia" title="expansion.mx - economia" xmlUrl="https://expansion.mx/rss/economia" />
       <outline type="rss" text="expansion.mx - rss" title="expansion.mx - rss" xmlUrl="https://expansion.mx/rss" />

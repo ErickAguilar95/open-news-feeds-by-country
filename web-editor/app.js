@@ -8,8 +8,8 @@ const translations = {
     description: "Descripción", feed_summary: "Resumen del feed", website: "Sitio web", category: "Categoría", category_example: "Noticias, tecnología…",
     required_config: "CONFIGURACIÓN OBLIGATORIA", json_details: "Datos complementarios JSON", json_helper: "Al agregar desde OPML, completa esta configuración para crear también su ficha JSON.",
     json_object_help: 'Objeto JSON, ej. { "title": ["item/title"] }', nodes_help: "Lista de nodos XML observados.", languages_help: 'Lista, ej. [{"code":"es","name":"Spanish"}]',
-    remove_feed: "Eliminar feed", apply_catalog: "Aplicar al catálogo", preview: "VISTA PREVIA", feed_content: "Contenido del feed", open_feed: "Abrir feed ↗",
-    choose_feed_preview: "Elige un feed para previsualizarlo", iframe_note: "Su contenido se abrirá aquí cuando el sitio permita mostrarlo en un iframe.",
+    remove_feed: "Eliminar feed", apply_catalog: "Aplicar al catálogo", preview: "VISTA PREVIA", feed_content: "Contenido del feed", preview_code: "Código", preview_site: "Sitio web", preview_loading: "Cargando contenido del feed…", preview_failed: "No se pudo cargar el contenido del feed.", open_feed: "Abrir feed ↗",
+    choose_feed_preview: "Elige un feed para previsualizarlo", iframe_note: "El contenido del feed se mostrará aquí como código.",
     iframe_title: "Vista previa del feed seleccionado", saved_files: "Los cambios se escriben en", switch_to_english: "Cambiar idioma a inglés", switch_to_spanish: "Cambiar idioma a español",
   },
   en: {
@@ -21,8 +21,8 @@ const translations = {
     description: "Description", feed_summary: "Feed summary", website: "Website", category: "Category", category_example: "News, technology…",
     required_config: "REQUIRED CONFIGURATION", json_details: "Additional JSON data", json_helper: "When adding from OPML, complete this configuration to also create its JSON record.",
     json_object_help: 'JSON object, e.g. { "title": ["item/title"] }', nodes_help: "List of observed XML nodes.", languages_help: 'List, e.g. [{"code":"en","name":"English"}]',
-    remove_feed: "Remove feed", apply_catalog: "Apply to catalog", preview: "PREVIEW", feed_content: "Feed content", open_feed: "Open feed ↗",
-    choose_feed_preview: "Choose a feed to preview", iframe_note: "Feed content appears here when the site allows display in an iframe.",
+    remove_feed: "Remove feed", apply_catalog: "Apply to catalog", preview: "PREVIEW", feed_content: "Feed content", preview_code: "Code", preview_site: "Website", preview_loading: "Loading feed content…", preview_failed: "Could not load feed content.", open_feed: "Open feed ↗",
+    choose_feed_preview: "Choose a feed to preview", iframe_note: "Feed content appears here as formatted code.",
     iframe_title: "Preview of selected feed", saved_files: "Changes are written to", switch_to_english: "Switch language to English", switch_to_spanish: "Cambiar idioma a español",
   },
 };
@@ -32,6 +32,8 @@ const $ = (selector) => document.querySelector(selector);
 const form = $("#feed-form");
 const countrySelect = $("#country-select");
 const statusBox = $("#status");
+let previewUrl = "";
+let previewRequestId = 0;
 
 function tx(key) { return translations[state.language][key] || translations.es[key] || key; }
 
@@ -185,8 +187,41 @@ function renderList() {
 
 function setPreview(url) {
   const frame = $("#feed-frame"), empty = $("#preview-empty"), link = $("#open-feed");
-  if (!url) { frame.removeAttribute("src"); frame.classList.remove("visible"); empty.classList.remove("hidden"); link.removeAttribute("href"); return; }
-  frame.src = url; frame.classList.add("visible"); empty.classList.add("hidden"); link.href = url;
+  const code = $("#feed-code"), output = $("#feed-code-content");
+  previewUrl = url || "";
+  const requestId = ++previewRequestId;
+  frame.classList.remove("visible");
+  code.hidden = !url;
+  empty.classList.toggle("hidden", Boolean(url));
+  $("#preview-code-button").classList.add("active");
+  $("#preview-code-button").setAttribute("aria-pressed", "true");
+  $("#preview-site-button").classList.remove("active");
+  $("#preview-site-button").setAttribute("aria-pressed", "false");
+  if (!url) { frame.removeAttribute("src"); output.textContent = ""; link.removeAttribute("href"); return; }
+  frame.removeAttribute("src");
+  output.textContent = tx("preview_loading");
+  link.href = url;
+  fetch(`/api/feed-preview?url=${encodeURIComponent(url)}`)
+    .then(async (response) => {
+      const data = await response.json();
+      if (!response.ok) throw new Error(data.error || tx("preview_failed"));
+      return data.content;
+    })
+    .then((content) => { if (requestId === previewRequestId) output.textContent = content; })
+    .catch(() => { if (requestId === previewRequestId) output.textContent = tx("preview_failed"); });
+}
+
+function setPreviewMode(mode) {
+  if (!previewUrl) return;
+  const showCode = mode === "code";
+  const frame = $("#feed-frame");
+  $("#feed-code").hidden = !showCode;
+  frame.classList.toggle("visible", !showCode);
+  if (!showCode && frame.src !== previewUrl) frame.src = previewUrl;
+  $("#preview-code-button").classList.toggle("active", showCode);
+  $("#preview-code-button").setAttribute("aria-pressed", String(showCode));
+  $("#preview-site-button").classList.toggle("active", !showCode);
+  $("#preview-site-button").setAttribute("aria-pressed", String(!showCode));
 }
 
 function fillForm(feed) {
@@ -329,6 +364,8 @@ async function init() {
       loadCountry(countrySelect.value);
     });
     $("#search-input").addEventListener("input", renderList);
+    $("#preview-code-button").addEventListener("click", () => setPreviewMode("code"));
+    $("#preview-site-button").addEventListener("click", () => setPreviewMode("site"));
     $("#language-button").addEventListener("click", () => {
       state.language = state.language === "es" ? "en" : "es";
       localStorage.setItem("feed-editor-language", state.language);

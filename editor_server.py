@@ -4,8 +4,12 @@
 from __future__ import annotations
 
 import json
+import ipaddress
 import re
+import socket
 import tempfile
+import urllib.error
+import urllib.request
 import xml.etree.ElementTree as ET
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -15,6 +19,48 @@ ROOT = Path(__file__).resolve().parent
 DATA = ROOT / "data" / "countries"
 WEB = ROOT / "web-editor"
 CODE_RE = re.compile(r"^[A-Z0-9]{2,8}$")
+PREVIEW_LIMIT = 1_000_000
+
+
+def validate_preview_url(url: str) -> str:
+    parsed = urlparse(url)
+    if parsed.scheme not in ("http", "https") or not parsed.hostname or parsed.username or parsed.password:
+        raise ValueError("URL de feed no válida.")
+    port = parsed.port or (443 if parsed.scheme == "https" else 80)
+    try:
+        addresses = socket.getaddrinfo(parsed.hostname, port, type=socket.SOCK_STREAM)
+    except OSError as error:
+        raise ValueError("No se pudo resolver el servidor del feed.") from error
+    if not addresses or any(not ipaddress.ip_address(address[4][0]).is_global for address in addresses):
+        raise ValueError("La vista previa solo admite servidores públicos.")
+    return url
+
+
+class PublicFeedRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        validate_preview_url(newurl)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def read_feed_preview(url: str) -> str:
+    validate_preview_url(url)
+    request = urllib.request.Request(url, headers={
+        "User-Agent": "RSS-Catalog-Editor/1.0",
+        "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*;q=0.5",
+    })
+    opener = urllib.request.build_opener(PublicFeedRedirect())
+    with opener.open(request, timeout=10) as response:
+        raw = response.read(PREVIEW_LIMIT + 1)
+        if len(raw) > PREVIEW_LIMIT:
+            raise ValueError("El feed supera el límite de vista previa de 1 MB.")
+        charset = response.headers.get_content_charset()
+    if not charset:
+        declaration = re.search(rb"<\?xml[^>]+encoding=[\"']([^\"']+)", raw[:256], re.IGNORECASE)
+        charset = declaration.group(1).decode("ascii", "ignore") if declaration else "utf-8"
+    try:
+        return raw.decode(charset, errors="replace")
+    except LookupError:
+        return raw.decode("utf-8", errors="replace")
 
 
 def country_files(code: str) -> tuple[Path, Path]:
@@ -141,6 +187,13 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.send_json(read_country(code))
             except (ValueError, FileNotFoundError, ET.ParseError, json.JSONDecodeError) as error:
                 return self.send_json({"error": str(error)}, 400)
+        if parsed.path == "/api/feed-preview":
+            try:
+                url = parse_qs(parsed.query).get("url", [""])[0]
+                return self.send_json({"content": read_feed_preview(url)})
+            except (ValueError, OSError, urllib.error.URLError, TimeoutError) as error:
+                reason = str(error.reason) if isinstance(error, urllib.error.URLError) else str(error)
+                return self.send_json({"error": reason or "No se pudo obtener el feed."}, 502)
         return super().do_GET()
 
     def do_POST(self):
